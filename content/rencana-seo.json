@@ -51,7 +51,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "AMI Awards, Tulus, Idgitaf, no na",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "pemenang-ami-awards-2026",
+   "terbit": "2026-11-29"
   },
   {
    "id": 4,
@@ -67,7 +69,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Idgitaf, AMI Awards",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "idgitaf-berusaha-di-bawah-hujan-album-terbaik-ami",
+   "terbit": "2026-11-29"
   },
   {
    "id": 5,

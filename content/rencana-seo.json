@@ -87,7 +87,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Tulus, AMI Awards",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "makna-lagu-teh-hijau-tulus",
+   "terbit": "2026-11-30"
   },
   {
    "id": 6,
@@ -103,8 +105,10 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "DWP, Festival, Konser",
-   "status": "rencana",
-   "catatan": "Cek 28/11: detikPop & inimusik (Nov 2026) menulis DWP 11–13 Des di JIExpo, tapi VOI (pengumuman Mei) menulis 2–4 Okt 2026. Pastikan ke dwpfest.com/Ismaya Live sebelum menulis; kalau sudah lewat (Okt), ganti sudut atau lewati."
+   "status": "terbit",
+   "catatan": "Cek 28/11: detikPop & inimusik (Nov 2026) menulis DWP 11–13 Des di JIExpo, tapi VOI (pengumuman Mei) menulis 2–4 Okt 2026. Pastikan ke dwpfest.com/Ismaya Live sebelum menulis; kalau sudah lewat (Okt), ganti sudut atau lewati. | 30/11: tanggal 11–13 Des JIExpo dikonfirmasi pengumuman lineup fase 1 & 2 (Rave Jungle, EDM Nomad, Whats On Jakarta).",
+   "slug": "dwp-2026-lineup-tanggal-tiket",
+   "terbit": "2026-11-30"
   },
   {
    "id": 7,
@@ -294,6 +298,102 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Musik Indie, Rilisan Baru",
+   "status": "rencana"
+  },
+  {
+   "id": 19,
+   "jadwal": "2026-12-07",
+   "judulKerja": "Konser Westlife Jakarta 2027 di GBK: tanggal, harga tiket, dan tips",
+   "kataKunci": "konser westlife jakarta 2027",
+   "kataKunciTambahan": [
+    "westlife gbk 2027",
+    "tiket westlife jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Panduan evergreen sampai hari H (23 Jan 2027): kategori, restricted view, akses SUGBK. Tautkan update tiket tambahan. Verifikasi ke promotor Folagopro/Sound Rhythm.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Westlife, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 20,
+   "jadwal": "2026-12-07",
+   "judulKerja": "Konser TXT Jakarta 2027: panduan MOA soal tiket, seat plan, dan BCIS Ancol",
+   "kataKunci": "konser txt jakarta 2027",
+   "kataKunciTambahan": [
+    "txt steal the wind jakarta",
+    "tiket txt bcis"
+   ],
+   "niat": "informasional",
+   "sudut": "Setelah war 3–4 Des: status tiket, benefit, cara ke BCIS. Sumber iME Indonesia/tiket.com.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "TXT, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 21,
+   "jadwal": "2026-12-08",
+   "judulKerja": "Konser TOTO Jakarta 2027: lagu yang kemungkinan dibawakan dan info tiket",
+   "kataKunci": "konser toto jakarta 2027",
+   "kataKunciTambahan": [
+    "toto 50th anniversary tour jakarta",
+    "tiket toto ancol"
+   ],
+   "niat": "informasional",
+   "sudut": "Setlist tur 50 tahun dari sumber kredibel (bukan tebakan), status tiket totojkt.com. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "TOTO, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 22,
+   "jadwal": "2026-12-08",
+   "judulKerja": "Album Generasi Rubah Bimbim Slank: daftar lagu dan cerita di baliknya",
+   "kataKunci": "album generasi rubah bimbim",
+   "kataKunciTambahan": [
+    "bimbim slank album solo",
+    "generasi rubah tracklist"
+   ],
+   "niat": "informasional",
+   "sudut": "Setelah rilis 1 Des: tracklist, konsep one-man band, tanggapan pendengar/media. Tautkan update Bimbim.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Bimbim, Slank",
+   "status": "rencana"
+  },
+  {
+   "id": 23,
+   "jadwal": "2026-12-09",
+   "judulKerja": "Film Indonesia yang tayang di bioskop Desember 2026",
+   "kataKunci": "film bioskop desember 2026",
+   "kataKunciTambahan": [
+    "film indonesia desember 2026",
+    "jadwal film bioskop desember"
+   ],
+   "niat": "informasional",
+   "sudut": "Hanya film dengan tanggal tayang resmi (SARA, Desember Jani, dll.); cek ulang tanggal ke rumah produksi.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "SARA, Desember Jani, Film",
+   "status": "rencana"
+  },
+  {
+   "id": 24,
+   "jadwal": "2026-12-09",
+   "judulKerja": "Spotify Wrapped 2026 Indonesia: lagu dan musisi paling banyak diputar",
+   "kataKunci": "spotify wrapped 2026 indonesia",
+   "kataKunciTambahan": [
+    "lagu terpopuler spotify 2026 indonesia",
+    "artis paling banyak didengar 2026"
+   ],
+   "niat": "informasional",
+   "sudut": "Tulis hanya setelah Spotify merilis data resmi Indonesia; kalau belum ada, tunda.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Spotify, Industri Musik",
    "status": "rencana"
   }
  ]

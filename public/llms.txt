@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (40 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (41 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -25,6 +25,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Falaci Rilis “Sonder”, Lagu Buat yang Kebanyakan Ngalah Sampai Lupa Diri Sendiri](https://antarala.co.id/artikel/falaci-sonder-single-album-perdana.html): Falaci, band alternative electronica rock asal Bogor, rilis “Sonder”. Lagu soal kehilangan diri karena terlalu sering berkorban buat orang lain. (Update, Redaksi Antarala, 2026-11-30)
 - [Film Desember Jani Tayang 10 Desember, Cerita Satu Rahasia dan Tiga Generasi Perempuan](https://antarala.co.id/artikel/film-desember-jani-palari-tayang-10-desember.html): Desember Jani, film Palari Films karya Ariani Darmawan, tayang di bioskop 10 Desember. Dibintangi Sigi Wimala, Chempa Puteri, Hyori Mika, dan Tutie Kirana. (Update, Redaksi Antarala, 2026-11-30)
 - [Slowdive Akhirnya Main di Indonesia, Joyland Sessions 2026 Ditutup Gerimis dan Shoegaze](https://antarala.co.id/artikel/joyland-sessions-2026-slowdive-gbk.html): Joyland Sessions 2026 di GBK City Park jadi panggung pertama Slowdive di Indonesia. Ada gerimis, “Machine Gun”, Float, sampai sapaan Ichiko Aoba. (Update, Redaksi Antarala, 2026-11-30)
+- [Capek Nunggu Negara Berubah? Cerita di Balik “Sampaikan ke Kawan” dari Lafa Pratomo, Hindia, dan Banda Neira](https://antarala.co.id/artikel/sampaikan-ke-kawan-cerita-di-balik-lagu.html): Datang tanpa bahan, pulang bawa lagu soal tetap waras di tengah keadaan. Ini cerita di balik “Sampaikan ke Kawan”, penutup album mini Garis Tegak. (Feature, Marsya Miranda, 2026-11-30)
 - [Masih Sayang Tapi Harus Udahan? Good Morning Everyone Bikin Lagunya Lewat “SUDAH”](https://antarala.co.id/artikel/good-morning-everyone-sudah.html): Setelah EP KALAH bareng Fiersa Besari, GME nutup ceritanya lewat “SUDAH”. Lagu soal berhenti maksa, dibungkus rasa pop boyband awal 2000-an. (Feature, Marsya Miranda, 2026-11-30)
 - [Nembak Gebetan Pakai Bahasa Jepang di Tokyo, Sundanis Jadikan Lagu “Boleh Dong”](https://antarala.co.id/artikel/sundanis-boleh-dong.html): Single baru Sundanis lahir dari momen dia nyatain perasaan di Tokyo. Hip-hop dicampur bass ala dangdut lawas, buat kamu yang masih ragu nembak. (Feature, Marsya Miranda, 2026-11-30)
 - [Masih Nyimpen Surat dan Hadiah Valentine? Ruth Garcia Bikin EP-nya Lewat “Memory Jar”](https://antarala.co.id/artikel/ruth-garcia-memory-jar.html): EP berbahasa Indonesia pertama Ruth Garcia. Lima lagu yang disusun kayak toples kenangan, dari PDKT sampai patah hati, dengan rasa pop 90-an dan 2000-an. (Feature, Marsya Miranda, 2026-11-30)

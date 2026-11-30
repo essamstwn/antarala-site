@@ -29,3 +29,12 @@ Berita harian ditulis otomatis oleh Claude tiap pagi, di-build, lalu di-push ke 
 
 ## Artikel SEO harian
 `content/rencana-seo.json` berisi rencana artikel SEO (kata kunci, sudut, jadwal, status). Tugas harian menerbitkan 3 update berita + 2 artikel SEO per hari. Artikel SEO disimpan seperti berita (`content/berita/<slug>.json` + database editor `berita/<slug>`) dengan `kategori: "Feature"` dan `penulis: "Redaksi Antarala"`, 600–1000 kata, wajib `judulSeo`, `poin`, `tag`, `topik`, dan 3–5 `faq`. Aturan lengkap ada di skill `antarala-seo-konten`.
+
+## Edisi English (/en/)
+
+- Terjemahan disimpan di `content/en/<slug>.json` (slug sama dengan versi Indonesia). Field: `slug`, `dari` (nilai `diperbarui`/`tanggal` versi Indonesia yang diterjemahkan), `judul`, `judulSeo` (45–60 karakter), `ringkas` (110–160), `alt`, `poin`, `faq` (kalau versi Indonesia punya), `isi` (struktur sama persis dengan versi Indonesia).
+- `tools/build.mjs` membaca folder ini dan `gen.js` membuat `/en/` (beranda, update, opinion, feature, topic/*, tag/*, author/*, artikel/*, about, feed.xml) lengkap dengan `hreflang` id/en/x-default, tombol EN/ID di header, sitemap dengan `xhtml:link`, dan news-sitemap bahasa `en`. Cover otomatis versi English dibuat sebagai `cover-en-<slug>.jpg`.
+- Link internal di isi tetap ditulis `/artikel/<slug>.html`; untuk halaman English otomatis diarahkan ke `/en/artikel/<slug>.html` kalau terjemahannya ada.
+- Build memberi peringatan `EN belum ada terjemahan` / `EN perlu diperbarui` kalau ada tulisan Indonesia yang belum/lebih baru dari terjemahannya.
+- Judul lagu tetap bahasa asli dalam “...”, judul album/film tetap dalam `<i>...</i>`. Jangan pernah menulis lirik.
+- Pratinjau Antarala Editor tidak menampilkan versi English (editor memanggil build tanpa `opts.en`).

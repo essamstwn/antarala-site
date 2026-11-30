@@ -31,7 +31,20 @@ const all = A.concat(B);
 const slugs = new Set();
 for (const a of all) { if (slugs.has(a.slug)) throw new Error("Slug dobel: " + a.slug); slugs.add(a.slug); }
 const list = all.map(({ _baru, coverAsset, autoCover, ...a }) => a);
-const files = Gen.build(list, { ga: "G-LDF85G4VRG", webp: true });
+
+// edisi English: content/en/<slug>.json (terjemahan; "dari" = tanggal diperbarui versi Indonesia yang diterjemahkan)
+const enDir = P("content/en"), EN = {};
+if (fs.existsSync(enDir)) for (const f of fs.readdirSync(enDir).filter(f => f.endsWith(".json"))) {
+  const t = JSON.parse(fs.readFileSync(path.join(enDir, f), "utf8"));
+  if (!t || !t.slug || !slugs.has(t.slug)) { console.warn("EN: lewati (slug tidak ada di konten Indonesia):", f); continue; }
+  EN[t.slug] = t;
+}
+const enStale = all.filter(a => EN[a.slug] && EN[a.slug].dari && (a.diperbarui || a.tanggal || "") > EN[a.slug].dari).map(a => a.slug);
+const enMissing = all.filter(a => !EN[a.slug]).map(a => a.slug);
+if (enStale.length) console.warn("EN perlu diperbarui (versi Indonesia lebih baru):", enStale.join(", "));
+if (enMissing.length) console.warn("EN belum ada terjemahan:", enMissing.join(", "));
+for (const a of all) if (a.autoCover && EN[a.slug]) EN[a.slug].cover = `cover-en-${a.slug}.jpg`; // dibuat di bawah
+const files = Gen.build(list, { ga: "G-LDF85G4VRG", webp: true, en: EN });
 
 fs.rmSync(OUT, { recursive: true, force: true });
 const write = (rel, data) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };
@@ -50,8 +63,12 @@ for (const a of all) {
   if (a.autoCover) execFileSync("python3", [P("tools/autocover.py"), String(a.judul).replace(/<[^>]+>/g, ""), a.tanggal, f]);
   else if (!fs.existsSync(f)) missing.push(a.cover);
 }
+// cover otomatis versi English (judul bahasa Inggris)
+for (const a of all) if (a.autoCover && EN[a.slug]) {
+  execFileSync("python3", [P("tools/autocover.py"), String(EN[a.slug].judul || a.judul).replace(/<[^>]+>/g, ""), a.tanggal, path.join(img, EN[a.slug].cover), "en"]);
+}
 if (missing.length) { console.error("Cover tidak ditemukan di static/assets/img:", missing.join(", ")); process.exit(1); }
 
 // versi WebP (lebih ringan) untuk semua cover
 execFileSync("python3", [P("tools/webp.py"), img], { stdio: "inherit" });
-console.log(`OK: ${A.length} artikel, ${B.length} berita, ${Object.keys(files).length} file halaman.`);
+console.log(`OK: ${A.length} artikel, ${B.length} berita, ${Object.keys(EN).length} English, ${Object.keys(files).length} file halaman.`);

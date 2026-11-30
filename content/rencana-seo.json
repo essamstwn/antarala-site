@@ -124,7 +124,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "no na, Coachella",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "no-na-coachella-2027",
+   "terbit": "2026-12-01"
   },
   {
    "id": 8,
@@ -140,7 +142,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Lagu Viral, TikTok",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-viral-tiktok-2026",
+   "terbit": "2026-12-01"
   },
   {
    "id": 9,

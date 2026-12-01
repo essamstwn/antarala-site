@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (46 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (47 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -25,6 +25,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Rendy Pandugo Balik Solo Lewat “Seribu Purnama”, Album Barunya Dijanjikan Tahun Depan](https://antarala.co.id/artikel/rendy-pandugo-seribu-purnama-album-2027.html): Rendy Pandugo rilis “Seribu Purnama”, karya solo pertamanya dalam tiga tahun, ditulis bareng Teddy Adhitya. Albumnya direncanakan keluar 2027. (Update, Redaksi Antarala, 2026-12-01)
 - [Si Unyil Dibikin Film Live Action, Kampung Suka Maju Bakal Muncul di Bioskop 2027](https://antarala.co.id/artikel/film-live-action-si-unyil-paragon-2027.html): Si Unyil diangkat jadi film live action oleh Paragon Pictures dan Ideosource Entertainment, disutradarai Jay Sukmo, dan dijadwalkan tayang di bioskop 2027. (Update, Redaksi Antarala, 2026-12-01)
 - [Syahrini Comeback Lewat Konser “Aku Kembali” Malam Ini, Semua Lagunya Diaransemen Ulang](https://antarala.co.id/artikel/syahrini-konser-aku-kembali-tennis-indoor-senayan.html): Syahrini gelar konser tunggal Aku Kembali di Tennis Indoor Senayan malam ini (1/12), konser solo pertamanya sejak 2018. Semua lagu dapat aransemen baru. (Update, Redaksi Antarala, 2026-12-01)
+- [Naksir Rekan Kerja Sendiri? Non Platonic Club Bikin Lagunya Lewat “Serendipity”](https://antarala.co.id/artikel/non-platonic-club-serendipity.html): Dari nitip kopi sampai diam-diam nungguin dia datang ke kantor. “Serendipity” jadi perkenalan pertama Non Platonic Club, band indie-pop/R&B asal Bandung. (Feature, Marsya Miranda, 2026-12-01)
 - [Lineup DWP 2026: Axwell Ingrosso, Afrojack, Alok, dan Info Tiket Djakarta Warehouse Project](https://antarala.co.id/artikel/dwp-2026-lineup-tanggal-tiket.html): Lineup DWP 2026 lengkap: Axwell B2B Sebastian Ingrosso, ARTBAT B2B R3HAB, Afrojack, Alok. Digelar 11–13 Desember di JIExpo Kemayoran, khusus 18+. (Feature, Redaksi Antarala, 2026-11-30)
 - [Makna Lagu “Teh Hijau” Tulus: Soal Hampa yang Nggak Selalu Punya Alasan](https://antarala.co.id/artikel/makna-lagu-teh-hijau-tulus.html): Makna lagu “Teh Hijau” Tulus: rasa hampa tanpa alasan jelas, dibungkus musik yang riang. Lagu ini juga jadi Karya Produksi Terbaik Terbaik AMI 2026. (Feature, Redaksi Antarala, 2026-11-30)
 - [Falaci Rilis “Sonder”, Lagu Buat yang Kebanyakan Ngalah Sampai Lupa Diri Sendiri](https://antarala.co.id/artikel/falaci-sonder-single-album-perdana.html): Falaci, band alternative electronica rock asal Bogor, rilis “Sonder”. Lagu soal kehilangan diri karena terlalu sering berkorban buat orang lain. (Update, Redaksi Antarala, 2026-11-30)

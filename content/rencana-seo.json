@@ -160,7 +160,10 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Konser, Tahun Baru",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-tahun-baru-2027-jakarta",
+   "terbit": "2026-12-02",
+   "catatan": "Baru 2 acara yang terverifikasi (ODYSSEY MKG, Midnight Soul Garden); perbarui saat ada pengumuman resmi lain."
   },
   {
    "id": 10,
@@ -176,7 +179,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "LaLaLa Fest, Olivia Dean, Festival",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lalala-fest-2027-lineup-tanggal-tiket",
+   "terbit": "2026-12-02"
   },
   {
    "id": 11,

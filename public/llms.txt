@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (54 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (59 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -20,6 +20,11 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Kultur](https://antarala.co.id/topik/kultur.html): Tren kultur pop, gaya hidup, dan pikiran-pikiran soal hidup sehari-hari dari Antarala.
 
 ## Tulisan terbaru
+- [12 Album Indonesia Terbaik 2026 Pilihan Redaksi Antarala](https://antarala.co.id/artikel/album-indonesia-terbaik-2026.html): Album Indonesia terbaik 2026 pilihan Antarala: dari Idgitaf, Bernadya, Nadin Amizah, no na, sampai Seringai dan Dongker. Semua rilis tahun ini. (Feature, Redaksi Antarala, 2026-12-03)
+- [Kaleidoskop Musik 2026: Dari War Tiket BTS sampai “Teh Hijau”, Tahun yang Ramai Banget](https://antarala.co.id/artikel/kaleidoskop-musik-2026.html): Kaleidoskop musik 2026 versi Antarala: war tiket BTS, comeback Tulus, album Idgitaf, MCR di JIS, no na ke Coachella, sampai AMI Awards. (Feature, Redaksi Antarala, 2026-12-03)
+- [Sienna Spiro Nyanyikan Ulang “The End of the World” Buat Avengers: Doomsday](https://antarala.co.id/artikel/sienna-spiro-the-end-of-the-world-avengers-doomsday.html): Sienna Spiro bawain ulang “The End of the World” buat soundtrack Avengers: Doomsday. Single-nya keluar 4 Desember, filmnya tayang di Indonesia 18 Desember. (Update, Redaksi Antarala, 2026-12-03)
+- [Juicy Luicy Keluar dari Koper, Syahrini Nyanyi Lagu L’Arc~en~Ciel: Isi Konser “Aku Kembali”](https://antarala.co.id/artikel/syahrini-konser-aku-kembali-juicy-luicy-cakra-khan.html): Konser Syahrini Aku Kembali di Tennis Indoor Senayan penuh kejutan: Rina Nose jadi kembaran, Juicy Luicy muncul dari koper, Cakra Khan ikut duet. (Update, Redaksi Antarala, 2026-12-03)
+- [Spotify Wrapped 2026 Keluar: Bad Bunny Juara Lagi, BTS dan Olivia Dean Ikut Nangkring](https://antarala.co.id/artikel/spotify-wrapped-2026-bad-bunny-bts-olivia-dean.html): Spotify Wrapped 2026 resmi keluar. Bad Bunny jadi artis paling banyak diputar untuk kelima kalinya, BTS masuk lima besar, Olivia Dean juga nyelip. (Update, Redaksi Antarala, 2026-12-03)
 - [Konser Tahun Baru 2027 di Jakarta: Tulus dan Raisa di Kelapa Gading, Maliq di Grand Sahid](https://antarala.co.id/artikel/konser-tahun-baru-2027-jakarta.html): Konser tahun baru 2027 di Jakarta: Tulus dan Raisa di Summarecon Mall Kelapa Gading, Maliq & D'Essentials di Grand Sahid Jaya. Ini jadwal dan tiketnya. (Feature, Redaksi Antarala, 2026-12-02)
 - [LaLaLa Fest 2027 Pindah ke Januari: Olivia Dean, Jungle, dan St. Vincent di ICE BSD](https://antarala.co.id/artikel/lalala-fest-2027-lineup-tanggal-tiket.html): LaLaLa Fest 2027 digelar Minggu, 17 Januari 2027, di ICE BSD City dengan headliner Olivia Dean. Ini lineup, harga tiket, dan aturan pentingnya. (Feature, Redaksi Antarala, 2026-12-02)
 - [Spotify Wrapped Live Indonesia 2026 Digelar Besok, Ada Syahrini, Idgitaf, sampai eńau](https://antarala.co.id/artikel/spotify-wrapped-live-indonesia-2026-lineup.html): Spotify Wrapped Live Indonesia 2026 digelar Kamis (3/12) pukul 20.30 WIB dan tayang di RCTI serta RCTI+. Ini daftar 21 pengisi acaranya. (Update, Redaksi Antarala, 2026-12-02)

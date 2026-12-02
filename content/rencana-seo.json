@@ -197,7 +197,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Kaleidoskop, Industri Musik",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "kaleidoskop-musik-2026",
+   "terbit": "2026-12-03"
   },
   {
    "id": 12,
@@ -213,7 +215,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Album Terbaik, Rilisan Baru",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-indonesia-terbaik-2026",
+   "terbit": "2026-12-03"
   },
   {
    "id": 13,
@@ -403,6 +407,102 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Spotify, Industri Musik",
+   "status": "rencana"
+  },
+  {
+   "id": 25,
+   "jadwal": "2026-12-10",
+   "judulKerja": "Konser IU Jakarta 2027 di JIS: tanggal, harga tiket, dan cara beli",
+   "kataKunci": "konser iu jakarta 2027",
+   "kataKunciTambahan": [
+    "iu jis 2027",
+    "tiket konser iu jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Dua hari 8–9 Mei 2027 di JIS (CNN Indonesia, detik). Verifikasi promotor resmi, harga, dan jadwal war tiket sebelum menulis.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "IU, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 26,
+   "jadwal": "2026-12-10",
+   "judulKerja": "Konser L'Arc~en~Ciel Jakarta 2027: tur 35 tahun dan info tiket",
+   "kataKunci": "konser l'arc en ciel jakarta 2027",
+   "kataKunciTambahan": [
+    "larc en ciel jakarta 2027",
+    "tiket larc en ciel"
+   ],
+   "niat": "informasional",
+   "sudut": "Tur anniversary ke-35, 27 Maret 2027 (RRI, IDN Times, MerahPutih). Verifikasi venue & promotor. Bisa tautkan update konser Syahrini (nyanyi “Anata”).",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "L'Arc~en~Ciel, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 27,
+   "jadwal": "2026-12-11",
+   "judulKerja": "Album “Laika, yang Ditinggalkan” Nadin Amizah: cerita di balik lagu-lagunya",
+   "kataKunci": "album nadin amizah laika",
+   "kataKunciTambahan": [
+    "laika yang ditinggalkan",
+    "nadin amizah album 2026"
+   ],
+   "niat": "informasional",
+   "sudut": "Rilis 28 Agustus 2026 (IDN Times, Popbela). Tafsir dari pernyataan resmi, tanpa lirik. Tautkan album terbaik 2026.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Nadin Amizah, Album Terbaik",
+   "status": "rencana"
+  },
+  {
+   "id": 28,
+   "jadwal": "2026-12-11",
+   "judulKerja": "Avengers: Doomsday tayang di Indonesia: jadwal, pemain, dan soundtrack",
+   "kataKunci": "avengers doomsday tayang indonesia",
+   "kataKunciTambahan": [
+    "jadwal avengers doomsday",
+    "soundtrack avengers doomsday"
+   ],
+   "niat": "informasional",
+   "sudut": "Tayang 18 Desember 2026 (Antara). Fokus soundtrack (Sienna Spiro, Alan Silvestri) + panduan nonton. Verifikasi jadwal bioskop resmi.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "Marvel, Sienna Spiro, Soundtrack Film",
+   "status": "rencana"
+  },
+  {
+   "id": 29,
+   "jadwal": "2026-12-12",
+   "judulKerja": "Album Bernadya “Semoga Hanya di Mimpi”: daftar lagu dan konsepnya",
+   "kataKunci": "album bernadya semoga hanya di mimpi",
+   "kataKunciTambahan": [
+    "bernadya album kedua",
+    "tracklist semoga hanya di mimpi"
+   ],
+   "niat": "informasional",
+   "sudut": "Rilis 24 Juni 2026, Juni Records (Koran Jakarta, JPNN). Tafsir tema cherophobia dari pernyataan resmi, tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Bernadya, Album Terbaik",
+   "status": "rencana"
+  },
+  {
+   "id": 30,
+   "jadwal": "2026-12-12",
+   "judulKerja": "Lagu Natal terpopuler buat playlist Desember, dari klasik sampai versi Indonesia",
+   "kataKunci": "lagu natal terpopuler",
+   "kataKunciTambahan": [
+    "playlist lagu natal",
+    "lagu natal indonesia"
+   ],
+   "niat": "komersial-informasional",
+   "sudut": "Evergreen musiman. Data dari chart resmi (Spotify/Billboard) bila ada; tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Lagu Natal, Playlist",
    "status": "rencana"
   }
  ]

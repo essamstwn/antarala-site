@@ -413,8 +413,8 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
   for (const a of ALL) {
     const path = `${L.art}${a.slug}.html`, root = rootOf(path), url = SITE + path, r = rub(a), tk = topikOf(a), T = L.topik[tk];
     const tags = tagsOfL(a).map(t => ({ nama: t, slug: slugify(t) })).filter(t => t.slug);
-    const SA = isId ? { also: "Baca juga", refs: "Referensi", play: "Putar video YouTube", ytc: "Video resmi via YouTube", ig: "Lihat postingan aslinya di Instagram →", key: "Intinya", upd: "Diperbarui", faq: "Pertanyaan yang sering ditanyakan", tags: "Tag", share: "Bagikan", copy: "Salin tautan", copied: "Tautan disalin", wrote: "Ditulis oleh", all: x => `Semua ${x.toLowerCase()}` }
-      : { also: "Also read", refs: "References", play: "Play YouTube video", ytc: "Official video via YouTube", ig: "See the original post on Instagram →", key: "Key points", upd: "Updated", faq: "Frequently asked questions", tags: "Tags", share: "Share", copy: "Copy link", copied: "Link copied", wrote: "Written by", all: x => `All ${x.toLowerCase()}` };
+    const SA = isId ? { also: "Baca juga", refs: "Referensi", play: "Putar video YouTube", thumb: "Cuplikan video YouTube resmi", ytc: "Video resmi via YouTube", ig: "Lihat postingan aslinya di Instagram →", key: "Intinya", upd: "Diperbarui", faq: "Pertanyaan yang sering ditanyakan", tags: "Tag", share: "Bagikan", copy: "Salin tautan", copied: "Tautan disalin", wrote: "Ditulis oleh", all: x => `Semua ${x.toLowerCase()}` }
+      : { also: "Also read", refs: "References", play: "Play YouTube video", thumb: "Official YouTube video thumbnail", ytc: "Official video via YouTube", ig: "See the original post on Instagram →", key: "Key points", upd: "Updated", faq: "Frequently asked questions", tags: "Tags", share: "Share", copy: "Copy link", copied: "Link copied", wrote: "Written by", all: x => `All ${x.toLowerCase()}` };
     const rel = ALL.filter(x => x !== a).map(x => [x, score(a, x)]).sort((p, q) => q[1] - p[1] || byDate(p[0], q[0])).map(x => x[0]);
     const inline = rel[0];
     const blocks = (a.isi || []).map(b => b[0] === "p" ? `<p>${b[1]}</p>` : b[0] === "h" ? `<h2>${b[1]}</h2>` : `<blockquote><p>${b[1]}</p>${b[2] ? `<cite>${b[2]}</cite>` : ""}</blockquote>`);
@@ -423,7 +423,7 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
     const bodyHtml = autolink(blocks.join("\n"), a, root, 3);
     const refs = (a.referensi || []).length ? `<section class="refs"><h2>${SA.refs}</h2><ol>${a.referensi.map(x => `<li>${x[0]}${x[1] ? ` — <a href="${e(x[1])}" target="_blank" rel="noopener nofollow">${e(String(x[1]).replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</a>` : ""}</li>`).join("")}</ol></section>` : "";
     const ytId = (String(a.yt || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
-    const yt = ytId ? `<figure class="yt"><div class="yt-f" data-id="${ytId}"><button type="button" aria-label="${SA.play}"><img src="https://i.ytimg.com/vi/${ytId}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-p" aria-hidden="true"></span></button></div><figcaption>${SA.ytc}</figcaption></figure>` : "";
+    const yt = ytId ? `<figure class="yt"><div class="yt-f" data-id="${ytId}"><button type="button" aria-label="${SA.play}"><img src="https://i.ytimg.com/vi/${ytId}/hqdefault.jpg" alt="${SA.thumb}" loading="lazy" width="480" height="360"><span class="yt-p" aria-hidden="true"></span></button></div><figcaption>${SA.ytc}</figcaption></figure>` : "";
     const ig = a.ig ? `<p class="igl"><a href="${e(a.ig)}" target="_blank" rel="noopener">${SA.ig}</a></p>` : "";
     const poin = (a.poin || []).filter(Boolean);
     const faq = (a.faq || []).filter(f => f && f[0] && f[1]);

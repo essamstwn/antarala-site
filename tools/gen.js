@@ -17,7 +17,7 @@ const EMAIL = "antarala@futurinc.co.id";
 const ADSENSE = "ca-pub-3974855070846706"; // Google AdSense; tidak dipasang di pratinjau editor (opts.assets) atau bila opts.adsense === false
 const PARENT = { "@type": "Organization", name: "FUTURINC", url: "https://futurinc.co.id/" };
 const BIO = "Ngomongin musik, kultur, pikiran, dan kabar yang menarik di antaranya.";
-const ABOUT = "Antarala adalah media musik dan kultur pop Indonesia. Kami menulis kabar rilisan dan konser terbaru, feature soal musisi, dan opini personal dari para penulis dan pendengar.";
+const ABOUT = "Antarala adalah media musik dan kultur pop Indonesia: kabar rilisan dan konser terbaru, feature soal musisi, dan opini personal dari penulis dan pendengar.";
 const YEAR = new Date().getFullYear();
 
 const RUBRIK = {
@@ -545,7 +545,7 @@ ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "tentang.html", url: SI
 <h2>Kerja sama</h2>
 <p>Konten kerja sama atau berbayar akan kami tandai dengan jelas.</p>`);
 
-  staticPage("privasi.html", "Kebijakan Privasi Antarala", "Kebijakan privasi Antarala: data apa yang dikumpulkan saat kamu membaca situs ini, penggunaan cookie, iklan Google AdSense, Google Analytics, dan cara menolaknya.", "Kebijakan privasi", `
+  staticPage("privasi.html", "Kebijakan Privasi Antarala", "Kebijakan privasi Antarala: data yang dikumpulkan saat kamu membaca situs ini, penggunaan cookie, Google AdSense, Google Analytics, dan cara menolaknya.", "Kebijakan privasi", `
 <p class="st-l">Halaman ini menjelaskan data apa yang dikumpulkan saat kamu membuka antarala.co.id dan bagaimana data itu dipakai. Terakhir diperbarui 28 November 2026.</p>
 <h2>Data yang kami kumpulkan</h2>
 <p>Kamu bisa membaca semua tulisan di Antarala tanpa membuat akun. Kami tidak meminta nama, email, atau data pribadi lain kecuali kamu sendiri yang mengirimkannya, misalnya lewat email ke <a href="mailto:${EMAIL}">${EMAIL}</a> atau formulir brief rilisan. Data yang kamu kirim itu hanya dipakai untuk membalas atau menindaklanjuti kirimanmu.</p>

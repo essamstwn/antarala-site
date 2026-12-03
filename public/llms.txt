@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (59 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (63 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -20,6 +20,10 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Kultur](https://antarala.co.id/topik/kultur.html): Tren kultur pop, gaya hidup, dan pikiran-pikiran soal hidup sehari-hari dari Antarala.
 
 ## Tulisan terbaru
+- [Festival Musik 2027 di Indonesia yang Sudah Diumumkan: Dari LaLaLa sampai Prambanan Jazz](https://antarala.co.id/artikel/festival-musik-2027-indonesia.html): Festival musik 2027 di Indonesia yang sudah resmi: LaLaLa Fest, KLBB Festival, Euphoria Life, Hammersonic, dan Prambanan Jazz. Ini tanggal dan lokasinya. (Feature, Redaksi Antarala, 2026-12-04)
+- [Jadwal Konser Januari 2027: BIGBANG, Westlife, ENHYPEN, sampai LaLaLa Fest](https://antarala.co.id/artikel/jadwal-konser-januari-2027-indonesia.html): Jadwal konser Januari 2027 di Jakarta: BIGBANG, LaLaLa Fest, ENHYPEN, Westlife, AKMU, Nancy Ajram, sampai EXO-KASE. Lengkap dengan venue dan tiketnya. (Feature, Redaksi Antarala, 2026-12-04)
+- [Mak Yong Resmi Diakui UNESCO sebagai Warisan Budaya Indonesia, Nggak Cuma Milik Malaysia Lagi](https://antarala.co.id/artikel/mak-yong-warisan-budaya-takbenda-unesco-indonesia.html): UNESCO memperluas inskripsi teater Mak Yong supaya mencakup Indonesia, bukan cuma Malaysia. Ini jadi warisan budaya takbenda ke-18 milik Indonesia. (Update, Redaksi Antarala, 2026-12-04)
+- [L'Arc~en~Ciel Balik ke Jakarta Setelah 15 Tahun, Konser di Stadion Madya GBK Maret 2027](https://antarala.co.id/artikel/larc-en-ciel-konser-jakarta-2027-stadion-madya-gbk.html): L'Arc~en~Ciel konser di Stadion Madya GBK, Sabtu 27 Maret 2027, lewat tur 35 tahun -BEYOND-. Tiket mulai dijual 12 Desember pukul 14.00 WIB. (Update, Redaksi Antarala, 2026-12-04)
 - [12 Album Indonesia Terbaik 2026 Pilihan Redaksi Antarala](https://antarala.co.id/artikel/album-indonesia-terbaik-2026.html): Album Indonesia terbaik 2026 pilihan Antarala: dari Idgitaf, Bernadya, Nadin Amizah, no na, sampai Seringai dan Dongker. Semua rilis tahun ini. (Feature, Redaksi Antarala, 2026-12-03)
 - [Kaleidoskop Musik 2026: Dari War Tiket BTS sampai “Teh Hijau”, Tahun yang Ramai Banget](https://antarala.co.id/artikel/kaleidoskop-musik-2026.html): Kaleidoskop musik 2026 versi Antarala: war tiket BTS, comeback Tulus, album Idgitaf, MCR di JIS, no na ke Coachella, sampai AMI Awards. (Feature, Redaksi Antarala, 2026-12-03)
 - [Sienna Spiro Nyanyikan Ulang “The End of the World” Buat Avengers: Doomsday](https://antarala.co.id/artikel/sienna-spiro-the-end-of-the-world-avengers-doomsday.html): Sienna Spiro bawain ulang “The End of the World” buat soundtrack Avengers: Doomsday. Single-nya keluar 4 Desember, filmnya tayang di Indonesia 18 Desember. (Update, Redaksi Antarala, 2026-12-03)
@@ -76,9 +80,6 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Bilal Indrajaya dan Satu Kata yang Mengubah Hidup: “Sah!”](https://antarala.co.id/artikel/bilal-indrajaya-sah.html): Setelah jadi suami dan bapak, Bilal membuka babak baru musiknya dari sudut pandang seorang kepala keluarga. (Feature, Marsya Miranda, 2026-11-20)
 - [Iga Massardi dan Kebiasaannya Meng-unlock Skin Baru](https://antarala.co.id/artikel/iga-massardi-skin-baru.html): Dari mas-mas berbatik di panggung Barasuara sampai lagu cinta retro pop, tiap rilisan Iga terasa seperti membuka karakter baru di game kesayangan. (Opini, Ira Indriani, 2026-11-20)
 - [Saya Merindukan Semakbelukar](https://antarala.co.id/artikel/rindu-semakbelukar.html): Band Melayu asal Palembang yang bubar justru saat mulai dilirik, dan akhirnya bisa saya dengar langsung belasan tahun kemudian. (Opini, Girindra Syahputra, 2026-11-20)
-- [Risiko Jadi Manusia Modern: Kerja yang Monoton dan Konsumerisme yang Kebablasan](https://antarala.co.id/artikel/risiko-jadi-manusia-modern.html): Lagu The Clash dari 1981 yang dulu dianggap terlalu aneh, sekarang malah terasa seperti menyindir hidup kita sehari-hari. (Opini, Essam Setiawan, 2026-11-20)
-- [Kata Siapa Hidup Sehat Nggak Bisa Makan Enak?](https://antarala.co.id/artikel/hidup-sehat-tetap-makan-enak.html): Dulu olahraga biar kurus. Sekarang biar tetap bisa makan enak, tanpa drama dan tanpa terpaku angka timbangan. (Opini, Airlangga Leonardo, 2026-11-20)
-- [Terabas, Lagu buat Kamu yang Sering Ragu sama Diri Sendiri](https://antarala.co.id/artikel/terabas-lagu-buat-yang-sering-ragu.html): Kolaborasi Lafa Pratomo, Bilal Indrajaya, dan The Jansen yang temponya naik-turun, tapi liriknya pelan-pelan nempel. (Opini, Essam Setiawan, 2026-11-20)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

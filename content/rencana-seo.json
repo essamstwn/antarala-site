@@ -233,7 +233,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Festival, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "festival-musik-2027-indonesia",
+   "terbit": "2026-12-04"
   },
   {
    "id": 14,
@@ -248,7 +250,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Konser, Jadwal Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "jadwal-konser-januari-2027-indonesia",
+   "terbit": "2026-12-04"
   },
   {
    "id": 15,
@@ -279,7 +283,8 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Festival, Bandung",
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "Per 4 Des 2026 baru situs resmi yang memuat tanggal (17–18 April 2027, Bandung); belum ada liputan media besar soal lineup 2027. Kalau masih tipis, tunda."
   },
   {
    "id": 17,
@@ -439,7 +444,8 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "L'Arc~en~Ciel, Konser",
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "Berita dasar sudah terbit 4 Des: /artikel/larc-en-ciel-konser-jakarta-2027-stadion-madya-gbk.html. Artikel SEO sebaiknya memperbarui/memperdalam (harga tiket setelah diumumkan, setlist) atau perbarui berita itu, bukan duplikat."
   },
   {
    "id": 27,

@@ -268,11 +268,13 @@
    "kategori": "Feature",
    "topik": "kultur",
    "tag": "Tiket Konser, Tips",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "cara-beli-tiket-konser-aman",
+   "terbit": "2026-12-05"
   },
   {
    "id": 16,
-   "jadwal": "2026-12-05",
+   "jadwal": "2026-12-07",
    "judulKerja": "Euphoria Life Festival 2027 Bandung: lineup dan info tiket",
    "kataKunci": "euphoria life festival 2027",
    "kataKunciTambahan": [
@@ -284,7 +286,7 @@
    "topik": "konser",
    "tag": "Festival, Bandung",
    "status": "rencana",
-   "catatan": "Per 4 Des 2026 baru situs resmi yang memuat tanggal (17–18 April 2027, Bandung); belum ada liputan media besar soal lineup 2027. Kalau masih tipis, tunda."
+   "catatan": "5 Des 2026: situs resmi (Sky Multi Creative) memuat 17–18 April 2027 dan daftar talent di bagian \"Rewind the Experience\" yang kemungkinan lineup edisi lalu; venue (Sumur Bandung, hanya Trip.com) dan harga tiket Snaptix belum terkonfirmasi. Tunda lagi; kalau 7 Des masih tipis, lewati."
   },
   {
    "id": 17,
@@ -300,7 +302,8 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Hindia, Lafa Pratomo, Banda Neira",
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "Sudah ada dua tulisan manusia soal lagu ini (sampaikan-ke-kawan-lafa-pratomo-hindia-banda-neira, sampaikan-ke-kawan-cerita-di-balik-lagu). Hindari duplikat: lewati atau ubah sudut (mis. video klip 8 Des) setelah dicek."
   },
   {
    "id": 18,
@@ -316,7 +319,10 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Musik Indie, Rilisan Baru",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-indie-indonesia-terbaru-desember-2026",
+   "terbit": "2026-12-05",
+   "catatan": "Dimajukan dari jadwal 6 Des karena item 16 ditunda."
   },
   {
    "id": 19,

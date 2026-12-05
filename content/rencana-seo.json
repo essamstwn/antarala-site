@@ -302,8 +302,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Hindia, Lafa Pratomo, Banda Neira",
-   "status": "rencana",
-   "catatan": "Sudah ada dua tulisan manusia soal lagu ini (sampaikan-ke-kawan-lafa-pratomo-hindia-banda-neira, sampaikan-ke-kawan-cerita-di-balik-lagu). Hindari duplikat: lewati atau ubah sudut (mis. video klip 8 Des) setelah dicek."
+   "status": "lewati",
+   "catatan": "Sudah ada dua tulisan manusia soal lagu ini (sampaikan-ke-kawan-lafa-pratomo-hindia-banda-neira, sampaikan-ke-kawan-cerita-di-balik-lagu). Hindari duplikat: lewati atau ubah sudut (mis. video klip 8 Des) setelah dicek.",
+   "alasan": "6 Des 2026: makna lagu sudah dibahas dua tulisan manusia (sampaikan-ke-kawan-cerita-di-balik-lagu, sampaikan-ke-kawan-lafa-pratomo-hindia-banda-neira); belum ada kabar resmi video klip untuk sudut baru."
   },
   {
    "id": 18,
@@ -338,7 +339,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Westlife, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-westlife-jakarta-2027-gbk",
+   "terbit": "2026-12-06"
   },
   {
    "id": 20,
@@ -418,7 +421,10 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Spotify, Industri Musik",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "spotify-wrapped-2026-indonesia",
+   "terbit": "2026-12-06",
+   "catatan": "Data resmi Indonesia diumumkan 3 Des di Spotify Wrapped Live; diterbitkan lebih awal dari jadwal."
   },
   {
    "id": 25,
@@ -515,6 +521,70 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Lagu Natal, Playlist",
+   "status": "rencana"
+  },
+  {
+   "id": 31,
+   "jadwal": "2026-12-13",
+   "judulKerja": "Album iqro' Raim Laode: kenapa jadi album lokal paling banyak diputar 2026",
+   "kataKunci": "album iqro raim laode",
+   "kataKunciTambahan": [
+    "raim laode iqro",
+    "lagu raim laode terbaru"
+   ],
+   "niat": "informasional",
+   "sudut": "Album lokal teratas Spotify Wrapped 2026 Indonesia (Medcom, IDN Times). Verifikasi tanggal rilis, label, tracklist ke sumber resmi; tafsir dari pernyataan Raim, tanpa lirik. Tautkan spotify-wrapped-2026-indonesia.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Raim Laode, Spotify",
+   "status": "rencana"
+  },
+  {
+   "id": 32,
+   "jadwal": "2026-12-13",
+   "judulKerja": "Profil eńau: dari Most Discovered Spotify sampai album baru 2027",
+   "kataKunci": "profil enau penyanyi",
+   "kataKunciTambahan": [
+    "enau sesi potret",
+    "enau album baru"
+   ],
+   "niat": "informasional",
+   "sudut": "Empat gelar Spotify Wrapped 2026, kolaborasi dengan Ari Lesmana. Okezone menyebut eńau menyiapkan album tahun depan: verifikasi ke 2 sumber sebelum menulis. Tautkan enau-titik-jenuh-ari-lesmana.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "eńau, Ari Lesmana",
+   "status": "rencana"
+  },
+  {
+   "id": 33,
+   "jadwal": "2026-12-14",
+   "judulKerja": "Konser BIGBANG Jakarta 2027 di JIS: tanggal, harga tiket, dan cara beli",
+   "kataKunci": "konser bigbang jakarta 2027",
+   "kataKunciTambahan": [
+    "bigbang jis 2027",
+    "tiket bigbang jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Dua malam di JIS Januari 2027 (lihat jadwal-konser-januari-2027-indonesia). Verifikasi promotor, harga, dan jadwal penjualan ke sumber resmi.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "BIGBANG, Konser",
+   "status": "rencana"
+  },
+  {
+   "id": 34,
+   "jadwal": "2026-12-14",
+   "judulKerja": "Makna lagu “kota ini tak sama tanpamu” Nadhif Basalamah",
+   "kataKunci": "makna lagu kota ini tak sama tanpamu",
+   "kataKunciTambahan": [
+    "nadhif basalamah kota ini tak sama tanpamu",
+    "nadhif basalamah album"
+   ],
+   "niat": "informasional",
+   "sudut": "Lagu lokal no. 2 Spotify Wrapped 2026 Indonesia. Tafsir hanya dari pernyataan resmi Nadhif, tanpa lirik; cek tanggal rilis.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Nadhif Basalamah, Spotify",
    "status": "rencana"
   }
  ]

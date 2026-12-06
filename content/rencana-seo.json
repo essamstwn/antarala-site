@@ -285,8 +285,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "Festival, Bandung",
-   "status": "rencana",
-   "catatan": "5 Des 2026: situs resmi (Sky Multi Creative) memuat 17–18 April 2027 dan daftar talent di bagian \"Rewind the Experience\" yang kemungkinan lineup edisi lalu; venue (Sumur Bandung, hanya Trip.com) dan harga tiket Snaptix belum terkonfirmasi. Tunda lagi; kalau 7 Des masih tipis, lewati."
+   "status": "lewati",
+   "catatan": "5 Des 2026: situs resmi (Sky Multi Creative) memuat 17–18 April 2027 dan daftar talent di bagian \"Rewind the Experience\" yang kemungkinan lineup edisi lalu; venue (Sumur Bandung, hanya Trip.com) dan harga tiket Snaptix belum terkonfirmasi. Tunda lagi; kalau 7 Des masih tipis, lewati.",
+   "alasan": "7 Des 2026: venue dan harga tiket resmi ELFEST 2027 masih belum diumumkan (situs resmi & Snaptix hanya memuat 17–18 April 2027 dan lineup awal); terlalu tipis untuk artikel panduan."
   },
   {
    "id": 17,
@@ -357,7 +358,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "TXT, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-txt-jakarta-2027-panduan-moa-bcis",
+   "terbit": "2026-12-07"
   },
   {
    "id": 21,
@@ -373,7 +376,10 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "TOTO, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-toto-jakarta-2027-setlist-tiket",
+   "terbit": "2026-12-07",
+   "catatan": "Diterbitkan lebih awal (jadwal 8 Des) karena item 16 dilewati."
   },
   {
    "id": 22,
@@ -585,6 +591,55 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Nadhif Basalamah, Spotify",
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-15",
+   "judulKerja": "Film 3726 MDPL: sinopsis, pemain, dan kenapa ramai ditonton",
+   "kataKunci": "film 3726 mdpl",
+   "kataKunciTambahan": [
+    "sinopsis 3726 mdpl",
+    "pemain 3726 mdpl",
+    "3726 mdpl penonton"
+   ],
+   "niat": "informasional",
+   "sudut": "Film Indonesia tercepat tembus 1 juta penonton 2026 (lihat film-3726-mdpl-tembus-1-juta-penonton). Perbarui angka Cinepoint terbaru, verifikasi rumah produksi, lokasi syuting, dan novel asli Nurwina Sari ke 2 sumber.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "3726 MDPL, Film Indonesia",
+   "id": 35,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-15",
+   "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
+   "kataKunci": "naruto symphonic experience jakarta",
+   "kataKunciTambahan": [
+    "konser naruto jakarta 2027",
+    "tiket naruto symphonic experience"
+   ],
+   "niat": "informasional",
+   "sudut": "Jakarta masuk Asia Tour 2027 (IDN Times, Medcom 5 Des 2026) tapi tanggal/venue masih 'coming soon'. Tulis hanya kalau tanggal & venue sudah resmi; kalau belum, tunda.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Naruto, Konser",
+   "id": 36,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-16",
+   "judulKerja": "Konser The Script Jakarta 2027: tanggal, venue, dan harga tiket",
+   "kataKunci": "konser the script jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket the script jakarta",
+    "the script seat plan jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Sudah diumumkan (IDN Times, Event Fest). Verifikasi tanggal, venue, harga, dan status tiket ke promotor; tautkan cara-beli-tiket-konser-aman.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "The Script, Konser",
+   "id": 37,
    "status": "rencana"
   }
  ]

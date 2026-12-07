@@ -44,7 +44,9 @@ const enMissing = all.filter(a => !EN[a.slug]).map(a => a.slug);
 if (enStale.length) console.warn("EN perlu diperbarui (versi Indonesia lebih baru):", enStale.join(", "));
 if (enMissing.length) console.warn("EN belum ada terjemahan:", enMissing.join(", "));
 for (const a of all) if (a.autoCover && EN[a.slug]) EN[a.slug].cover = `cover-en-${a.slug}.jpg`; // dibuat di bawah
-const files = Gen.build(list, { ga: "G-LDF85G4VRG", webp: true, en: EN });
+const agenda = fs.existsSync(P("content/agenda.json")) ? JSON.parse(fs.readFileSync(P("content/agenda.json"), "utf8")) : [];
+for (const g of agenda) if (g.slug && !slugs.has(g.slug)) console.warn("Agenda: slug tidak ada:", g.slug, g.nama);
+const files = Gen.build(list, { ga: "G-LDF85G4VRG", webp: true, en: EN, agenda });
 
 fs.rmSync(OUT, { recursive: true, force: true });
 const write = (rel, data) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, data); };

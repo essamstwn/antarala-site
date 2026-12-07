@@ -38,3 +38,7 @@ Berita harian ditulis otomatis oleh Claude tiap pagi, di-build, lalu di-push ke 
 - Build memberi peringatan `EN belum ada terjemahan` / `EN perlu diperbarui` kalau ada tulisan Indonesia yang belum/lebih baru dari terjemahannya.
 - Judul lagu tetap bahasa asli dalam “...”, judul album/film tetap dalam `<i>...</i>`. Jangan pernah menulis lirik.
 - Pratinjau Antarala Editor tidak menampilkan versi English (editor memanggil build tanpa `opts.en`).
+
+
+## Agenda terdekat (beranda)
+`content/agenda.json` berisi daftar acara (konser/festival) yang tanggal dan venue-nya sudah resmi dan sudah punya artikel di situs. Field: `mulai` (YYYY-MM-DD), `selesai` (opsional), `nama`, `venue`, `slug` (artikel yang ditautkan), `label`/`label_en` (opsional, untuk tanggal tidak berurutan, mis. "26, 27 & 29 Des"). Beranda menampilkan 5 acara terdekat yang belum lewat (dihitung saat build, WIB) di kotak "Agenda terdekat" / "Upcoming events".

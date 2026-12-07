@@ -341,6 +341,18 @@ const s=document.querySelector('.strip [aria-current]');if(s)s.scrollIntoView({i
       title: "Antarala — Berita Musik, Opini, dan Kultur Pop Indonesia", desc: "Antarala ngomongin musik, kultur, dan pikiran di antaranya: berita musik Indonesia terbaru, rilisan baru, konser, feature, dan opini.", list: "Sorotan Antarala" }
       : { h1: "Antarala, Indonesian music and pop culture in English", up: "Latest updates", allUp: "All updates", hot: "Trending topics", mus: "Artist or label?", musP: "Send us a brief for your new release. The Antarala team can help plan the campaign: KOLs, creators, ads, and clippers.", musB: "Send a release brief", op: "Opinion", allOp: "All opinion", ft: "Features", allFt: "All features", tp: "Explore topics", n: "stories", ctaH: "Got an opinion you want people to read?", ctaP: "Send us your writing about music, culture, or anything that makes you think. Our team reads every submission (in Indonesian or English).", ctaB: "Send your writing",
       title: "Antarala: Indonesian Music News, Opinion, and Pop Culture", desc: "Indonesian music news in English: new releases, concerts, festivals, features, and opinion from Antarala, the Jakarta-based music and pop culture publication.", list: "Antarala highlights" };
+    // agenda terdekat (opts.agenda dari content/agenda.json; editor tanpa agenda = kotak tidak tampil)
+    const MON = isId ? ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"] : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+    const dm = d => { const [, m, dd] = d.split("-"); return isId ? `${+dd} ${MON[+m - 1]}` : `${MON[+m - 1]} ${+dd}`; };
+    const agLabel = g => {
+      if (isId ? g.label : g.label_en) return isId ? g.label : g.label_en;
+      const a = g.mulai, b = g.selesai && g.selesai !== g.mulai ? g.selesai : "";
+      let t = !b ? dm(a) : a.slice(0, 7) === b.slice(0, 7) ? (isId ? `${+a.slice(8)}–${dm(b)}` : `${dm(a)}–${+b.slice(8)}`) : `${dm(a)}–${dm(b)}`;
+      return a.slice(0, 4) !== today.slice(0, 4) ? `${t} ${a.slice(0, 4)}` : t;
+    };
+    const AG = (opts.agenda || []).filter(g => g && g.mulai && (g.selesai || g.mulai) >= today).sort((p, q) => p.mulai.localeCompare(q.mulai)).slice(0, 5);
+    const agBox = AG.length ? `<div class="bx bx-ag"><h2>${isId ? "Agenda terdekat" : "Upcoming events"}</h2><ol class="ag">${AG.map(g => { const t = ALL.find(x => x.slug === g.slug); const inner = `<span class="ag-d">${e(agLabel(g))}</span><span class="ag-t"><b>${e(g.nama)}</b><small>${e(g.venue || "")}</small></span>`; return `<li>${t ? `<a href="${art(t, R)}">${inner}</a>` : `<div>${inner}</div>`}</li>`; }).join("")}</ol><a class="ag-all" href="${R}${L.tp("konser")}.html">${isId ? "Semua kabar konser" : "All concert news"} ${I.arrow}</a></div>` : "";
     const sec = (h, href, more, inner) => `<section class="sc"><div class="wrap"><div class="sc-hd"><h2>${h}</h2><a href="${href}">${more} ${I.arrow}</a></div>${inner}</div></section>`;
     const body = `<h1 class="sr">${H.h1}</h1>
 ${lead ? `<section class="hero"><div class="wrap hero-g">
@@ -351,6 +363,7 @@ ${lead ? `<section class="hero"><div class="wrap hero-g">
   <div><div class="sc-hd"><h2>${H.up}</h2><a href="${R}${P}update.html">${H.allUp} ${I.arrow}</a></div>
   <div class="rws">${latest.map((a, i) => row(a, R, i + 1)).join("") || `<p class="ls-l">${S.emptyNews}</p>`}</div></div>
   <aside class="up-a">
+    ${agBox}
     ${hot.length ? `<div class="bx"><h2>${H.hot}</h2><div class="chips">${hot.map(t => `<a href="${R}${L.tag}${t.slug}.html">${e(t.nama)}</a>`).join("")}</div></div>` : ""}
     <div class="bx bx-d"><h2>${H.mus}</h2><p>${H.musP}</p><a class="bt bt-l" href="${R}brief.html">${H.musB} ${I.arrow}</a></div>
   </aside>

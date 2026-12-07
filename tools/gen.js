@@ -39,7 +39,9 @@ const TOPIK = {
   film: { nama: "Film & Series", h1: "Film & Series", title: "Film & Series: Kabar dan Ulasan",
     desc: "Kabar film, series, dan soundtrack yang lagi ramai dibicarakan, dari Antarala." },
   kultur: { nama: "Kultur", h1: "Kultur & Gaya Hidup", title: "Kultur Pop & Gaya Hidup",
-    desc: "Tren kultur pop, gaya hidup, dan pikiran-pikiran soal hidup sehari-hari dari Antarala." }
+    desc: "Tren kultur pop, gaya hidup, dan pikiran-pikiran soal hidup sehari-hari dari Antarala." },
+  bola: { nama: "Bola", h1: "Bola", title: "Berita Bola Terbaru dengan Sudut Pandang Antarala",
+    desc: "Kabar sepak bola terbaru, dari Timnas Indonesia, Liga 1, sampai liga dunia, diceritakan dengan sudut pandang khas Antarala." }
 };
 // pengantar halaman tag (opsional): slug tag -> teks. Isi hanya dengan fakta yang pasti.
 const TAG_INFO = {
@@ -61,7 +63,7 @@ const AUTHORS = {
 const ABOUT_EN = "Antarala is an Indonesian music and pop culture publication. We cover new releases and concerts, write features on musicians, and publish personal essays from writers and listeners.";
 const BIO_EN = "Talking music, culture, ideas, and the stories in between.";
 const AUTHORS_EN = { "Essam Setiawan": "Editor-in-chief of Antarala.", "Marsya Miranda": "Staff writer at Antarala.", "Redaksi Antarala": "The Antarala newsroom. We round up the latest music and pop culture news every day, checking each story against at least two credible sources or one official source." };
-const TOPIK_EN = { musik: "music", konser: "concerts", film: "film", kultur: "culture" };
+const TOPIK_EN = { musik: "music", konser: "concerts", film: "film", kultur: "culture", bola: "football" };
 const TAG_EN = { "Rilisan Baru": "New Releases", "Konser": "Concerts", "Jadwal Konser": "Concert Schedule", "Musik Indie": "Indie Music", "Industri Musik": "Music Industry", "Film Musikal": "Musical Film", "Gaya Hidup": "Lifestyle", "Konsumerisme": "Consumerism", "Kaset": "Cassettes", "Olahraga": "Sports", "Eksperimental": "Experimental", "Musik Melayu": "Malay Music", "Festival": "Festivals", "Lagu Viral": "Viral Songs", "Tahun Baru": "New Year", "Album Terbaik": "Best Albums", "Kaleidoskop": "Year in Review", "Tiket Konser": "Concert Tickets", "Tips": "Tips", "Film": "Film" };
 const BULAN_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const tglEn = (d, short) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); if (!m) return ""; const b = BULAN_EN[+m[2] - 1]; return `${short ? b.slice(0, 3) : b} ${+m[3]}, ${m[1]}`; };
@@ -80,7 +82,8 @@ const TOPIK_EN_INFO = {
   musik: { nama: "Music", h1: "Music", title: "Indonesian Music: Releases, Songs, and Artists", desc: "Everything Antarala writes about music: new releases, song meanings, and news on Indonesian and international artists." },
   konser: { nama: "Concerts & Festivals", h1: "Concerts & Festivals", title: "Concerts and Music Festivals in Indonesia", desc: "Concert and festival news from Indonesia: lineups, dates, tickets, and stories from the front row." },
   film: { nama: "Film & Series", h1: "Film & Series", title: "Film and Series: News and Stories", desc: "News on the films, series, and soundtracks people are talking about, from Antarala." },
-  kultur: { nama: "Culture", h1: "Culture & Lifestyle", title: "Pop Culture and Lifestyle", desc: "Pop culture trends, lifestyle, and thoughts on everyday life from Antarala." }
+  kultur: { nama: "Culture", h1: "Culture & Lifestyle", title: "Pop Culture and Lifestyle", desc: "Pop culture trends, lifestyle, and thoughts on everyday life from Antarala." },
+  bola: { nama: "Football", h1: "Football", title: "Football News with an Antarala Angle", desc: "The latest football news, from Indonesia's national team and Liga 1 to the world's top leagues, told with Antarala's own angle." }
 };
 const LANG = {
   id: { code: "id", P: "", html: "id", locale: "id_ID", inL: "id-ID", art: "artikel/", pen: "penulis/", tag: "tag/", tp: k => `topik/${k}`, rubrik: RUBRIK, topik: TOPIK, date: (d, s) => tgl(d, s), about: ABOUT, bio: BIO, tagName: t => t,
@@ -204,9 +207,9 @@ function build(ARTICLES, opts) {
 
   // ---- kerangka halaman
   const SECTIONS = isId ? [["update.html", "Update", "update"], ["opini.html", "Opini", "opini"], ["feature.html", "Feature", "feature"],
-    ["topik/musik.html", "Musik", "musik"], ["topik/konser.html", "Konser", "konser"], ["topik/film.html", "Film", "film"], ["topik/kultur.html", "Kultur", "kultur"]]
+    ["topik/musik.html", "Musik", "musik"], ["topik/konser.html", "Konser", "konser"], ["topik/film.html", "Film", "film"], ["topik/kultur.html", "Kultur", "kultur"], ["topik/bola.html", "Bola", "bola"]]
     : [["en/update.html", "Update", "update"], ["en/opinion.html", "Opinion", "opinion"], ["en/feature.html", "Feature", "feature"],
-    ["en/topic/music.html", "Music", "musik"], ["en/topic/concerts.html", "Concerts", "konser"], ["en/topic/film.html", "Film", "film"], ["en/topic/culture.html", "Culture", "kultur"]];
+    ["en/topic/music.html", "Music", "musik"], ["en/topic/concerts.html", "Concerts", "konser"], ["en/topic/film.html", "Film", "film"], ["en/topic/culture.html", "Culture", "kultur"], ["en/topic/football.html", "Football", "bola"]];
   const ABOUTL = L.about, HOMEP = P + "index.html";
   function page(path, { title, desc, body, active = "", og = "og-antarala.jpg", ld = [], type = "website", robots = "index, follow, max-image-preview:large", head = "", articleMeta = "" }) {
     const root = rootOf(path), A = ast(root);

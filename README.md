@@ -13,7 +13,7 @@ Website statis Antarala. Isinya dibangun dari `content/` jadi HTML siap tayang d
 
 ## Field konten (SEO)
 Selain field lama (slug, judul, ringkas, penulis, kategori, isi, referensi, dst.):
-- `topik`: `musik` | `konser` | `film` | `kultur` (default musik) → halaman `topik/<topik>.html`
+- `topik`: `musik` | `konser` | `film` | `kultur` | `bola` (default musik) → halaman `topik/<topik>.html`
 - `tag`: teks dipisah koma, mis. `"Hindia, Lafa Pratomo, Rilisan Baru"` → halaman `tag/<slug>.html`. Tag yang punya ≥2 tulisan diindeks Google dan otomatis ditautkan dari isi artikel.
 - `judulSeo`: judul pendek ±60 karakter untuk Google (opsional)
 - `faq`: array `[[pertanyaan, jawaban], ...]` (opsional) → bagian "Pertanyaan yang sering ditanyakan" + schema FAQPage. Pakai di artikel SEO.

@@ -11,15 +11,18 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (92 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (94 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
 - [Konser & Festival](https://antarala.co.id/topik/konser.html): Kabar konser dan festival musik di Indonesia: lineup, jadwal, tiket, dan cerita dari depan panggung.
 - [Film & Series](https://antarala.co.id/topik/film.html): Kabar film, series, dan soundtrack yang lagi ramai dibicarakan, dari Antarala.
 - [Kultur](https://antarala.co.id/topik/kultur.html): Tren kultur pop, gaya hidup, dan pikiran-pikiran soal hidup sehari-hari dari Antarala.
+- [Bola](https://antarala.co.id/topik/bola.html): Kabar sepak bola terbaru, dari Timnas Indonesia, Liga 1, sampai liga dunia, diceritakan dengan sudut pandang khas Antarala.
 
 ## Tulisan terbaru
+- [Nathan Tjoe-A-On Main Penuh, Willem II Kalahkan Feyenoord 1-0](https://antarala.co.id/artikel/nathan-tjoe-a-on-willem-ii-kalahkan-feyenoord.html): Nathan Tjoe-A-On main 90 menit saat juru kunci Eredivisie Willem II menang 1-0 atas Feyenoord, kemenangan liga pertama mereka musim ini. (Update, Redaksi Antarala, 2026-12-07)
+- [Persib Comeback, Kalahkan Persebaya 3-1 di Gelora Bung Tomo](https://antarala.co.id/artikel/persib-comeback-kalahkan-persebaya-3-1.html): Sempat tertinggal lewat penalti Francisco Rivera, Persib Bandung balik menang 3-1 atas Persebaya di Gelora Bung Tomo dan kini di posisi kelima. (Update, Redaksi Antarala, 2026-12-07)
 - [Film 3726 MDPL: Sinopsis Tanpa Spoiler, Pemain, dan Cerita Syuting di Rinjani](https://antarala.co.id/artikel/film-3726-mdpl-sinopsis-pemain-lokasi-syuting.html): Film 3726 MDPL udah ditonton lebih dari sejuta orang. Ini sinopsis tanpa spoiler, pemain dan karakternya, novel aslinya, sampai lokasi syutingnya. (Feature, Redaksi Antarala, 2026-12-07)
 - [Avengers: Doomsday Tayang di Indonesia 16 Desember, Dua Hari Lebih Cepat dari Amerika](https://antarala.co.id/artikel/avengers-doomsday-tayang-indonesia-16-desember.html): Avengers: Doomsday tayang di Indonesia mulai 16 Desember 2026. Ini jadwal, presale, bioskop 24 jam, daftar pemain, dan soundtrack-nya. (Feature, Redaksi Antarala, 2026-12-07)
 - [Film Bioskop Desember 2026: Dari 3726 MDPL dan SARA sampai Avengers: Doomsday](https://antarala.co.id/artikel/film-bioskop-desember-2026-jadwal-tayang.html): Daftar film bioskop Desember 2026 yang tanggal tayangnya udah pasti, dari Desember Jani dan SARA sampai Avengers: Doomsday dan Filosofi Teras. (Feature, Redaksi Antarala, 2026-12-07)
@@ -78,8 +81,6 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Slowdive Akhirnya Main di Indonesia, Joyland Sessions 2026 Ditutup Gerimis dan Shoegaze](https://antarala.co.id/artikel/joyland-sessions-2026-slowdive-gbk.html): Joyland Sessions 2026 di GBK City Park jadi panggung pertama Slowdive di Indonesia. Ada gerimis, “Machine Gun”, Float, sampai sapaan Ichiko Aoba. (Update, Redaksi Antarala, 2026-11-30)
 - [Capek Nunggu Negara Berubah? Cerita di Balik “Sampaikan ke Kawan” dari Lafa Pratomo, Hindia, dan Banda Neira](https://antarala.co.id/artikel/sampaikan-ke-kawan-cerita-di-balik-lagu.html): Datang tanpa bahan, pulang bawa lagu soal tetap waras di tengah keadaan. Ini cerita di balik “Sampaikan ke Kawan”, penutup album mini Garis Tegak. (Feature, Marsya Miranda, 2026-11-30)
 - [Masih Sayang Tapi Harus Udahan? Good Morning Everyone Bikin Lagunya Lewat “SUDAH”](https://antarala.co.id/artikel/good-morning-everyone-sudah.html): Setelah EP KALAH bareng Fiersa Besari, GME nutup ceritanya lewat “SUDAH”. Lagu soal berhenti maksa, dibungkus rasa pop boyband awal 2000-an. (Feature, Marsya Miranda, 2026-11-30)
-- [Nembak Gebetan Pakai Bahasa Jepang di Tokyo, Sundanis Jadikan Lagu “Boleh Dong”](https://antarala.co.id/artikel/sundanis-boleh-dong.html): Single baru Sundanis lahir dari momen dia nyatain perasaan di Tokyo. Hip-hop dicampur bass ala dangdut lawas, buat kamu yang masih ragu nembak. (Feature, Marsya Miranda, 2026-11-30)
-- [Masih Nyimpen Surat dan Hadiah Valentine? Ruth Garcia Bikin EP-nya Lewat “Memory Jar”](https://antarala.co.id/artikel/ruth-garcia-memory-jar.html): EP berbahasa Indonesia pertama Ruth Garcia. Lima lagu yang disusun kayak toples kenangan, dari PDKT sampai patah hati, dengan rasa pop 90-an dan 2000-an. (Feature, Marsya Miranda, 2026-11-30)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

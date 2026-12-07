@@ -686,7 +686,9 @@
    "topik": "konser",
    "tag": "BTS, Konser, Tiket Konser, K-Pop",
    "id": 38,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "penukaran-tiket-konser-bts-jakarta-wristband",
+   "terbit": "2026-12-08"
   },
   {
    "jadwal": "2026-12-08",
@@ -703,7 +705,9 @@
    "topik": "musik",
    "tag": "Olivia Dean, Sienna Spiro, LaLaLa Fest, Industri Musik",
    "id": 39,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "nominasi-grammy-2027-daftar-lengkap",
+   "terbit": "2026-12-08"
   },
   {
    "jadwal": "2026-12-09",
@@ -907,6 +911,57 @@
    "topik": "konser",
    "tag": "Konser, Tiket Konser",
    "id": 51,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-15",
+   "judulKerja": "Cara ke ICE BSD City naik transportasi umum: KRL, bus, dan tips pulang malam habis konser",
+   "kataKunci": "cara ke ice bsd naik krl",
+   "kataKunciTambahan": [
+    "rute ke ice bsd",
+    "ice bsd naik transjakarta",
+    "stasiun terdekat ice bsd"
+   ],
+   "niat": "informasional",
+   "sudut": "Panduan evergreen untuk penonton LaLaLa Fest 2027 (17 Jan) dan konser lain di ICE BSD. Verifikasi rute dan jadwal ke situs resmi KAI Commuter, Transjakarta/feeder BSD, dan info resmi ICE; jangan tulis jam operasional yang tidak terkonfirmasi. Tautkan artikel LaLaLa Fest dan cara-beli-tiket-konser-aman.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "LaLaLa Fest, Konser, Tips",
+   "id": 52,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-15",
+   "judulKerja": "Spider-Man: Beyond the Spider-Verse tayang kapan? Tanggal rilis, pemain, dan isi trailer",
+   "kataKunci": "spider-man beyond the spider-verse tayang",
+   "kataKunciTambahan": [
+    "beyond the spider-verse rilis",
+    "trailer beyond the spider-verse",
+    "beyond the spider-verse indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Trailer rilis 7 Des 2026; tanggal tayang 18 Juni 2027 (Gizmodo, BroadwayWorld). Konfirmasi ke kanal resmi Sony Pictures dan jadwal Indonesia (Sony Pictures Indonesia/jaringan bioskop) bila sudah ada; kalau tanggal Indonesia belum ada, tulis jujur. Sudut: musik/soundtrack Spider-Verse sebelumnya.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "Soundtrack Film",
+   "id": 53,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-16",
+   "judulKerja": "Malam tahun baru 2027 di Jakarta: lokasi panggung, bintang tamu, dan transportasi Rp1",
+   "kataKunci": "malam tahun baru 2027 jakarta",
+   "kataKunciTambahan": [
+    "acara tahun baru jakarta 2027",
+    "lokasi tahun baru jakarta",
+    "denny caknan tahun baru"
+   ],
+   "niat": "informasional",
+   "sudut": "Lanjutan berita denny-caknan-malam-tahun-baru-2027-jakarta. Terbitkan hanya kalau Pemprov DKI sudah mengumumkan titik panggung/lineup resmi; kalau belum, tunda. Pertimbangkan memperbarui konser-tahun-baru-2027-jakarta daripada membuat baru.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Tahun Baru, Denny Caknan, Konser",
+   "id": 54,
    "status": "rencana"
   }
  ]

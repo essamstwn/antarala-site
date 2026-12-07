@@ -419,10 +419,17 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
     const SA = isId ? { also: "Baca juga", refs: "Referensi", play: "Putar video YouTube", thumb: "Cuplikan video YouTube resmi", ytc: "Video resmi via YouTube", ig: "Lihat postingan aslinya di Instagram →", key: "Intinya", upd: "Diperbarui", faq: "Pertanyaan yang sering ditanyakan", tags: "Tag", share: "Bagikan", copy: "Salin tautan", copied: "Tautan disalin", wrote: "Ditulis oleh", all: x => `Semua ${x.toLowerCase()}` }
       : { also: "Also read", refs: "References", play: "Play YouTube video", thumb: "Official YouTube video thumbnail", ytc: "Official video via YouTube", ig: "See the original post on Instagram →", key: "Key points", upd: "Updated", faq: "Frequently asked questions", tags: "Tags", share: "Share", copy: "Copy link", copied: "Link copied", wrote: "Written by", all: x => `All ${x.toLowerCase()}` };
     const rel = ALL.filter(x => x !== a).map(x => [x, score(a, x)]).sort((p, q) => q[1] - p[1] || byDate(p[0], q[0])).map(x => x[0]);
-    const inline = rel[0];
+    // "Baca juga" di tengah tulisan: lewati tulisan yang sudah ditautkan di isi
+    const linked = new Set(((a.isi || []).map(b => b[1]).join(" ").match(/artikel\/[a-z0-9-]+\.html/g) || []).map(x => x.slice(8, -5)));
+    const relFree = rel.filter(x => !linked.has(x.slug));
     const blocks = (a.isi || []).map(b => b[0] === "p" ? `<p>${b[1]}</p>` : b[0] === "h" ? `<h2>${b[1]}</h2>` : `<blockquote><p>${b[1]}</p>${b[2] ? `<cite>${b[2]}</cite>` : ""}</blockquote>`);
     const pIdx = []; blocks.forEach((h, i) => { if (h.startsWith("<p>")) pIdx.push(i); });
-    if (inline && pIdx.length >= 5) blocks.splice(pIdx[2] + 1, 0, `<aside class="rj"><span>${SA.also}</span><a href="${art(inline, root)}">${inline.judul}</a></aside>`);
+    const rjBox = x => `<aside class="rj"><span>${SA.also}</span><a href="${art(x, root)}">${x.judul}</a></aside>`;
+    const inl = [];
+    if (relFree[0] && pIdx.length >= 4 && score(a, relFree[0]) >= 2) inl.push([pIdx[2], relFree[0]]);
+    if (relFree[1] && pIdx.length >= 9 && score(a, relFree[1]) >= 3) inl.push([pIdx[Math.floor(pIdx.length * 2 / 3)], relFree[1]]);
+    inl.sort((p, q) => q[0] - p[0]).forEach(([i, x]) => blocks.splice(i + 1, 0, rjBox(x)));
+    const used = new Set(inl.map(x => x[1]));
     const bodyHtml = autolink(blocks.join("\n"), a, root, 3);
     const refs = (a.referensi || []).length ? `<section class="refs"><h2>${SA.refs}</h2><ol>${a.referensi.map(x => `<li>${x[0]}${x[1] ? ` — <a href="${e(x[1])}" target="_blank" rel="noopener nofollow">${e(String(x[1]).replace(/^https?:\/\/(www\.)?/, "").split("/")[0])}</a>` : ""}</li>`).join("")}</ol></section>` : "";
     const ytId = (String(a.yt || "").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/) || [])[1];
@@ -475,7 +482,7 @@ ${refs}
 </div>
 </article>
 <section class="sc"><div class="wrap"><div class="sc-hd"><h2>${SA.also}</h2><a href="${root}${P}${r.slug}.html">${SA.all(r.nama)} ${I.arrow}</a></div>
-<div class="g3">${rel.slice(1, 4).map(o => card(o, root)).join("")}</div></div></section>
+<div class="g3">${rel.filter(o => !used.has(o)).slice(0, 6).map(o => card(o, root)).join("")}</div></div></section>
 <script>{document.querySelectorAll('[data-sh=cp]').forEach(b=>b.onclick=()=>{const t=document.querySelector('.sh-t');navigator.clipboard.writeText(location.href).then(()=>t.textContent='${SA.copied}',()=>t.textContent=location.href)});
 document.querySelectorAll('.yt-f').forEach(f=>f.querySelector('button').onclick=()=>{f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+f.dataset.id+'?autoplay=1" title="Video YouTube" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'});}</script>`;
     const heroPre = opts.webp && !opts.img ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${srcset(a, root)}" imagesizes="(max-width: 900px) 100vw, 900px" fetchpriority="high">\n` : "";

@@ -618,7 +618,7 @@ q.value=new URLSearchParams(location.search).get('q')||'';let tm;q.addEventListe
 <div class="g3" style="margin-top:32px">${ALL.slice(0, 3).map(a => card(a, "/")).join("")}</div></div></section>` }).replace(/href="\.\/"/g, 'href="/"').replace(/(href|src|srcset)="(?!https?:|\/|#|mailto:|data:)/g, '$1="/');
 
   // pengalihan halaman lama (cadangan kalau .htaccess tidak jalan; ditimpa kalau halaman aslinya ada)
-  const legacy = { "berita.html": "update.html", "artikel-opini.html": "opini.html", "artikel-feature.html": "feature.html", "artikel-opini-2.html": "opini.html", "opini-2.html": "opini.html", "opini-3.html": "opini.html", "artikel/kepala-4-mcr-masih-bikin-merinding.html": "artikel/konser-my-chemical-romance-jis-kepala-4.html" };
+  const legacy = { "berita.html": "update.html", "artikel-opini.html": "opini.html", "artikel-feature.html": "feature.html", "artikel-opini-2.html": "opini.html", "opini-2.html": "opini.html", "opini-3.html": "opini.html", "artikel/kepala-4-mcr-masih-bikin-merinding.html": "artikel/konser-my-chemical-romance-jis-kepala-4.html", "penulis/mamix.html": "penulis/miks-primanda.html", "en/author/mamix.html": "en/author/miks-primanda.html" };
   for (const [from, to] of Object.entries(legacy)) if (!out[from]) out[from] = `<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Antarala</title><link rel="canonical" href="${SITE}${to}"><meta name="robots" content="noindex, follow"><meta http-equiv="refresh" content="0; url=${SITE}${to}"></head><body><a href="${SITE}${to}">Lanjut ke halaman baru</a></body></html>`;
   } // akhir halaman khusus Indonesia
 

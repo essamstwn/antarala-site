@@ -395,7 +395,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Bimbim, Slank",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-generasi-rubah-bimbim-daftar-lagu-cerita",
+   "terbit": "2026-12-07"
   },
   {
    "id": 23,
@@ -411,7 +413,9 @@
    "kategori": "Feature",
    "topik": "film",
    "tag": "SARA, Desember Jani, Film",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "film-bioskop-desember-2026-jadwal-tayang",
+   "terbit": "2026-12-07"
   },
   {
    "id": 24,
@@ -446,7 +450,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "IU, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-iu-jakarta-2027-jis-tiket",
+   "terbit": "2026-12-07"
   },
   {
    "id": 26,
@@ -462,8 +468,10 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "L'Arc~en~Ciel, Konser",
-   "status": "rencana",
-   "catatan": "Berita dasar sudah terbit 4 Des: /artikel/larc-en-ciel-konser-jakarta-2027-stadion-madya-gbk.html. Artikel SEO sebaiknya memperbarui/memperdalam (harga tiket setelah diumumkan, setlist) atau perbarui berita itu, bukan duplikat."
+   "status": "terbit",
+   "catatan": "Berita dasar sudah terbit 4 Des: /artikel/larc-en-ciel-konser-jakarta-2027-stadion-madya-gbk.html. Artikel SEO sebaiknya memperbarui/memperdalam (harga tiket setelah diumumkan, setlist) atau perbarui berita itu, bukan duplikat.",
+   "slug": "konser-larc-en-ciel-jakarta-2027-harga-tiket-seat-plan",
+   "terbit": "2026-12-07"
   },
   {
    "id": 27,
@@ -479,7 +487,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Nadin Amizah, Album Terbaik",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-nadin-amizah-laika-yang-ditinggalkan",
+   "terbit": "2026-12-07"
   },
   {
    "id": 28,
@@ -495,7 +505,9 @@
    "kategori": "Feature",
    "topik": "film",
    "tag": "Marvel, Sienna Spiro, Soundtrack Film",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "avengers-doomsday-tayang-indonesia-16-desember",
+   "terbit": "2026-12-07"
   },
   {
    "id": 29,
@@ -511,7 +523,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Bernadya, Album Terbaik",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-bernadya-semoga-hanya-di-mimpi-tracklist",
+   "terbit": "2026-12-07"
   },
   {
    "id": 30,
@@ -527,7 +541,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Lagu Natal, Playlist",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-natal-terpopuler-klasik-dan-indonesia",
+   "terbit": "2026-12-07"
   },
   {
    "id": 31,
@@ -543,7 +559,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Raim Laode, Spotify",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-iqro-raim-laode",
+   "terbit": "2026-12-07"
   },
   {
    "id": 32,
@@ -559,7 +577,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "eńau, Ari Lesmana",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-enau-penyanyi-sesi-potret",
+   "terbit": "2026-12-07"
   },
   {
    "id": 33,
@@ -575,7 +595,9 @@
    "kategori": "Feature",
    "topik": "konser",
    "tag": "BIGBANG, Konser",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-bigbang-jakarta-2027-jis-tiket",
+   "terbit": "2026-12-07"
   },
   {
    "id": 34,
@@ -591,7 +613,9 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Nadhif Basalamah, Spotify",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "makna-lagu-kota-ini-tak-sama-tanpamu-nadhif",
+   "terbit": "2026-12-07"
   },
   {
    "jadwal": "2026-12-15",
@@ -608,10 +632,12 @@
    "topik": "film",
    "tag": "3726 MDPL, Film Indonesia",
    "id": 35,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "film-3726-mdpl-sinopsis-pemain-lokasi-syuting",
+   "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-15",
+   "jadwal": "2026-12-09",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -624,7 +650,8 @@
    "topik": "konser",
    "tag": "Naruto, Konser",
    "id": 36,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang."
   },
   {
    "jadwal": "2026-12-16",
@@ -640,6 +667,246 @@
    "topik": "konser",
    "tag": "The Script, Konser",
    "id": 37,
+   "status": "terbit",
+   "slug": "konser-the-script-jakarta-2027-indonesia-arena",
+   "terbit": "2026-12-07"
+  },
+  {
+   "jadwal": "2026-12-08",
+   "judulKerja": "Cara tukar tiket konser BTS Jakarta: jadwal, lokasi, dan syarat penukaran wristband",
+   "kataKunci": "penukaran tiket konser bts jakarta",
+   "kataKunciTambahan": [
+    "jadwal tukar wristband bts gbk",
+    "syarat penukaran tiket bts",
+    "lokasi penukaran tiket bts"
+   ],
+   "niat": "informasional",
+   "sudut": "Panduan praktis per hari konser (26/27/29 Des) dalam bentuk tabel, beda dari artikel konser-bts-jakarta-2026-gbk-tiket yang fokus harga. Sumber: IDX Channel 2 Des 2026: penukaran di Hall Basket GBK (Gate 2/5/10), 21–29 Des; jadwal per tanggal konser; bawa e-voucher + ID asli dengan nama sama persis. Verifikasi ke IG/situs resmi iMe Indonesia & tiket.com sebelum terbit (jam bisa berubah). Tautkan artikel BTS & cara-ke-GBK.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "BTS, Konser, Tiket Konser, K-Pop",
+   "id": 38,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-08",
+   "judulKerja": "Nominasi Grammy 2027: Olivia Dean, Sienna Spiro, dan kategori Asia yang wajib dipantau",
+   "kataKunci": "nominasi grammy 2027",
+   "kataKunciTambahan": [
+    "grammy 2027 kapan",
+    "daftar nominasi grammy awards 2027",
+    "best new artist grammy 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Sudut Indonesia: nominasi musisi yang punya tag/konser di sini (Olivia Dean 6 nominasi & headliner LaLaLa Fest 17 Jan; Sienna Spiro di Best New Artist, lagu Avengers: Doomsday) + kategori Best Asian Pop Music Performance (LiSA, IVE, KiiiKiii, BINI, SB19, BABYMETAL). Tidak ada nominee Indonesia: tulis jujur. Sumber: CNN Indonesia 16 Nov 2026 (Raye 11 nominasi, Rosalía 9; upacara 7 Feb 2027, Crypto.com Arena LA); The Fader 16 Nov 2026. Cek ulang daftar di grammy.com.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Olivia Dean, Sienna Spiro, LaLaLa Fest, Industri Musik",
+   "id": 39,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-09",
+   "judulKerja": "Setlist konser BTS Arirang: lagu-lagu yang dibawakan sebelum Jakarta",
+   "kataKunci": "setlist konser bts arirang",
+   "kataKunciTambahan": [
+    "setlist bts jakarta 2026",
+    "lagu konser bts arirang tour",
+    "bts arirang tour setlist"
+   ],
+   "niat": "informasional",
+   "sudut": "Bantu ARMY hafalan sebelum GBK 26/27/29 Des: setlist yang SUDAH dibawakan di kota lain (bukan tebakan untuk Jakarta; sebut bisa berubah). Sumber: setlist.fm 16 Apr 2026 (pembuka Goyang 9 Apr: 23 lagu, 2 babak + encore 7 lagu, 5 debut live termasuk Hooligan, Into the Sun; Butter & Dynamite di encore); NME review Goyang; Official Charts (setlist London). Cocokkan dengan setlist kota Asia terbaru sebelum terbit. Sediakan playlist.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "BTS, Konser, K-Pop, Playlist",
+   "id": 40,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-09",
+   "judulKerja": "Cara ke GBK naik MRT, KRL, dan TransJakarta buat nonton konser",
+   "kataKunci": "cara ke gbk naik transportasi umum",
+   "kataKunciTambahan": [
+    "stasiun mrt terdekat gbk",
+    "cara ke gbk naik krl",
+    "naik mrt ke gbk turun di mana"
+   ],
+   "niat": "informasional",
+   "sudut": "Panduan evergreen per gerbang (Pintu 1, 5–7, 8) + rute pulang malam, dipakai ulang untuk BTS (26–29 Des) dan Westlife (23 Jan). Sumber: Popbela 18 Nov 2026: MRT Istora Mandiri ±300 m ke Pintu 5–7, MRT Senayan Mastercard ±700 m ke Pintu 1, MRT Bendungan Hilir ±1,4 km; KRL Palmerah 2–2,7 km; TransJakarta 8C/1B. Verifikasi jam operasional MRT/KRL & perpanjangan saat konser dari akun resmi MRT Jakarta/KAI Commuter menjelang acara.",
+   "kategori": "Feature",
+   "topik": "kultur",
+   "tag": "Konser, Tips, BTS, Westlife",
+   "id": 41,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-10",
+   "judulKerja": "Jadwal konser K-pop di Indonesia 2027 yang sudah resmi",
+   "kataKunci": "konser kpop 2027 indonesia",
+   "kataKunciTambahan": [
+    "jadwal konser kpop jakarta 2027",
+    "konser kpop januari 2027",
+    "daftar konser kpop 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Daftar hanya yang tanggal+venue resmi, tautkan artikel per konser (BIGBANG, IU, TXT). Sumber: Soompi 2027 K-Pop Tour Masterlist (terbit 21 Okt, diperbarui 3 Des 2026): N.Flying 10 Jan Hall Basket GBK; BIGBANG 16–17 Jan JIS; AKMU 23 Jan The Kasablanka Hall; ENHYPEN 23 Jan JIS; EXO-KASE 30 Jan Beach City International Stadium; TXT 20 Mar; IU 8–9 Mei JIS. Cek tiap konser ke akun promotor; buang yang belum pasti.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "K-Pop, Konser, Jadwal Konser, BIGBANG, IU, TXT",
+   "id": 42,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-10",
+   "judulKerja": "Konser ENHYPEN Jakarta 2027 Blood Saga di JIS: tanggal, harga tiket, dan cara ke venue",
+   "kataKunci": "konser enhypen jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket enhypen jakarta 2027",
+    "enhypen blood saga jakarta",
+    "harga tiket enhypen jis"
+   ],
+   "niat": "informasional",
+   "sudut": "Belum ada di situs. Sumber: Indonesia.travel (event ENHYPEN Jakarta): Sabtu 23 Jan 2027, JIS, promotor PK Entertainment, 8 kategori Rp1.450.000 (CAT 7)–Rp3.650.000 (VIP), presale ENGENE 11 Jul, umum 13 Jul 2026 di Loket.com; Soompi masterlist (diperbarui 3 Des 2026). ENHYPEN juga Fans' Choice MAMA 2026 (CNN Indonesia 22 Nov). Cek status tiket (sold out/sisa) & seat plan ke PK Entertainment. Tautkan cara-ke-JIS & cara-beli-tiket-konser-aman.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "K-Pop, Konser, JIS, Tiket Konser",
+   "id": 43,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-11",
+   "judulKerja": "Cara ke JIS naik KRL lewat Stasiun JIS: rute, waktu tempuh, dan tips pulang konser",
+   "kataKunci": "cara ke jis naik krl",
+   "kataKunciTambahan": [
+    "stasiun jis",
+    "cara ke jis naik transportasi umum",
+    "rute krl ke jis"
+   ],
+   "niat": "informasional",
+   "sudut": "Panduan yang belum ada di situs, relevan untuk BIGBANG (16–17 Jan), ENHYPEN (23 Jan), Maroon 5 (5 Feb), IU (8–9 Mei). Sumber: detikNews 23 Jun 2026: Stasiun JIS diresmikan 22 Jun 2026, di antara Tanjung Priok–Ancol; saat ini satu peron, kereta dari Jakarta Kota ke Tanjung Priok (±45 mnt, tiap 30 mnt) lalu balik ke JIS (±5 mnt). Verifikasi jadwal terbaru, jam operasional malam & rekayasa saat konser ke KAI Commuter/JIS; tambahkan opsi TransJakarta/shuttle resmi bila diumumkan.",
+   "kategori": "Feature",
+   "topik": "kultur",
+   "tag": "JIS, Konser, Tips, BIGBANG, IU",
+   "id": 44,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-11",
+   "judulKerja": "Konser Maroon 5 Jakarta 2027 di JIS: tanggal, harga tiket, dan yang perlu disiapkan",
+   "kataKunci": "konser maroon 5 jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket maroon 5 jakarta 2027",
+    "harga tiket maroon 5 jis",
+    "maroon 5 jis 5 februari"
+   ],
+   "niat": "informasional",
+   "sudut": "Konser besar terdekat Feb 2027 yang belum ada di situs. Sumber: CNN Indonesia 4 Agu 2026 (5 Feb 2027, JIS); Bloomberg Technoz (±Okt 2026): promotor Temgmt, situs maroon5jakarta2027.com, presale 26–28 Agu, umum 29 Agu 2026, harga Rp1.250.000 (CAT 7)–Rp4.900.000 (Early Entry), belum termasuk pajak 10% + platform 6%. Cek status tiket & aturan venue ke promotor. Tautkan cara-ke-JIS.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, JIS, Tiket Konser",
+   "id": 45,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-12",
+   "judulKerja": "Makna lagu \"Kepala, Pundak, Kerja Lagi\" Sal Priadi, pemenang Piala Citra 2026",
+   "kataKunci": "makna lagu kepala pundak kerja lagi",
+   "kataKunciTambahan": [
+    "lirik kepala pundak kerja lagi sal priadi",
+    "sal priadi piala citra 2026",
+    "lagu monster pabrik rambut"
+   ],
+   "niat": "informasional",
+   "sudut": "Momen: Sal Priadi menang Pencipta Lagu Tema Asli Terbaik FFI 2026 (Popbela 24 Nov 2026; malam Piala Citra 20 Nov, JIExpo). Tafsir HANYA dari pernyataan resmi Sal (judul berita Qoo10 & Times Indonesia menyebut lagu lahir dari keresahan soal kerja dan dibuat spontan saat syuting Monster Pabrik Rambut; halaman gagal diambil, jadi cari kutipan langsung dari wawancara/IG Sal atau rilis resmi sebelum menulis). Jangan kutip lirik panjang. Hindari bagian politik dari malam FFI.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Sal Priadi, Soundtrack Film, Film Indonesia",
+   "id": 46,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-12",
+   "judulKerja": "Tips nonton konser di stadion: barang yang boleh dibawa, outfit, dan cara pulang aman",
+   "kataKunci": "tips nonton konser di stadion",
+   "kataKunciTambahan": [
+    "barang yang dilarang dibawa ke konser",
+    "tips nonton konser pertama kali",
+    "apa saja yang dibawa saat nonton konser"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen untuk musim stadion Des 2026–Mei 2027 (BTS GBK, BIGBANG/ENHYPEN/Maroon 5/IU di JIS, Westlife GBK). Ambil aturan barang dari pengumuman resmi promotor/venue terbaru (iMe untuk BTS, PK Entertainment, Temgmt) dan sebut sumbernya per poin; jangan generalisasi. Tautkan cara-beli-tiket-konser-aman, cara-ke-GBK, cara-ke-JIS.",
+   "kategori": "Feature",
+   "topik": "kultur",
+   "tag": "Konser, Tips, Tiket Konser",
+   "id": 47,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-13",
+   "judulKerja": "Film Menari dengan Bayangan: adaptasi album Hindia, pemain, dan jadwal tayang",
+   "kataKunci": "film menari dengan bayangan",
+   "kataKunciTambahan": [
+    "pemain film menari dengan bayangan",
+    "film hindia menari dengan bayangan kapan tayang",
+    "film album hindia"
+   ],
+   "niat": "informasional",
+   "sudut": "Hindia tag terkuat di situs + Palari Films sudah ada tag. Sumber: Antara Megapolitan 3 Apr 2026 (diumumkan 2 Apr di Museum Macan; Palari Films, sutradara Edwin, Baskara produser eksekutif; kutipan Baskara soal \"perjalanan baru\"); MartinCID 22 Nov 2026 (5 pemeran: Rafly Altama, Hyori Mika, Muzakki Ramdhan, Daffa Saputra, Freya JKT48; tayang musim panas 2027). Pemain & jadwal WAJIB dicek ke IG Palari Films/Hindia (sumber kedua masih blog asing). Jangan tebak isi cerita.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "Hindia, Palari Films, Film Indonesia",
+   "id": 48,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-13",
+   "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
+   "kataKunci": "jadwal konser februari 2027",
+   "kataKunciTambahan": [
+    "konser februari 2027 jakarta",
+    "daftar konser februari 2027",
+    "konser bulan februari 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Lanjutan seri jadwal-konser-desember-2026 & januari-2027 (pola yang sudah terbukti). Awal: Maroon 5 5 Feb JIS (CNN Indonesia 4 Agu 2026), KLBB Festival 27–28 Feb Stadion Madya GBK (sudah di festival-musik-2027-indonesia). Sapu ulang pengumuman promotor & InvestorTrust 26 Nov 2026 saat menulis; masukkan hanya yang tanggal+venue resmi.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, Jadwal Konser",
+   "id": 49,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-14",
+   "judulKerja": "Konser terbaik 2026 di Indonesia versi Antarala",
+   "kataKunci": "konser terbaik 2026",
+   "kataKunciTambahan": [
+    "konser paling berkesan 2026",
+    "rekap konser 2026 indonesia",
+    "konser 2026 indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Rekap kurasi redaksi (beda dari kaleidoskop-musik-2026 yang umum): pilih konser yang sudah berlangsung dan diliput situs, mis. My Chemical Romance JIS 22 Nov, Joyland Sessions/Slowdive GBK, Cowboy Festival GBK, 5SOS Indonesia Arena 6 Des, Syahrini & d'Masiv di Tennis Indoor. Alasan pilihan dari fakta (penonton, setlist, produksi), bukan gosip. BTS (26–29 Des) belum terjadi saat terbit: sebut sebagai penutup tahun, perbarui setelahnya.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, Kaleidoskop, My Chemical Romance, Joyland Sessions",
+   "id": 50,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-14",
+   "judulKerja": "Konser M2M Jakarta 2027 di Tennis Indoor Senayan: tanggal dan harga tiket",
+   "kataKunci": "konser m2m jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket m2m jakarta 2027",
+    "m2m two tour jakarta",
+    "harga tiket m2m"
+   ],
+   "niat": "informasional",
+   "sudut": "Nostalgia milenial, belum ada di situs. Sumber: CNN Indonesia 17 Okt 2026: M2M TWO Tour 2027, 10 Apr 2027, Tennis Indoor Senayan, promotor Akselerasi Entertainment, penjualan 26 Okt 2026 via m2minjakarta; harga Rp1.250.000 (CAT 2)–Rp2.250.000 (CAT 3), belum termasuk biaya ±20%; InvestorTrust 26 Nov 2026. Cek status tiket ke promotor. Tautkan cara-beli-tiket-konser-aman.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, Tiket Konser",
+   "id": 51,
    "status": "rencana"
   }
  ]

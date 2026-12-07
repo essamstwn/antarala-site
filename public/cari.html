@@ -29,7 +29,7 @@
 <link rel="alternate" type="application/rss+xml" title="Antarala" href="https://antarala.co.id/feed.xml">
 <link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=1796598103">
+<link rel="stylesheet" href="assets/style.css?v=1796609904">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDF85G4VRG"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LDF85G4VRG');</script>
@@ -69,7 +69,7 @@ async function run(){const v=q.value.trim();history.replaceState(null,'',v?'?q='
 if(!D){try{D=await (await fetch('search.json')).json()}catch(e){sm.textContent='Pencarian belum bisa dimuat.';return}}
 const w=n(v).split(/\s+/).filter(Boolean),r=D.filter(a=>{const h=n(a.t+' '+a.d+' '+a.g+' '+a.p+' '+a.r);return w.every(k=>h.includes(k))});
 sm.textContent=r.length?r.length+' hasil untuk “'+v+'”':'Tidak ada hasil untuk “'+v+'”. Coba kata kunci lain.';
-sr.innerHTML=r.slice(0,30).map(a=>'<article class="cd"><a class="cd-ph" href="'+a.u+'" tabindex="-1" aria-hidden="true"><img src="'+a.i+'" alt="" loading="lazy"></a><div class="cd-tx"><div class="kk"><span class="rb">'+x(a.r)+'</span><span class="mt">'+x(a.dt)+'</span></div><h2 class="cd-h"><a href="'+a.u+'">'+x(a.t)+'</a></h2><p class="cd-p">'+x(a.d)+'</p></div></article>').join('')}
+sr.innerHTML=r.slice(0,30).map(a=>'<article class="cd"><a class="cd-ph" href="'+a.u+'" tabindex="-1" aria-hidden="true"><img src="'+a.i+'" alt="'+x(a.t)+'" loading="lazy"></a><div class="cd-tx"><div class="kk"><span class="rb">'+x(a.r)+'</span><span class="mt">'+x(a.dt)+'</span></div><h2 class="cd-h"><a href="'+a.u+'">'+x(a.t)+'</a></h2><p class="cd-p">'+x(a.d)+'</p></div></article>').join('')}
 q.value=new URLSearchParams(location.search).get('q')||'';let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,200)});document.querySelector('.srch-l').onsubmit=ev=>{ev.preventDefault();run()};run();}</script>
 </main>
 <footer class="ft"><div class="wrap">

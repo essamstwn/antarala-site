@@ -724,7 +724,9 @@
    "topik": "konser",
    "tag": "BTS, Konser, K-Pop, Playlist",
    "id": 40,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "setlist-konser-bts-arirang-jakarta",
+   "terbit": "2026-12-08"
   },
   {
    "jadwal": "2026-12-09",
@@ -741,7 +743,9 @@
    "topik": "kultur",
    "tag": "Konser, Tips, BTS, Westlife",
    "id": 41,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "cara-ke-gbk-naik-transportasi-umum",
+   "terbit": "2026-12-08"
   },
   {
    "jadwal": "2026-12-10",

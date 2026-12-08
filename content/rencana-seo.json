@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-09",
+   "jadwal": "2026-12-11",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi."
   },
   {
    "jadwal": "2026-12-16",
@@ -779,7 +779,9 @@
    "topik": "konser",
    "tag": "K-Pop, Konser, JIS, Tiket Konser",
    "id": 43,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-enhypen-jakarta-2027-jis-tiket",
+   "terbit": "2026-12-09"
   },
   {
    "jadwal": "2026-12-11",
@@ -813,7 +815,9 @@
    "topik": "konser",
    "tag": "Konser, JIS, Tiket Konser",
    "id": 45,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-maroon-5-jakarta-2027-jis-tiket",
+   "terbit": "2026-12-09"
   },
   {
    "jadwal": "2026-12-12",
@@ -966,6 +970,231 @@
    "topik": "konser",
    "tag": "Tahun Baru, Denny Caknan, Konser",
    "id": 54,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-17",
+   "judulKerja": "Lagu bertema Desember dari musisi Indonesia, dari yang galau sampai yang hangat",
+   "kataKunci": "lagu desember indonesia",
+   "kataKunciTambahan": [
+    "lagu tentang desember",
+    "lagu desember galau",
+    "playlist desember"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen musiman. Daftar lagu Indonesia berjudul/bertema Desember (mis. Efek Rumah Kaca “Desember”, Bimbim “Desember Lagi”), makna dari pernyataan resmi, tanpa lirik. Verifikasi tahun rilis & album tiap lagu.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Playlist, Bimbim, Slank",
+   "id": 55,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-17",
+   "judulKerja": "Makna lagu “Desember Lagi” Bimbim: cerita personal di album Generasi Rubah",
+   "kataKunci": "makna lagu desember lagi bimbim",
+   "kataKunciTambahan": [
+    "desember lagi bimbim",
+    "lagu baru bimbim slank"
+   ],
+   "niat": "informasional",
+   "sudut": "IDN Times sudah membahas; pakai pernyataan Bimbim di wawancara/rilis resmi, tanpa lirik. Tautkan album-generasi-rubah-bimbim-daftar-lagu-cerita & bimbim-slank-album-solo-generasi-rubah.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Bimbim, Slank",
+   "id": 56,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-18",
+   "judulKerja": "Konser AKMU Jakarta 2027 di The Kasablanka Hall: tanggal dan harga tiket",
+   "kataKunci": "konser akmu jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket akmu jakarta",
+    "akmu kasablanka"
+   ],
+   "niat": "informasional",
+   "sudut": "Soompi masterlist (diperbarui 3 Des 2026): 23 Jan 2027 The Kasablanka Hall. Cek promotor, harga, status tiket ke akun resmi; tulis hanya yang resmi.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "AKMU, K-Pop, Konser, Tiket Konser",
+   "id": 57,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-18",
+   "judulKerja": "Film Indonesia terlaris 2026: dari 3726 MDPL sampai yang tembus jutaan penonton",
+   "kataKunci": "film indonesia terlaris 2026",
+   "kataKunciTambahan": [
+    "film terlaris 2026",
+    "jumlah penonton film indonesia 2026"
+   ],
+   "niat": "informasional",
+   "sudut": "Rekap akhir tahun. Angka penonton wajib dari rumah produksi/filmindonesia.or.id/media kredibel dengan tanggal data. Tautkan artikel 3726 MDPL.",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "Film Indonesia, 3726 MDPL, Kaleidoskop",
+   "id": 58,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-19",
+   "judulKerja": "Jadwal konser Maret 2027 di Indonesia",
+   "kataKunci": "jadwal konser maret 2027",
+   "kataKunciTambahan": [
+    "konser maret 2027 jakarta",
+    "konser bulan maret 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Lanjutan seri bulanan. Yang sudah resmi: TXT 20 Mar (BCIS Ancol), L'Arc~en~Ciel 27 Mar (Stadion Madya GBK), ENHYPEN Singapura 14 Mar (bukan Indonesia). Cek ulang tiap acara ke promotor.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, Jadwal Konser, TXT, L'Arc~en~Ciel",
+   "id": 59,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-19",
+   "judulKerja": "Lagu tahun baru: playlist Indonesia dan internasional buat malam pergantian tahun",
+   "kataKunci": "lagu tahun baru",
+   "kataKunciTambahan": [
+    "lagu malam tahun baru",
+    "playlist tahun baru 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen musiman, terbit sebelum 31 Des. Pilih lagu yang benar-benar soal tahun baru/awal baru; jelaskan konteks tanpa lirik. Tautkan konser-tahun-baru-2027-jakarta.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Tahun Baru, Playlist",
+   "id": 60,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-20",
+   "judulKerja": "Konser N.Flying Jakarta 2027 di Hall Basket GBK: tanggal dan tiket",
+   "kataKunci": "konser n.flying jakarta 2027",
+   "kataKunciTambahan": [
+    "tiket n.flying jakarta",
+    "n.flying hall basket gbk"
+   ],
+   "niat": "informasional",
+   "sudut": "Soompi masterlist: 10 Jan 2027 Hall Basket GBK. Verifikasi promotor & harga ke akun resmi; kalau info belum lengkap, tunda.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "N.Flying, K-Pop, Konser",
+   "id": 61,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-20",
+   "judulKerja": "Lagu Indonesia terbaik 2026 versi Antarala",
+   "kataKunci": "lagu indonesia terbaik 2026",
+   "kataKunciTambahan": [
+    "lagu terbaik 2026",
+    "lagu indonesia paling hits 2026"
+   ],
+   "niat": "informasional",
+   "sudut": "Pendamping album-indonesia-terbaik-2026. Pilihan redaksi + data pendukung resmi (Spotify Wrapped, chart). Tanpa lirik; tautkan artikel tiap musisi yang ada.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Kaleidoskop, Spotify, Tulus, eńau",
+   "id": 62,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-21",
+   "judulKerja": "Westlife di GBK 2027: perkiraan setlist dari tur terbaru",
+   "kataKunci": "setlist westlife jakarta 2027",
+   "kataKunciTambahan": [
+    "setlist westlife 2027",
+    "lagu westlife konser jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Pakai setlist.fm/laporan media dari kota tur sebelumnya dengan tanggal jelas, sebut sebagai perkiraan. Tautkan konser-westlife-jakarta-2027-gbk & westlife-tiket-tambahan-konser-gbk-2027.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Westlife, Konser",
+   "id": 63,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-21",
+   "judulKerja": "EXO-KASE fan concert Jakarta 2027 di Beach City International Stadium",
+   "kataKunci": "exo kase jakarta 2027",
+   "kataKunciTambahan": [
+    "fan concert exo jakarta",
+    "tiket exo kase jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Soompi masterlist: 30 Jan 2027 BCIS Ancol. Verifikasi nama acara resmi, promotor, harga; tulis hanya yang resmi.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "K-Pop, Konser",
+   "id": 64,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-22",
+   "judulKerja": "Kaleidoskop K-pop 2026: comeback, tur, dan kabar besar yang ramai di Indonesia",
+   "kataKunci": "kaleidoskop kpop 2026",
+   "kataKunciTambahan": [
+    "kpop 2026",
+    "rangkuman kpop 2026"
+   ],
+   "niat": "informasional",
+   "sudut": "Rekap: BTS Arirang di GBK, BIGBANG 20 tahun, NewJeans 2027, dll. Setiap poin bersumber kredibel; hindari gosip. Tautkan artikel K-pop yang ada.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "K-Pop, Kaleidoskop, BTS",
+   "id": 65,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-22",
+   "judulKerja": "Cara ke Beach City International Stadium Ancol naik transportasi umum",
+   "kataKunci": "cara ke beach city international stadium",
+   "kataKunciTambahan": [
+    "bcis ancol",
+    "cara ke bcis naik krl"
+   ],
+   "niat": "informasional",
+   "sudut": "Relevan untuk TXT (20 Mar) & TOTO (2 Apr). Verifikasi rute KRL/TransJakarta & akses Ancol ke operator resmi.",
+   "kategori": "Feature",
+   "topik": "kultur",
+   "tag": "Konser, Tips, TXT, TOTO",
+   "id": 66,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-23",
+   "judulKerja": "Java Jazz Festival 2027: tanggal, lineup, dan tiket",
+   "kataKunci": "java jazz festival 2027",
+   "kataKunciTambahan": [
+    "lineup java jazz 2027",
+    "tiket java jazz 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Tulis hanya kalau tanggal/lineup sudah diumumkan resmi oleh Java Festival Production; kalau belum, tunda.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Festival, Konser",
+   "id": 67,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-23",
+   "judulKerja": "Hammersonic 2027: lineup dan tiket yang sudah diumumkan",
+   "kataKunci": "hammersonic 2027",
+   "kataKunciTambahan": [
+    "lineup hammersonic 2027",
+    "tiket hammersonic 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "festival-musik-2027-indonesia mencatat 22–23 Mei 2027 di Jakarta. Cek lineup & venue resmi ke Ravel Entertainment; tanpa rumor.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Festival, Konser",
+   "id": 68,
    "status": "rencana"
   }
  ]

@@ -1196,6 +1196,213 @@
    "tag": "Festival, Konser",
    "id": 68,
    "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-24",
+   "judulKerja": "Perbedaan single, EP, mini album, dan album penuh",
+   "kataKunci": "beda single ep dan album",
+   "kataKunciTambahan": [
+    "apa itu ep",
+    "mini album adalah",
+    "perbedaan ep dan album"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Music Knowledge). Definisi dari sumber resmi (DSP/label, mis. aturan Spotify/Apple Music soal jumlah lagu & durasi), contoh rilisan lokal yang sudah dibahas di situs (Garis Tegak, dll). Jawab langsung di 2 paragraf pertama + FAQ.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Industri Musik",
+   "pilar": "geo",
+   "id": 69,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-24",
+   "judulKerja": "Mengenal Hindia: perjalanan musik Baskara Putra dari .Feast sampai Garis Tegak",
+   "kataKunci": "profil hindia baskara putra",
+   "kataKunciTambahan": [
+    "hindia siapa",
+    "baskara putra hindia",
+    "album hindia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Fakta diskografi & tahun rilis dari sumber kredibel (label Sun Eater, wawancara media). Tautkan semua artikel ber-tag Hindia. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Hindia",
+   "pilar": "geo",
+   "id": 70,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-25",
+   "judulKerja": "Bagaimana musisi dapat royalti dari Spotify? Penjelasan sederhana",
+   "kataKunci": "royalti spotify musisi",
+   "kataKunciTambahan": [
+    "cara spotify bayar musisi",
+    "royalti streaming indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Industry). Pakai sumber primer: Spotify Loud & Clear, kebijakan resmi; jangan sebut angka per stream kalau tidak ada sumber resmi. Jelaskan peran label/distributor/publisher.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Spotify, Industri Musik",
+   "pilar": "geo",
+   "id": 71,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-25",
+   "judulKerja": "Rekomendasi lagu Indonesia tentang kehilangan",
+   "kataKunci": "lagu indonesia tentang kehilangan",
+   "kataKunciTambahan": [
+    "lagu sedih kehilangan",
+    "lagu tentang ditinggal"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Discovery). Pilihan redaksi + konteks dari pernyataan resmi musisi, tanpa lirik. Utamakan musisi yang sudah punya tag di situs.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Playlist",
+   "pilar": "geo",
+   "id": 72,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-26",
+   "judulKerja": "Sejarah Banda Neira: dari terbentuk, bubar, sampai kembali berkarya",
+   "kataKunci": "sejarah banda neira",
+   "kataKunciTambahan": [
+    "banda neira bubar",
+    "banda neira personel",
+    "sasha saron banda neira"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Kronologi dari sumber kredibel dengan tanggal; tautkan artikel Sampaikan ke Kawan. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Banda Neira",
+   "pilar": "geo",
+   "id": 73,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-26",
+   "judulKerja": "Mengenal Lafa Pratomo, produser di balik Garis Tegak",
+   "kataKunci": "lafa pratomo",
+   "kataKunciTambahan": [
+    "lafa pratomo produser",
+    "garis tegak lafa pratomo"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Rangkum rekam jejak dari siaran pers & media kredibel; tautkan semua tulisan Garis Tegak (terabas, Sampaikan ke Kawan, Nadhif).",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Lafa Pratomo, Garis Tegak",
+   "pilar": "geo",
+   "id": 74,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-27",
+   "judulKerja": "Apa itu musik indie, dan kenapa indie Indonesia begitu populer?",
+   "kataKunci": "musik indie adalah",
+   "kataKunciTambahan": [
+    "apa itu musik indie",
+    "musik indie indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Music Knowledge). Definisi + sejarah singkat dengan sumber kredibel; contoh musisi yang sudah ada di situs. Tautkan lagu-indie-indonesia-terbaru-desember-2026.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Musik Indie",
+   "pilar": "geo",
+   "id": 75,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-27",
+   "judulKerja": "Rekomendasi lagu buat nemenin perjalanan malam",
+   "kataKunci": "lagu perjalanan malam",
+   "kataKunciTambahan": [
+    "lagu buat nyetir malam",
+    "playlist perjalanan malam"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Discovery). Pilihan redaksi, konteks lagu dari sumber resmi, tanpa lirik. Bisa masukkan “Setahun Kemarin” The Groove (siaran pers menyebut cocok buat menyetir).",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Playlist, The Groove",
+   "pilar": "geo",
+   "id": 76,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-28",
+   "judulKerja": "Perjalanan musik Tulus dari album pertama sampai sekarang",
+   "kataKunci": "perjalanan karier tulus",
+   "kataKunciTambahan": [
+    "album tulus",
+    "diskografi tulus"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Diskografi & tahun dari sumber kredibel; tautkan makna-lagu-teh-hijau-tulus & dulu-isabella-sekarang-teh-hijau.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Tulus",
+   "pilar": "geo",
+   "id": 77,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-28",
+   "judulKerja": "Bagaimana TikTok mengubah cara lagu Indonesia jadi hits",
+   "kataKunci": "tiktok industri musik indonesia",
+   "kataKunciTambahan": [
+    "lagu viral tiktok jadi hits",
+    "pengaruh tiktok musik indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Industry). Data hanya dari sumber kredibel (TikTok, Spotify, laporan resmi); contoh lagu yang sudah dibahas (Sesi Potret eńau). Tautkan lagu-viral-tiktok-2026.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "TikTok, Industri Musik, Lagu Viral",
+   "pilar": "geo",
+   "id": 78,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-29",
+   "judulKerja": "Album Indonesia yang wajib didengar setidaknya sekali",
+   "kataKunci": "album indonesia wajib didengar",
+   "kataKunciTambahan": [
+    "album indonesia terbaik sepanjang masa",
+    "album klasik indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Discovery). Pilihan redaksi dengan tahun rilis & label terverifikasi; tautkan album-indonesia-terbaik-2026.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Album Terbaik, Playlist",
+   "pilar": "geo",
+   "id": 79,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-29",
+   "judulKerja": "Sejarah musik indie Indonesia dari era 1990-an sampai sekarang",
+   "kataKunci": "sejarah musik indie indonesia",
+   "kataKunciTambahan": [
+    "indie indonesia 90an",
+    "skena indie indonesia"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Music Knowledge, butuh riset). Setiap tahun/peristiwa dikonfirmasi sumber kredibel; kalau sumber kurang, tunda.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Musik Indie",
+   "pilar": "geo",
+   "id": 80,
+   "status": "rencana"
   }
  ]
 }

@@ -741,7 +741,11 @@ ${ENR ? `- [English edition](${SITE}en/): terjemahan bahasa Inggris dari tulisan
 ## Topik
 ${Object.entries(TOPIK).map(([k, t]) => `- [${t.nama}](${SITE}topik/${k}.html): ${t.desc}`).join("\n")}
 
-## Tulisan terbaru
+${ALL.some(a => (a.faq || []).length) ? `## Panduan dan rujukan
+Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daftar pilihan redaksi), lengkap dengan ringkasan poin dan FAQ.
+${ALL.filter(a => (a.faq || []).length).slice(0, 50).map(a => `- [${md(a.judulSeo || a.judul)}](${SITE}artikel/${a.slug}.html): ${md(a.ringkas)} (diperbarui ${a.diperbarui || a.tanggal || ""})`).join("\n")}
+
+` : ""}## Tulisan terbaru
 ${ALL.slice(0, 60).map(a => `- [${md(a.judul)}](${SITE}artikel/${a.slug}.html): ${md(a.ringkas)} (${rub(a).nama}, ${a.penulis}, ${a.tanggal || ""})`).join("\n")}
 
 ## Lainnya

@@ -335,3 +335,9 @@ main:has(>.cta:last-child)+.ft{margin-top:0}
 .ar-body .bx-fl{margin:32px 0;font-family:var(--sans);font-size:16px;line-height:1.5}
 .ar-body .bx-fl h2{font-family:var(--serif);font-size:22px;margin:0 0 10px}
 .ls-hd .bx-fl{margin-top:22px;max-width:640px}
+/* optimasi ruang (Des 2026): kartu samping hero horizontal, update desktop 10 baris, kartu grid ringkas di ponsel */
+@media(min-width:761px){.cd-side{grid-template-columns:150px minmax(0,1fr);align-items:start;gap:16px}.cd-side .cd-ph{aspect-ratio:4/3;border-radius:10px}.cd-side .cd-h{font-size:clamp(19px,1.6vw,22px)}.hero-s{gap:22px}.hero-s .cd-side+.cd-side{padding-top:22px}}
+@media(min-width:761px) and (max-width:1060px){.cd-side{grid-template-columns:110px minmax(0,1fr)}.cd-side .cd-p{display:none}}
+@media(max-width:900px){.rws .rw:nth-child(n+7){display:none}}
+@media(max-width:600px){.g3{gap:20px}.g3 .cd{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start;padding-bottom:20px;border-bottom:1px solid var(--line)}.g3 .cd:last-child{border-bottom:0;padding-bottom:0}.g3 .cd-ph{aspect-ratio:1/1;border-radius:10px}.g3 .cd-p{display:none}.g3 .cd-h{font-size:19px;line-height:1.2}}
+@media(max-width:600px){.tp{gap:10px}.tp-i{padding:14px 16px}.tp-i b{font-size:19px}.ft{padding-top:36px}.cta{padding-top:32px;padding-bottom:32px}}

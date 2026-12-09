@@ -342,9 +342,9 @@ const s=document.querySelector('.strip [aria-current]');if(s)s.scrollIntoView({i
 
   // ================= BERANDA =================
   {
-    const top = MAIN.slice(0, 3), lead = top[0], side = top.slice(1);
+    const top = MAIN.slice(0, 4), lead = top[0], side = top.slice(1);
     const used = new Set(top);
-    const latest = NEWS.filter(a => !used.has(a)).slice(0, 6);
+    const latest = NEWS.filter(a => !used.has(a)).slice(0, 10); // 7-10 hanya tampil di desktop (CSS)
     const op = ALL.filter(a => a.kategori === "Opini" && !used.has(a)).slice(0, 3);
     const ft = ALL.filter(a => a.kategori === "Feature" && !used.has(a)).slice(0, 3);
     const hot = [...TAGS.values()].filter(t => t.items.length >= 2).sort((p, q) => q.items.length - p.items.length || p.nama.localeCompare(q.nama)).slice(0, 14);

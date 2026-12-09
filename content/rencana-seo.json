@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-11",
+   "jadwal": "2026-12-12",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari."
   },
   {
    "jadwal": "2026-12-16",
@@ -762,7 +762,9 @@
    "topik": "konser",
    "tag": "K-Pop, Konser, Jadwal Konser, BIGBANG, IU, TXT",
    "id": 42,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-kpop-2027-indonesia-jadwal",
+   "terbit": "2026-12-10"
   },
   {
    "jadwal": "2026-12-10",
@@ -1213,7 +1215,9 @@
    "tag": "Industri Musik",
    "pilar": "geo",
    "id": 69,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "beda-single-ep-dan-album",
+   "terbit": "2026-12-10"
   },
   {
    "jadwal": "2026-12-24",

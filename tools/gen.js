@@ -162,6 +162,21 @@ function build(ARTICLES, opts) {
   const home = root => P ? root + P : (root || "./");
   const ast = root => opts.assets ? opts.assets : root + "assets/";
   const art = (a, root) => `${root}${L.art}${a.slug}.html`;
+  // kalender: agenda konser (opts.agenda) & film tayang (opts.film). Editor tanpa keduanya = kotak tidak tampil.
+  const MON = isId ? ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"] : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+  const dm = d => { const [, m, dd] = d.split("-"); return isId ? `${+dd} ${MON[+m - 1]}` : `${MON[+m - 1]} ${+dd}`; };
+  const agLabel = g => {
+    if (isId ? g.label : g.label_en) return isId ? g.label : g.label_en;
+    const a = g.mulai, b = g.selesai && g.selesai !== g.mulai ? g.selesai : "";
+    let t = !b ? dm(a) : a.slice(0, 7) === b.slice(0, 7) ? (isId ? `${+a.slice(8)}–${dm(b)}` : `${dm(a)}–${+b.slice(8)}`) : `${dm(a)}–${dm(b)}`;
+    return a.slice(0, 4) !== today.slice(0, 4) ? `${t} ${a.slice(0, 4)}` : t;
+  };
+  const calUp = list => (list || []).filter(g => g && g.mulai && (g.selesai || g.mulai) >= today).sort((p, q) => p.mulai.localeCompare(q.mulai) || String(p.nama).localeCompare(String(q.nama)));
+  const calBox = (items, root, { h, all, allHref, sub, cls = "", cur = "", tag = "div" }) => items.length ? `<${tag} class="bx bx-ag${cls ? " " + cls : ""}"><h2>${h}</h2><ol class="ag">${items.map(g => { const t = ALL.find(x => x.slug === g.slug); const inner = `<span class="ag-d">${e(agLabel(g))}</span><span class="ag-t"><b>${e(g.nama)}</b><small>${e(sub(g) || "")}</small></span>`; return `<li${cur && g.slug === cur ? ' class="on"' : ""}>${t && g.slug !== cur ? `<a href="${art(t, root)}">${inner}</a>` : `<div>${inner}</div>`}</li>`; }).join("")}</ol>${allHref ? `<a class="ag-all" href="${allHref}">${all} ${I.arrow}</a>` : ""}</${tag}>` : "";
+  const FILM = calUp(opts.film);
+  const filmSub = g => (isId ? g.info : g.info_en || g.info) || "";
+  const filmBox = (root, o = {}) => calBox(o.items || FILM.slice(0, 5), root, { h: isId ? "Film tayang terdekat" : "Upcoming films", all: isId ? "Semua kabar film" : "All film news", allHref: `${root}${L.tp("film")}.html`, sub: filmSub, ...o });
   const ver = a => (a.diperbarui || "").replace(/-/g, "") || VER;
   const imgURL = (a, root) => opts.img ? opts.img(a, root) : `${root}assets/img/${a.cover}?v=${ver(a)}`;
   const webp = (a, root, w) => `${root}assets/img/w/${String(a.cover).replace(/\.\w+$/, "")}-${w}.webp?v=${ver(a)}`;
@@ -338,18 +353,9 @@ const s=document.querySelector('.strip [aria-current]');if(s)s.scrollIntoView({i
       title: "Antarala — Berita Musik, Opini, dan Kultur Pop Indonesia", desc: "Antarala ngomongin musik, kultur, dan pikiran di antaranya: berita musik Indonesia terbaru, rilisan baru, konser, feature, dan opini.", list: "Sorotan Antarala" }
       : { h1: "Antarala, Indonesian music and pop culture in English", up: "Latest updates", allUp: "All updates", hot: "Trending topics", mus: "Artist or label?", musP: "Send us a brief for your new release. The Antarala team can help plan the campaign: KOLs, creators, ads, and clippers.", musB: "Send a release brief", op: "Opinion", allOp: "All opinion", ft: "Features", allFt: "All features", tp: "Explore topics", n: "stories", ctaH: "Got an opinion you want people to read?", ctaP: "Send us your writing about music, culture, or anything that makes you think. Our team reads every submission (in Indonesian or English).", ctaB: "Send your writing",
       title: "Antarala: Indonesian Music News, Opinion, and Pop Culture", desc: "Indonesian music news in English: new releases, concerts, festivals, features, and opinion from Antarala, the Jakarta-based music and pop culture publication.", list: "Antarala highlights" };
-    // agenda terdekat (opts.agenda dari content/agenda.json; editor tanpa agenda = kotak tidak tampil)
-    const MON = isId ? ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"] : ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-    const dm = d => { const [, m, dd] = d.split("-"); return isId ? `${+dd} ${MON[+m - 1]}` : `${MON[+m - 1]} ${+dd}`; };
-    const agLabel = g => {
-      if (isId ? g.label : g.label_en) return isId ? g.label : g.label_en;
-      const a = g.mulai, b = g.selesai && g.selesai !== g.mulai ? g.selesai : "";
-      let t = !b ? dm(a) : a.slice(0, 7) === b.slice(0, 7) ? (isId ? `${+a.slice(8)}–${dm(b)}` : `${dm(a)}–${+b.slice(8)}`) : `${dm(a)}–${dm(b)}`;
-      return a.slice(0, 4) !== today.slice(0, 4) ? `${t} ${a.slice(0, 4)}` : t;
-    };
-    const AG = (opts.agenda || []).filter(g => g && g.mulai && (g.selesai || g.mulai) >= today).sort((p, q) => p.mulai.localeCompare(q.mulai)).slice(0, 5);
-    const agBox = AG.length ? `<div class="bx bx-ag"><h2>${isId ? "Agenda terdekat" : "Upcoming events"}</h2><ol class="ag">${AG.map(g => { const t = ALL.find(x => x.slug === g.slug); const inner = `<span class="ag-d">${e(agLabel(g))}</span><span class="ag-t"><b>${e(g.nama)}</b><small>${e(g.venue || "")}</small></span>`; return `<li>${t ? `<a href="${art(t, R)}">${inner}</a>` : `<div>${inner}</div>`}</li>`; }).join("")}</ol><a class="ag-all" href="${R}${L.tp("konser")}.html">${isId ? "Semua kabar konser" : "All concert news"} ${I.arrow}</a></div>` : "";
+    const AG = calUp(opts.agenda).slice(0, 5);
+    const agBox = calBox(AG, R, { h: isId ? "Agenda terdekat" : "Upcoming events", all: isId ? "Semua kabar konser" : "All concert news", allHref: `${R}${L.tp("konser")}.html`, sub: g => g.venue });
+    const flBox = filmBox(R);
     const sec = (h, href, more, inner) => `<section class="sc"><div class="wrap"><div class="sc-hd"><h2>${h}</h2><a href="${href}">${more} ${I.arrow}</a></div>${inner}</div></section>`;
     const body = `<h1 class="sr">${H.h1}</h1>
 ${lead ? `<section class="hero"><div class="wrap hero-g">
@@ -361,6 +367,7 @@ ${lead ? `<section class="hero"><div class="wrap hero-g">
   <div class="rws">${latest.map((a, i) => row(a, R, i + 1)).join("") || `<p class="ls-l">${S.emptyNews}</p>`}</div></div>
   <aside class="up-a">
     ${agBox}
+    ${flBox}
     ${hot.length ? `<div class="bx"><h2>${H.hot}</h2><div class="chips">${hot.map(t => `<a href="${R}${L.tag}${t.slug}.html">${e(t.nama)}</a>`).join("")}</div></div>` : ""}
     <div class="bx bx-d"><h2>${H.mus}</h2><p>${H.musP}</p><a class="bt bt-l" href="${R}brief.html">${H.musB} ${I.arrow}</a></div>
   </aside>
@@ -384,7 +391,7 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
   // ================= RUBRIK, TOPIK, TAG, PENULIS =================
   const peranL = n => isId ? peran(n) : ({ Redaksi: "Newsroom", "Pemimpin Redaksi": "Editor-in-chief", Editor: "Editor", Penulis: "Staff writer", Kontributor: "Contributor" })[peran(n)];
   for (const [k, r] of Object.entries(L.rubrik)) listPages(P + r.slug, ALL.filter(a => a.kategori === k), { title: r.title, desc: r.desc, h1: r.h1, lede: r.lede, kicker: isId ? "Rubrik" : "Section", active: r.slug, empty: k === "Berita" ? S.emptyNews : S.empty, twin: RUBRIK[k].slug });
-  for (const [k, t] of Object.entries(L.topik)) listPages(L.tp(k), ALL.filter(a => topikOf(a) === k), { title: t.title, desc: t.desc, h1: t.h1, lede: t.desc, kicker: isId ? "Topik" : "Topic", active: k, crumb: [[isId ? "Topik" : "Topics", SITE + L.tp("musik") + ".html"]], twin: `topik/${k}` });
+  for (const [k, t] of Object.entries(L.topik)) listPages(L.tp(k), ALL.filter(a => topikOf(a) === k), { title: t.title, desc: t.desc, h1: t.h1, lede: t.desc, kicker: isId ? "Topik" : "Topic", active: k, extraTop: k === "film" ? filmBox(rootOf(L.tp(k) + ".html"), { items: FILM.slice(0, 8), cls: "bx-fl", h: isId ? "Kalender film" : "Film calendar", allHref: "" }) : "", crumb: [[isId ? "Topik" : "Topics", SITE + L.tp("musik") + ".html"]], twin: `topik/${k}` });
   for (const t of TAGS.values()) {
     const ok = tagIndexable(t.slug);
     const related = [...new Set(t.items.flatMap(a => tagsOfL(a).map(slugify)))].filter(s => s !== t.slug && tagIndexable(s)).slice(0, 10);
@@ -447,6 +454,9 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
     const ig = a.ig ? `<p class="igl"><a href="${e(a.ig)}" target="_blank" rel="noopener">${SA.ig}</a></p>` : "";
     const poin = (a.poin || []).filter(Boolean);
     const faq = (a.faq || []).filter(f => f && f[0] && f[1]);
+    // kalender film di artikel film / artikel yang ada di kalender film
+    const inFilm = (opts.film || []).some(g => g.slug === a.slug);
+    const flCal = (tk === "film" || inFilm) && FILM.length ? filmBox(root, { items: FILM.slice(0, 6), cls: "bx-fl", tag: "aside", cur: a.slug }) : "";
     const intinya = poin.length ? `<section class="tl-dr" aria-label="${SA.key}"><h2>${SA.key}</h2><ul>${poin.map(p => `<li>${p}</li>`).join("")}</ul></section>` : "";
     const auSlug = penulisSlug(a.penulis), auInfo = AUTHORS[a.penulis] || {};
     const pub = iso(a.tanggal, a.jam), mod = a.diperbarui && a.diperbarui > (a.tanggal || "") ? iso(a.diperbarui, "12:00") : pub;
@@ -483,6 +493,7 @@ ${bodyHtml}
 ${yt}
 ${ig}
 ${faq.length ? `<section class="faq"><h2>${SA.faq}</h2>${faq.map(f => `<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("")}</section>` : ""}
+${flCal}
 ${tags.length ? `<div class="ar-tags"><span>${SA.tags}</span>${tags.map(t => `<a href="${root}${L.tag}${t.slug}.html">${e(t.nama)}</a>`).join("")}</div>` : ""}
 ${refs}
 <div class="sh"><span>${SA.share}</span><a class="bt" data-sh="wa" href="https://wa.me/?text=${encodeURIComponent(strip(a.judul) + " " + url)}" target="_blank" rel="noopener">WhatsApp</a><a class="bt" data-sh="x" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(strip(a.judul))}&amp;url=${encodeURIComponent(url)}" target="_blank" rel="noopener">X</a><button class="bt" type="button" data-sh="cp">${SA.copy}</button><span class="sh-t" role="status"></span></div>

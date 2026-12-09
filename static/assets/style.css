@@ -331,3 +331,7 @@ main:has(>.cta:last-child)+.ft{margin-top:0}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.an,.hd,.drawer,.ft,.sh,.sc,.cta{display:none!important}body{background:#fff}}
+.ag li.on .ag-t b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.ar-body .bx-fl{margin:32px 0;font-family:var(--sans);font-size:16px;line-height:1.5}
+.ar-body .bx-fl h2{font-family:var(--serif);font-size:22px;margin:0 0 10px}
+.ls-hd .bx-fl{margin-top:22px;max-width:640px}

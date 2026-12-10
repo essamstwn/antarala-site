@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (121 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (116 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.

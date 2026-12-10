@@ -50,6 +50,12 @@ RewriteRule ^berita\.html$ /update.html [L,R=301]
 RewriteRule ^artikel-opini(-[0-9]+)?\.html$ /opini.html [L,R=301]
 RewriteRule ^artikel-feature(-[0-9]+)?\.html$ /feature.html [L,R=301]
 RewriteRule ^artikel/kepala-4-mcr-masih-bikin-merinding\.html$ /artikel/konser-my-chemical-romance-jis-kepala-4.html [L,R=301]
+# artikel yang digabung (10 Des 2026)
+RewriteRule ^(en/)?artikel/larc\-en\-ciel\-konser\-jakarta\-2027\-stadion\-madya\-gbk\.html$ /$1artikel/konser-larc-en-ciel-jakarta-2027-harga-tiket-seat-plan.html [L,R=301]
+RewriteRule ^(en/)?artikel/toto\-konser\-jakarta\-2027\-tiket\-dijual\-30\-november\.html$ /$1artikel/konser-toto-jakarta-2027-setlist-tiket.html [L,R=301]
+RewriteRule ^(en/)?artikel/txt\-steal\-the\-wind\-jakarta\-2027\-harga\-tiket\.html$ /$1artikel/konser-txt-jakarta-2027-panduan-moa-bcis.html [L,R=301]
+RewriteRule ^(en/)?artikel/westlife\-tiket\-tambahan\-konser\-gbk\-2027\.html$ /$1artikel/konser-westlife-jakarta-2027-gbk.html [L,R=301]
+RewriteRule ^(en/)?artikel/bimbim\-slank\-album\-solo\-generasi\-rubah\.html$ /$1artikel/album-generasi-rubah-bimbim-daftar-lagu-cerita.html [L,R=301]
 </IfModule>
 
 # Kompresi

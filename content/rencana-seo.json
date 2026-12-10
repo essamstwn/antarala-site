@@ -1304,7 +1304,9 @@
    "tag": "Lafa Pratomo, Garis Tegak",
    "pilar": "geo",
    "id": 74,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "siapa-lafa-pratomo-produser-garis-tegak",
+   "terbit": "2026-12-10"
   },
   {
    "jadwal": "2026-12-27",
@@ -1407,6 +1409,25 @@
    "pilar": "geo",
    "id": 80,
    "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-10",
+   "judulKerja": "Makna lagu “Ambivalensi” Iga Massardi",
+   "kataKunci": "makna lagu ambivalensi iga massardi",
+   "kataKunciTambahan": [
+    "ambivalensi iga massardi",
+    "arti ambivalensi"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (makna lagu), permintaan Essam 10 Des 2026. Makna dari siaran pers (Pophariini, Kombi), definisi KBBI, tanpa lirik; tautan lirik resmi Spotify.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Iga Massardi, Rilisan Baru",
+   "pilar": "geo",
+   "id": 81,
+   "status": "terbit",
+   "slug": "makna-lagu-ambivalensi-iga-massardi",
+   "terbit": "2026-12-10"
   }
  ]
 }

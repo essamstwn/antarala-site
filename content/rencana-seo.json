@@ -800,7 +800,9 @@
    "topik": "kultur",
    "tag": "JIS, Konser, Tips, BIGBANG, IU",
    "id": 44,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "cara-ke-jis-naik-krl-stasiun-jis",
+   "terbit": "2026-12-11"
   },
   {
    "jadwal": "2026-12-11",
@@ -1235,7 +1237,9 @@
    "tag": "Hindia",
    "pilar": "geo",
    "id": 70,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-hindia-baskara-putra",
+   "terbit": "2026-12-11"
   },
   {
    "jadwal": "2026-12-25",
@@ -1252,7 +1256,9 @@
    "tag": "Spotify, Industri Musik",
    "pilar": "geo",
    "id": 71,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "royalti-spotify-musisi-cara-kerja",
+   "terbit": "2026-12-11"
   },
   {
    "jadwal": "2026-12-25",

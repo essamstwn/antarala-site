@@ -1428,6 +1428,25 @@
    "status": "terbit",
    "slug": "makna-lagu-ambivalensi-iga-massardi",
    "terbit": "2026-12-10"
+  },
+  {
+   "jadwal": "2026-12-10",
+   "judulKerja": "Top 3 Antarala Pick: makna “Sampai Jadi Debu”, “Gala Bunga Matahari”, “Di Udara”",
+   "kataKunci": "makna lagu sampai jadi debu",
+   "kataKunciTambahan": [
+    "makna lagu gala bunga matahari",
+    "lagu di udara efek rumah kaca munir"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (makna lagu), dari naskah video Top 3 Antarala Pick (permintaan Essam 10 Des 2026). Klaim 'dinyanyikan saat demo' tidak dimasukkan karena hanya 1 sumber opini.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Banda Neira, Sal Priadi, Efek Rumah Kaca, Makna Lagu",
+   "pilar": "geo",
+   "id": 82,
+   "status": "terbit",
+   "slug": "makna-lagu-sampai-jadi-debu-gala-bunga-matahari",
+   "terbit": "2026-12-10"
   }
  ]
 }

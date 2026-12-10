@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (116 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (117 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -21,6 +21,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 
 ## Panduan dan rujukan
 Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daftar pilihan redaksi), lengkap dengan ringkasan poin dan FAQ.
+- [Makna Lagu Sampai Jadi Debu, Gala Bunga Matahari, Di Udara](https://antarala.co.id/artikel/makna-lagu-sampai-jadi-debu-gala-bunga-matahari.html): Makna lagu “Sampai Jadi Debu” Banda Neira, “Gala Bunga Matahari” Sal Priadi, dan “Di Udara” Efek Rumah Kaca, tiga lagu populer dengan cerita tak terduga. (diperbarui 2026-12-10)
 - [Siapa Lafa Pratomo? Profil Produser di Balik Garis Tegak](https://antarala.co.id/artikel/siapa-lafa-pratomo-produser-garis-tegak.html): Lafa Pratomo adalah produser dan penulis lagu yang 12 tahun bekerja di balik layar musik Indonesia, lalu merilis mini album kolaborasi Garis Tegak pada 2026. (diperbarui 2026-12-10)
 - [Makna Lagu Ambivalensi Iga Massardi: Cinta yang Dipendam](https://antarala.co.id/artikel/makna-lagu-ambivalensi-iga-massardi.html): Makna lagu “Ambivalensi” Iga Massardi: soal ragu pada perasaan sendiri saat jatuh cinta, sampai memilih memendamnya. Rilis 9 November 2026. (diperbarui 2026-12-10)
 - [Beda Single, EP, dan Album: Aturan Jumlah Lagu dan Durasi](https://antarala.co.id/artikel/beda-single-ep-dan-album.html): Beda single, EP, dan album ditentukan jumlah lagu dan durasi. Versi Apple Music: single 1–3 lagu, EP 4–6 lagu maksimal 30 menit, di atas itu album. (diperbarui 2026-12-10)
@@ -67,6 +68,7 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Jadwal Konser Desember 2026 di Jakarta: BTS sampai 5SOS](https://antarala.co.id/artikel/jadwal-konser-desember-2026-indonesia.html): Jadwal konser Desember 2026 di Jakarta: Syahrini, d'Masiv, 5SOS, Boyz II Men & Dewa 19, Malcolm Todd, sampai tiga malam BTS di GBK. Lengkap sama venue-nya. (diperbarui 2026-12-04)
 
 ## Tulisan terbaru
+- [Sering Dinyanyiin, Jarang Tahu Ceritanya: Makna “Sampai Jadi Debu”, “Gala Bunga Matahari”, dan “Di Udara”](https://antarala.co.id/artikel/makna-lagu-sampai-jadi-debu-gala-bunga-matahari.html): Makna lagu “Sampai Jadi Debu” Banda Neira, “Gala Bunga Matahari” Sal Priadi, dan “Di Udara” Efek Rumah Kaca, tiga lagu populer dengan cerita tak terduga. (Feature, Redaksi Antarala, 2026-12-10)
 - [Siapa Itu Lafa Pratomo? Produser di Balik Ratusan Lagu dan Mini Album Garis Tegak](https://antarala.co.id/artikel/siapa-lafa-pratomo-produser-garis-tegak.html): Lafa Pratomo adalah produser dan penulis lagu yang 12 tahun bekerja di balik layar musik Indonesia, lalu merilis mini album kolaborasi Garis Tegak pada 2026. (Feature, Redaksi Antarala, 2026-12-10)
 - [Makna Lagu “Ambivalensi” Iga Massardi: Cinta yang Dipendam dan Nggak Pernah Benar-benar Selesai](https://antarala.co.id/artikel/makna-lagu-ambivalensi-iga-massardi.html): Makna lagu “Ambivalensi” Iga Massardi: soal ragu pada perasaan sendiri saat jatuh cinta, sampai memilih memendamnya. Rilis 9 November 2026. (Feature, Redaksi Antarala, 2026-12-10)
 - [Beda Single, EP, Mini Album, dan Album: Ternyata Ada Hitungan Lagu dan Durasinya](https://antarala.co.id/artikel/beda-single-ep-dan-album.html): Beda single, EP, dan album ditentukan jumlah lagu dan durasi. Versi Apple Music: single 1–3 lagu, EP 4–6 lagu maksimal 30 menit, di atas itu album. (Feature, Redaksi Antarala, 2026-12-10)
@@ -126,7 +128,6 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Solo City Jazz 2026 Pertama Kali Digelar di Lokananta, Malam Ini Giliran Yuni Shara](https://antarala.co.id/artikel/solo-city-jazz-2026-lokananta-yuni-shara.html): Solo City Jazz 2026 digelar di Lokananta, 4–5 Desember, dengan tema Back to Golden Era. Malam kedua diisi Yuni Shara sampai Galaxy Big Band. (Update, Redaksi Antarala, 2026-12-05)
 - [Musikal Senja Teduh Pelita Balik ke TIM, Lagu-lagu MALIQ & D'Essentials Jadi Cerita Krisis Iklim](https://antarala.co.id/artikel/maliq-dessentials-musikal-senja-teduh-pelita-tim.html): Musikal Senja Teduh Pelita dari lagu-lagu MALIQ & D'Essentials pentas lagi di TIM, 5–13 Desember. Dua belas pertunjukan, sebagian sudah sold out. (Update, Redaksi Antarala, 2026-12-05)
 - [Festival Musik 2027 di Indonesia yang Sudah Diumumkan: Dari LaLaLa sampai Prambanan Jazz](https://antarala.co.id/artikel/festival-musik-2027-indonesia.html): Festival musik 2027 di Indonesia yang sudah resmi: LaLaLa Fest, KLBB Festival, Euphoria Life, Hammersonic, dan Prambanan Jazz. Ini tanggal dan lokasinya. (Feature, Redaksi Antarala, 2026-12-04)
-- [Jadwal Konser Januari 2027: BIGBANG, Westlife, ENHYPEN, sampai LaLaLa Fest](https://antarala.co.id/artikel/jadwal-konser-januari-2027-indonesia.html): Jadwal konser Januari 2027 di Jakarta: BIGBANG, LaLaLa Fest, ENHYPEN, Westlife, AKMU, Nancy Ajram, sampai EXO-KASE. Lengkap dengan venue dan tiketnya. (Feature, Redaksi Antarala, 2026-12-04)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

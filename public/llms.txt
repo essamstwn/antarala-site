@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (123 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (124 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -71,6 +71,7 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Jadwal Konser Desember 2026 di Jakarta: BTS sampai 5SOS](https://antarala.co.id/artikel/jadwal-konser-desember-2026-indonesia.html): Jadwal konser Desember 2026 di Jakarta: Syahrini, d'Masiv, 5SOS, Boyz II Men & Dewa 19, Malcolm Todd, sampai tiga malam BTS di GBK. Lengkap sama venue-nya. (diperbarui 2026-12-04)
 
 ## Tulisan terbaru
+- [25 Tahun, Personelnya Masih Sama: The Rain Rilis “Sampai Bertemu Lagi” Jelang Konser Ulang Tahun](https://antarala.co.id/artikel/the-rain-sampai-bertemu-lagi.html): The Rain merilis “Sampai Bertemu Lagi” (11/12), lagu soal saling menguatkan saat berpisah, jelang konser 25 tahun pada 30 Desember 2026. (Update, Redaksi Antarala, 2026-12-11)
 - [Lagu Buat Kakek yang Petani, Lalu Rap soal Hutan Gundul: Seizasaurus dan kibo Rilis “farmer boy”](https://antarala.co.id/artikel/seizasaurus-kibo-farmer-boy.html): Seizasaurus dan kibo merilis “farmer boy” (11/12), lagu dari kisah kakek petani Seizasaurus di Magetan yang berubah getir saat rap soal deforestasi masuk. (Update, Redaksi Antarala, 2026-12-11)
 - [Dari Cerita Orang Terdekat, safiradinda Malah Nemu Dirinya Sendiri di EP “Finding Sunsets”](https://antarala.co.id/artikel/safiradinda-ep-finding-sunsets.html): safiradinda merilis EP Finding Sunsets (9/12) dengan focus track “Chasing Sunsets”: lima lagu dari cerita orang terdekat, kali ini lebih cerah. (Update, Redaksi Antarala, 2026-12-11)
 - [Bagaimana Musisi Dapat Royalti dari Spotify? Penjelasan Sederhana Tanpa Hitungan per Stream](https://antarala.co.id/artikel/royalti-spotify-musisi-cara-kerja.html): Royalti Spotify untuk musisi tidak dihitung per stream. Begini cara uangnya mengalir lewat label, distributor, dan penerbit sampai ke musisi Indonesia. (Feature, Redaksi Antarala, 2026-12-11)
@@ -130,7 +131,6 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Spotify Wrapped 2026 Indonesia: Hindia Juara Lagi, eńau Borong Empat Gelar](https://antarala.co.id/artikel/spotify-wrapped-2026-indonesia.html): Spotify Wrapped 2026 Indonesia: Hindia dan Nadin Amizah teratas, “Sesi Potret” eńau dan Ari Lesmana jadi lagu lokal nomor satu. Ini daftar lengkapnya. (Feature, Redaksi Antarala, 2026-12-06)
 - [Cowboy Festival 2026 Hari Kedua: Tulus, Hindia, dan .Feast Main di Stadion Madya GBK](https://antarala.co.id/artikel/cowboy-festival-2026-gbk-tulus-hindia-feast.html): Cowboy Festival 2026 masuk hari kedua di Stadion Madya GBK, Minggu (6/12). Lineup-nya Tulus, Hindia, .Feast, For Revenge, Arash Buana, dan Bravy. (Update, Redaksi Antarala, 2026-12-06)
 - [3 Composers Rayakan 14 Tahun Lewat Album TIGA, Sepuluh Lagu Ditulis dari Nol Bareng-bareng](https://antarala.co.id/artikel/3-composers-album-tiga-14-tahun.html): 3 Composers merilis album ketiga, TIGA, tepat di ulang tahun ke-14 mereka. Isinya sepuluh lagu cinta yang ditulis bertiga dari nol di studio. (Update, Redaksi Antarala, 2026-12-06)
-- [d'Masiv Tutup Tur Asia di Senayan: Rossa, Afgan, sampai King Nassar Bikin Mereka Main Dangdut](https://antarala.co.id/artikel/dmasiv-konser-asia-home-run-jakarta-rossa-afgan-king-nassar.html): Konser penutup tur Asia Home Run d'Masiv di Tennis Indoor Senayan penuh tamu: Sammy Simorangkir, David Bayu, Rossa, Afgan, King Nassar, dan Jevin Julian. (Update, Redaksi Antarala, 2026-12-06)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

@@ -17,6 +17,7 @@ Selain field lama (slug, judul, ringkas, penulis, kategori, isi, referensi, dst.
 - `tag`: teks dipisah koma, mis. `"Hindia, Lafa Pratomo, Rilisan Baru"` → halaman `tag/<slug>.html`. Tag yang punya ≥2 tulisan diindeks Google dan otomatis ditautkan dari isi artikel.
 - `judulSeo`: judul pendek ±60 karakter untuk Google (opsional)
 - `faq`: array `[[pertanyaan, jawaban], ...]` (opsional) → bagian "Pertanyaan yang sering ditanyakan" + schema FAQPage. Pakai di artikel SEO.
+- `sorot`: `true` = tampil di slider beranda (boleh juga untuk Update). Maks 4, yang terbaru di depan; slot sisanya diisi 4 artikel teratas dari urutan editor. Di editor: centang "Tampilkan di slider beranda".
 - `poin`: array 2–3 kalimat "Intinya" di atas artikel (opsional; bagus untuk Google & asisten AI)
 
 ## Halaman yang dibuat otomatis

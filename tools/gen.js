@@ -342,7 +342,9 @@ const s=document.querySelector('.strip [aria-current]');if(s)s.scrollIntoView({i
 
   // ================= BERANDA =================
   {
-    const top = MAIN.slice(0, 4), lead = top[0], side = top.slice(1);
+    // slider: tulisan bertanda "sorot" (bisa juga Update) didahulukan, terbaru dulu; sisanya dari urutan editor
+    const SOROT = ALL.filter(a => a.sorot).slice(0, 4);
+    const top = SOROT.concat(MAIN.filter(a => !a.sorot)).slice(0, 4), lead = top[0], side = top.slice(1);
     const used = new Set(top);
     const latest = NEWS.filter(a => !used.has(a)).slice(0, 10); // 7-10 hanya tampil di desktop (CSS)
     const op = ALL.filter(a => a.kategori === "Opini" && !used.has(a)).slice(0, 3);

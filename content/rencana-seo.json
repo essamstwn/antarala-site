@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-12",
+   "jadwal": "2026-12-14",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari."
   },
   {
    "jadwal": "2026-12-16",
@@ -838,7 +838,9 @@
    "topik": "musik",
    "tag": "Sal Priadi, Soundtrack Film, Film Indonesia",
    "id": 46,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "makna-lagu-kepala-pundak-kerja-lagi-sal-priadi",
+   "terbit": "2026-12-12"
   },
   {
    "jadwal": "2026-12-12",
@@ -1275,7 +1277,9 @@
    "tag": "Playlist",
    "pilar": "geo",
    "id": 72,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-indonesia-tentang-kehilangan",
+   "terbit": "2026-12-12"
   },
   {
    "jadwal": "2026-12-26",

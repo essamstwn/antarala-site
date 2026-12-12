@@ -857,7 +857,9 @@
    "topik": "kultur",
    "tag": "Konser, Tips, Tiket Konser",
    "id": 47,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "tips-nonton-konser-di-stadion",
+   "terbit": "2026-12-13"
   },
   {
    "jadwal": "2026-12-13",
@@ -1297,7 +1299,9 @@
    "tag": "Banda Neira",
    "pilar": "geo",
    "id": 73,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "sejarah-banda-neira",
+   "terbit": "2026-12-13"
   },
   {
    "jadwal": "2026-12-26",
@@ -1333,7 +1337,9 @@
    "tag": "Musik Indie",
    "pilar": "geo",
    "id": 75,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "musik-indie-adalah",
+   "terbit": "2026-12-13"
   },
   {
    "jadwal": "2026-12-27",
@@ -1457,6 +1463,60 @@
    "status": "terbit",
    "slug": "makna-lagu-sampai-jadi-debu-gala-bunga-matahari",
    "terbit": "2026-12-10"
+  },
+  {
+   "jadwal": "2026-12-30",
+   "judulKerja": "Profil Idgitaf: dari cover di YouTube sampai Album Terbaik AMI",
+   "kataKunci": "profil idgitaf",
+   "kataKunciTambahan": [
+    "idgitaf siapa",
+    "nama asli idgitaf",
+    "lagu idgitaf terpopuler"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag Idgitaf sudah 4 tulisan; tautkan idgitaf-berusaha-di-bawah-hujan-album-terbaik-ami & pemenang-ami-awards-2026. Verifikasi nama, asal, tahun debut, diskografi ke 2 sumber/kanal resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Idgitaf",
+   "pilar": "geo",
+   "id": 83,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-30",
+   "judulKerja": "Perjalanan karier Sal Priadi: dari penyanyi, aktor, sampai Piala Citra",
+   "kataKunci": "perjalanan karier sal priadi",
+   "kataKunciTambahan": [
+    "profil sal priadi",
+    "album sal priadi",
+    "sal priadi piala citra"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag Sal Priadi sudah ada; tautkan makna-lagu-kepala-pundak-kerja-lagi-sal-priadi & makna-lagu-sampai-jadi-debu-gala-bunga-matahari. Diskografi, film, penghargaan bertanggal dari sumber resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Sal Priadi",
+   "pilar": "geo",
+   "id": 84,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-31",
+   "judulKerja": "Profil no na: girl group Indonesia dari 88rising sampai Coachella",
+   "kataKunci": "profil no na",
+   "kataKunciTambahan": [
+    "personel no na",
+    "no na girl group indonesia",
+    "no na 88rising"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag no na 5 tulisan; tautkan no-na-coachella-2027. Nama personel, asal, debut, rilisan dengan tanggal dari 88rising/sumber resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "no na",
+   "pilar": "geo",
+   "id": 85,
+   "status": "rencana"
   }
  ]
 }

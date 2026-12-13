@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-14",
+   "jadwal": "2026-12-16",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari. | 14 Des 2026: belum ada tanggal & venue resmi Jakarta; tunda +2 hari."
   },
   {
    "jadwal": "2026-12-16",
@@ -876,10 +876,12 @@
    "topik": "film",
    "tag": "Hindia, Palari Films, Film Indonesia",
    "id": 48,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "film-menari-dengan-bayangan-evakuasi-pemain-tayang",
+   "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-13",
+   "jadwal": "2026-12-16",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -893,7 +895,8 @@
    "topik": "konser",
    "tag": "Konser, Jadwal Konser",
    "id": 49,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "14 Des 2026: konser Februari 2027 yang terkonfirmasi 2 sumber baru Maroon 5 (5 Feb, JIS) dan KLBB (27–28 Feb); Ramadan Berdendang Vol. 3 dan In Between the Festival baru 1 sumber (HaiBunda). Terlalu tipis, tunda +2 hari."
   },
   {
    "jadwal": "2026-12-14",
@@ -927,7 +930,9 @@
    "topik": "konser",
    "tag": "Konser, Tiket Konser",
    "id": 51,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-m2m-jakarta-2027-tennis-indoor-tiket",
+   "terbit": "2026-12-14"
   },
   {
    "jadwal": "2026-12-15",
@@ -1356,7 +1361,9 @@
    "tag": "Playlist, The Groove",
    "pilar": "geo",
    "id": 76,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-perjalanan-malam-indonesia",
+   "terbit": "2026-12-14"
   },
   {
    "jadwal": "2026-12-28",

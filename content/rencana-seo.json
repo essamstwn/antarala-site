@@ -949,7 +949,9 @@
    "topik": "konser",
    "tag": "LaLaLa Fest, Konser, Tips",
    "id": 52,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "cara-ke-ice-bsd-naik-krl-bus",
+   "terbit": "2026-12-15"
   },
   {
    "jadwal": "2026-12-15",
@@ -1380,7 +1382,9 @@
    "tag": "Tulus",
    "pilar": "geo",
    "id": 77,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "perjalanan-karier-tulus-album-sampai-teh-hijau",
+   "terbit": "2026-12-15"
   },
   {
    "jadwal": "2026-12-28",
@@ -1523,6 +1527,40 @@
    "tag": "no na",
    "pilar": "geo",
    "id": 85,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-01",
+   "judulKerja": "Profil Nadin Amizah: dari “Rumpang” sampai album Laika yang Ditinggalkan",
+   "kataKunci": "profil nadin amizah",
+   "kataKunciTambahan": [
+    "album nadin amizah",
+    "lagu nadin amizah"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tautkan album-nadin-amizah-laika-yang-ditinggalkan. Verifikasi tanggal lahir, album, dan penghargaan dari sumber kredibel/resmi (label, AMI). Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Nadin Amizah",
+   "pilar": "geo",
+   "id": 86,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-01",
+   "judulKerja": "Profil Bernadya: perjalanan karier dan album-albumnya",
+   "kataKunci": "profil bernadya",
+   "kataKunciTambahan": [
+    "album bernadya",
+    "lagu bernadya"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tautkan album-bernadya-semoga-hanya-di-mimpi-tracklist. Verifikasi debut, label (Juni Records), album dan tanggal rilis dari sumber resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Bernadya",
+   "pilar": "geo",
+   "id": 87,
    "status": "rencana"
   }
  ]

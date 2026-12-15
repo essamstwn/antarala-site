@@ -1,10 +1,10 @@
 {
  "penulis": "Redaksi Antarala",
- "autoCover": true,
- "foto": "Ilustrasi: Antarala",
+ "autoCover": false,
+ "foto": "Foto: Thomas Le / Unsplash",
  "fokus": "50% 50%",
  "tanggal": "2026-12-09",
- "diperbarui": "2026-12-09",
+ "diperbarui": "2026-12-16",
  "slug": "newjeans-comeback-2027-haerin-hyein-hanni-solo",
  "jam": "06:30",
  "kategori": "Berita",
@@ -17,9 +17,9 @@
  "poin": [
   "ADOR mengumumkan pada Selasa (8/12/2026) bahwa NewJeans akan merilis album baru di paruh pertama 2027 dengan dua member, Haerin dan Hyein.",
   "Hanni melanjutkan karier musik sebagai solois, sementara Minji bersiap menjajal dunia akting.",
-  "Judul album dan tanggal rilisnya belum diumumkan; Danielle tidak termasuk karena kontraknya sudah diputus ADOR pada Desember 2025."
+  "Judul album dan tanggal rilisnya belum diumumkan; rilisan resmi terakhir NewJeans adalah “Supernatural” pada 21 Juni 2024. Danielle tidak termasuk karena kontraknya diputus ADOR pada Desember 2025."
  ],
- "alt": "Ilustrasi berita rencana comeback NewJeans tahun 2027",
+ "alt": "Mikrofon kondensor dengan pop filter di studio rekaman bercahaya merah",
  "isi": [
   [
    "p",
@@ -58,6 +58,26 @@
    "Danielle nggak ada di pengumuman ini. Kontrak eksklusifnya sudah diputus ADOR pada Desember 2025."
   ],
   [
+   "h",
+   "Terakhir rilis lagu, Juni 2024"
+  ],
+  [
+   "p",
+   "Buat yang udah lupa seberapa lama jedanya: rilisan resmi terakhir NewJeans itu “Supernatural”, debut Jepang mereka, 21 Juni 2024. Kalau albumnya beneran keluar di paruh pertama 2027, berarti jaraknya sekitar dua setengah sampai tiga tahun. Di K-pop, itu lama banget."
+  ],
+  [
+   "p",
+   "Padahal laju mereka dulu kenceng. “Attention” keluar tiba-tiba pada 22 Juli 2022, EP debut <i>New Jeans</i> menyusul 1 Agustus, lalu “Ditto” di Desember tahun yang sama. Setahun setelah debut, EP <i>Get Up</i> udah nangkring di nomor satu Billboard 200. Semua itu dikerjain berlima, jadi wajar kalau orang penasaran bunyi versi duonya bakal kayak apa."
+  ],
+  [
+   "h",
+   "Jejaknya sempat mampir ke JIS"
+  ],
+  [
+   "p",
+   "NewJeans juga punya satu momen yang nyambung ke Jakarta. Di Golden Disc Awards ke-38, yang digelar di Jakarta International Stadium pada 6 Januari 2024, “Ditto” menang daesang alias piala utama kategori lagu. Ajang yang sama sekarang lagi <a href=\"/artikel/voting-golden-disc-awards-ke-41-choeaedol.html\">buka voting buat edisi ke-41</a>."
+  ],
+  [
    "p",
    "Buat Bunnies di Indonesia, kabar ini jelas campur aduk. Ada album baru yang bisa ditunggu, tapi formasinya jauh dari lima orang yang dulu bikin nama NewJeans meledak. Jujur aja, rasanya kayak dapet kado yang isinya cuma setengah."
   ],
@@ -74,7 +94,30 @@
   [
    "CNN Indonesia, “NewJeans Comeback 2027 Berdua, Minji Akting dan Hanni Solo”",
    "https://www.cnnindonesia.com/hiburan/20261208173551-227-1436451/newjeans-comeback-paruh-pertama-2027-dengan-formasi-dua-member"
+  ],
+  [
+   "Music Business Worldwide, “After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027”",
+   "https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/"
+  ],
+  [
+   "Wikipedia, “NewJeans”",
+   "https://en.wikipedia.org/wiki/NewJeans"
+  ],
+  [
+   "ANTARA, “Daftar pemenang GDA Jakarta, mulai dari SEVENTEEN hingga NewJeans”",
+   "https://www.antaranews.com/berita/3903342/daftar-pemenang-gda-jakarta-mulai-dari-seventeen-hingga-newjeans"
   ]
  ],
- "menit": 1
+ "menit": 2,
+ "coverUrl": "https://images.unsplash.com/photo-1519874179391-3ebc752241dd?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8OHx8cmVjb3JkaW5nJTIwc3R1ZGlvJTIwbWljcm9waG9uZXxlbnwxfDB8fHwxNzk3Mzc0NjQ2fDA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Thomas Le",
+   "https://unsplash.com/@thomasble?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
+  ]
+ ]
 }

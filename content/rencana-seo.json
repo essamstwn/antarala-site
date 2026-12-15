@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-16",
+   "jadwal": "2026-12-20",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari. | 14 Des 2026: belum ada tanggal & venue resmi Jakarta; tunda +2 hari."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari. | 14 Des 2026: belum ada tanggal & venue resmi Jakarta; tunda +2 hari. | 16 Des 2026: MerahPutih dkk. masih menulis tanggal & venue Jakarta belum resmi; tunda."
   },
   {
    "jadwal": "2026-12-16",
@@ -881,7 +881,7 @@
    "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-16",
+   "jadwal": "2026-12-18",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -896,10 +896,10 @@
    "tag": "Konser, Jadwal Konser",
    "id": 49,
    "status": "rencana",
-   "catatan": "14 Des 2026: konser Februari 2027 yang terkonfirmasi 2 sumber baru Maroon 5 (5 Feb, JIS) dan KLBB (27–28 Feb); Ramadan Berdendang Vol. 3 dan In Between the Festival baru 1 sumber (HaiBunda). Terlalu tipis, tunda +2 hari."
+   "catatan": "14 Des 2026: konser Februari 2027 yang terkonfirmasi 2 sumber baru Maroon 5 (5 Feb, JIS) dan KLBB (27–28 Feb); Ramadan Berdendang Vol. 3 dan In Between the Festival baru 1 sumber (HaiBunda). Terlalu tipis, tunda +2 hari. | 16 Des 2026: Maroon 5 pindah ke Indonesia Arena (tetap 5 Feb). Daftar acara belum disapu ulang; tunda +2 hari."
   },
   {
-   "jadwal": "2026-12-14",
+   "jadwal": "2026-12-30",
    "judulKerja": "Konser terbaik 2026 di Indonesia versi Antarala",
    "kataKunci": "konser terbaik 2026",
    "kataKunciTambahan": [
@@ -913,7 +913,8 @@
    "topik": "konser",
    "tag": "Konser, Kaleidoskop, My Chemical Romance, Joyland Sessions",
    "id": 50,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "16 Des 2026: Ditunda sampai konser BTS di GBK (26–29 Des) selesai supaya rekap setahun lengkap dan tidak perlu ditulis ulang."
   },
   {
    "jadwal": "2026-12-14",
@@ -954,7 +955,7 @@
    "terbit": "2026-12-15"
   },
   {
-   "jadwal": "2026-12-15",
+   "jadwal": "2026-12-17",
    "judulKerja": "Spider-Man: Beyond the Spider-Verse tayang kapan? Tanggal rilis, pemain, dan isi trailer",
    "kataKunci": "spider-man beyond the spider-verse tayang",
    "kataKunciTambahan": [
@@ -968,10 +969,11 @@
    "topik": "film",
    "tag": "Soundtrack Film",
    "id": 53,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "16 Des 2026: Digeser sehari; slot reguler dipakai Java Jazz 2027 yang baru diumumkan 14–15 Des."
   },
   {
-   "jadwal": "2026-12-16",
+   "jadwal": "2026-12-18",
    "judulKerja": "Malam tahun baru 2027 di Jakarta: lokasi panggung, bintang tamu, dan transportasi Rp1",
    "kataKunci": "malam tahun baru 2027 jakarta",
    "kataKunciTambahan": [
@@ -985,7 +987,8 @@
    "topik": "konser",
    "tag": "Tahun Baru, Denny Caknan, Konser",
    "id": 54,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "16 Des 2026: enjoy.jakarta.go.id baru menyebut Bundaran HI tanpa pengisi acara; titik panggung dan lineup resmi belum ada. Tunda +2 hari."
   },
   {
    "jadwal": "2026-12-17",
@@ -1194,7 +1197,9 @@
    "topik": "konser",
    "tag": "Festival, Konser",
    "id": 67,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "java-jazz-festival-2027-tanggal-lineup-tiket",
+   "terbit": "2026-12-16"
   },
   {
    "jadwal": "2026-12-23",
@@ -1401,7 +1406,9 @@
    "tag": "TikTok, Industri Musik, Lagu Viral",
    "pilar": "geo",
    "id": 78,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "pengaruh-tiktok-industri-musik-indonesia-lagu-hits",
+   "terbit": "2026-12-16"
   },
   {
    "jadwal": "2026-12-29",

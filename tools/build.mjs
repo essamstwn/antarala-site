@@ -65,7 +65,7 @@ const missing = [];
 for (const a of all) {
   const f = path.join(img, a.cover);
   if (a.autoCover) execFileSync("python3", [P("tools/autocover.py"), String(a.judul).replace(/<[^>]+>/g, ""), a.tanggal, f]);
-  else if (!fs.existsSync(f)) missing.push(a.cover);
+  else if (!a.coverUrl && !fs.existsSync(f)) missing.push(a.cover);
 }
 // cover otomatis versi English (judul bahasa Inggris)
 for (const a of all) if (a.autoCover && EN[a.slug]) {

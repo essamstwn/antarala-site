@@ -8,7 +8,9 @@
      judulSeo  : judul pendek (±60 karakter) untuk Google; kosong = pakai judul
      poin      : ["poin penting 1", "poin 2"]                         -> kotak "Intinya" (bagus untuk Google & AI)
    opts: ga, ver, webp (true = pakai assets/img/w/*.webp), assets (URL aset preview), img(a) (URL cover preview),
-         en ({ slug: {judul, judulSeo, ringkas, alt, poin, faq, isi} } = edisi English di /en/; kosong = tanpa English, mis. pratinjau editor). */
+         en ({ slug: {judul, judulSeo, ringkas, alt, poin, faq, isi} } = edisi English di /en/; kosong = tanpa English, mis. pratinjau editor).
+   Cover dari luar (mis. Unsplash, wajib hotlink): coverUrl = URL gambar (images.unsplash.com/...), kredit = [["Nama Fotografer","https://unsplash.com/@user?utm_source=antarala&utm_medium=referral"],["Unsplash","https://unsplash.com/?utm_source=antarala&utm_medium=referral"]]
+     -> gambar dimuat langsung dari URL itu (ukuran lewat parameter w=), keterangan foto berisi tautan kredit. */
 (function () {
 const SITE = "https://antarala.co.id/";
 const IG = "https://www.instagram.com/antarala__/";
@@ -17,6 +19,9 @@ const EMAIL = "antarala@futurinc.co.id";
 const ADSENSE = "ca-pub-3974855070846706"; // Google AdSense; tidak dipasang di pratinjau editor (opts.assets) atau bila opts.adsense === false
 const PARENT = { "@type": "Organization", name: "FUTURINC", url: "https://futurinc.co.id/" };
 const BIO = "Ngomongin musik, kultur, pikiran, dan kabar yang menarik di antaranya.";
+// cover dari luar (coverUrl, mis. Unsplash): ukuran lewat parameter w/h
+const rURL = (a, w, h) => a.coverUrl + (a.coverUrl.includes("?") ? "&" : "?") + `w=${w}${h ? `&h=${h}` : ""}&q=80&auto=format&fit=crop`;
+const coverAbs = (a, w = 1200, h) => a.coverUrl ? rURL(a, w, h) : SITE + "assets/img/" + a.cover;
 const ABOUT = "Antarala adalah media musik dan kultur pop Indonesia: kabar rilisan dan konser terbaru, feature soal musisi, dan opini personal dari penulis dan pendengar.";
 const YEAR = new Date().getFullYear();
 
@@ -178,13 +183,15 @@ function build(ARTICLES, opts) {
   const filmSub = g => (isId ? g.info : g.info_en || g.info) || "";
   const filmBox = (root, o = {}) => calBox(o.items || FILM.slice(0, 5), root, { h: isId ? "Film tayang terdekat" : "Upcoming films", all: isId ? "Semua kabar film" : "All film news", allHref: `${root}${L.tp("film")}.html`, sub: filmSub, ...o });
   const ver = a => (a.diperbarui || "").replace(/-/g, "") || VER;
-  const imgURL = (a, root) => opts.img ? opts.img(a, root) : `${root}assets/img/${a.cover}?v=${ver(a)}`;
+  const imgURL = (a, root) => a.coverUrl ? rURL(a, 1200) : opts.img ? opts.img(a, root) : `${root}assets/img/${a.cover}?v=${ver(a)}`;
+  const kreditHTML = a => (isId ? "Foto: " : "Photo: ") + a.kredit.map(([n, u]) => u ? `<a href="${e(u)}" rel="noopener" target="_blank">${e(n)}</a>` : e(n)).join(" / ");
   const webp = (a, root, w) => `${root}assets/img/w/${String(a.cover).replace(/\.\w+$/, "")}-${w}.webp?v=${ver(a)}`;
   const srcset = (a, root) => [320, 640, 960, 1200].map(w => `${webp(a, root, w)} ${w}w`).join(", ");
   const G3 = "(max-width: 600px) 100vw, (max-width: 900px) 50vw, 400px";
   function pic(a, root, { eager = false, sizes = G3 } = {}) {
     const pos = a.fokus ? ` style="object-position:${e(a.fokus)}"` : "";
     const img = `<img src="${imgURL(a, root)}" alt="${e(a.alt || strip(a.judul))}" width="1200" height="900" ${eager ? 'fetchpriority="high" decoding="async"' : 'loading="lazy" decoding="async"'}${pos}>`;
+    if (a.coverUrl) return img.replace("<img ", `<img srcset="${[320, 640, 960, 1200].map(w => `${rURL(a, w)} ${w}w`).join(", ")}" sizes="${sizes}" `);
     if (!opts.webp || opts.img) return img;
     return `<picture><source type="image/webp" srcset="${srcset(a, root)}" sizes="${sizes}">${img}</picture>`;
   }
@@ -383,7 +390,7 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
   <div><h2>${H.ctaH}</h2><p>${H.ctaP}</p></div>
   <a class="bt bt-l" href="${mailto("Sumbang Tulisan")}">${H.ctaB} ${I.arrow}</a>
 </div></section>`;
-    const preload = lead && opts.webp && !opts.img ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${srcset(lead, R)}" imagesizes="(max-width: 760px) 100vw, 760px" fetchpriority="high">\n` : "";
+    const preload = lead && !lead.coverUrl && opts.webp && !opts.img ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${srcset(lead, R)}" imagesizes="(max-width: 760px) 100vw, 760px" fetchpriority="high">\n` : "";
     out[HOMEP] = page(HOMEP, { head: preload, title: H.title, desc: H.desc, body, active: "home",
       ld: [ORG, WEBSITE, { "@type": "ItemList", name: H.list, itemListElement: top.concat(latest).map((a, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + `${L.art}${a.slug}.html` })) }] });
     tw(HOMEP, "index.html");
@@ -468,7 +475,7 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
     const words = strip((a.isi || []).map(b => b[1]).join(" ")).split(/\s+/).filter(Boolean).length;
     const author = auInfo.org ? { "@type": "Organization", name: a.penulis, url: SITE + `${L.pen}${auSlug}.html` } : { "@type": "Person", "@id": SITE + `penulis/${auSlug}.html#person`, name: a.penulis, url: SITE + `${L.pen}${auSlug}.html` };
     const ld = [ORG, crumbs(cr), { "@type": type, "@id": url + "#artikel", headline: strip(a.judul).slice(0, 110), alternativeHeadline: a.judulSeo ? strip(a.judulSeo) : undefined, description: strip(a.ringkas), url,
-      mainEntityOfPage: { "@type": "WebPage", "@id": url }, image: { "@type": "ImageObject", url: SITE + "assets/img/" + a.cover, width: 1200, height: 900, caption: strip(a.alt) },
+      mainEntityOfPage: { "@type": "WebPage", "@id": url }, image: { "@type": "ImageObject", url: coverAbs(a), width: 1200, height: 900, caption: strip(a.alt) },
       datePublished: pub || undefined, dateModified: mod || undefined, author, editor: { "@type": "Person", name: REDAKSI.editor }, publisher: { "@id": SITE + "#org" }, inLanguage: L.inL, articleSection: r.nama,
       keywords: tags.map(t => t.nama).concat([T.nama]).join(", ") || undefined, about: tags.slice(0, 5).map(t => ({ "@type": "Thing", name: t.nama })), wordCount: words, isAccessibleForFree: true,
       citation: (a.referensi || []).filter(x => x[1]).map(x => x[1]), translationOfWork: isId ? undefined : { "@id": SITE + `artikel/${a.slug}.html#artikel` } }];
@@ -487,7 +494,7 @@ ${ft.length ? sec(H.ft, `${R}${P}feature.html`, H.allFt, `<div class="g3">${ft.m
       <span>${a.menit || 2} ${S.read}</span></div>${isId ? "" : `
     <p class="igl">Translated from Indonesian. <a href="${root}artikel/${a.slug}.html" hreflang="id" lang="id">Baca versi Bahasa Indonesia</a></p>`}
   </header>
-  <figure class="ar-fig">${pic(a, root, { eager: true, sizes: "(max-width: 900px) 100vw, 900px" })}<figcaption>${isId ? (/^(ilustrasi|foto)/i.test(a.foto || "") ? e(a.foto) : "Foto: " + e(a.foto || "istimewa")) : (/^(illustration|photo)/i.test(a.foto || "") ? e(a.foto) : "Photo: " + e(a.foto || "handout"))}</figcaption></figure>
+  <figure class="ar-fig">${pic(a, root, { eager: true, sizes: "(max-width: 900px) 100vw, 900px" })}<figcaption>${Array.isArray(a.kredit) && a.kredit.length ? kreditHTML(a) : isId ? (/^(ilustrasi|foto)/i.test(a.foto || "") ? e(a.foto) : "Foto: " + e(a.foto || "istimewa")) : (/^(illustration|photo)/i.test(a.foto || "") ? e(a.foto) : "Photo: " + e(a.foto || "handout"))}</figcaption></figure>
   <div class="ar-g">
     <div class="ar-body">
 ${intinya}
@@ -508,8 +515,8 @@ ${refs}
 <div class="g3">${rel.filter(o => !used.has(o)).slice(0, 6).map(o => card(o, root)).join("")}</div></div></section>
 <script>{document.querySelectorAll('[data-sh=cp]').forEach(b=>b.onclick=()=>{const t=document.querySelector('.sh-t');navigator.clipboard.writeText(location.href).then(()=>t.textContent='${SA.copied}',()=>t.textContent=location.href)});
 document.querySelectorAll('.yt-f').forEach(f=>f.querySelector('button').onclick=()=>{f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+f.dataset.id+'?autoplay=1" title="Video YouTube" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'});}</script>`;
-    const heroPre = opts.webp && !opts.img ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${srcset(a, root)}" imagesizes="(max-width: 900px) 100vw, 900px" fetchpriority="high">\n` : "";
-    out[path] = page(path, { head: heroPre, title, desc: strip(a.ringkas), body, active: r.slug, og: a.cover, ld, type: "article", articleMeta: artMeta });
+    const heroPre = !a.coverUrl && opts.webp && !opts.img ? `<link rel="preload" as="image" type="image/webp" imagesrcset="${srcset(a, root)}" imagesizes="(max-width: 900px) 100vw, 900px" fetchpriority="high">\n` : "";
+    out[path] = page(path, { head: heroPre, title, desc: strip(a.ringkas), body, active: r.slug, og: a.coverUrl ? rURL(a, 1200, 630) : a.cover, ld, type: "article", articleMeta: artMeta });
     tw(path, `artikel/${a.slug}.html`);
     sitemapUrls.push([path, a.diperbarui || a.tanggal, a]);
   }
@@ -643,7 +650,7 @@ const w=n(v).split(/\\s+/).filter(Boolean),r=D.filter(a=>{const h=n(a.t+' '+a.d+
 sm.textContent=r.length?r.length+' hasil untuk “'+v+'”':'Tidak ada hasil untuk “'+v+'”. Coba kata kunci lain.';
 sr.innerHTML=r.slice(0,30).map(a=>'<article class="cd"><a class="cd-ph" href="'+a.u+'" tabindex="-1" aria-hidden="true"><img src="'+a.i+'" alt="'+x(a.t)+'" loading="lazy"></a><div class="cd-tx"><div class="kk"><span class="rb">'+x(a.r)+'</span><span class="mt">'+x(a.dt)+'</span></div><h2 class="cd-h"><a href="'+a.u+'">'+x(a.t)+'</a></h2><p class="cd-p">'+x(a.d)+'</p></div></article>').join('')}
 q.value=new URLSearchParams(location.search).get('q')||'';let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,200)});document.querySelector('.srch-l').onsubmit=ev=>{ev.preventDefault();run()};run();}</script>` });
-  out["search.json"] = JSON.stringify(ALL.map(a => ({ u: `artikel/${a.slug}.html`, t: strip(a.judul), d: strip(a.ringkas), g: tagsOf(a).join(" "), p: a.penulis, r: rub(a).nama, dt: tgl(a.tanggal, true), i: opts.img ? opts.img(a, "") : `assets/img/${a.cover}?v=${ver(a)}` })));
+  out["search.json"] = JSON.stringify(ALL.map(a => ({ u: `artikel/${a.slug}.html`, t: strip(a.judul), d: strip(a.ringkas), g: tagsOf(a).join(" "), p: a.penulis, r: rub(a).nama, dt: tgl(a.tanggal, true), i: a.coverUrl ? rURL(a, 640) : opts.img ? opts.img(a, "") : `assets/img/${a.cover}?v=${ver(a)}` })));
 
   out["404.html"] = page("404.html", { title: "Halaman tidak ditemukan — Antarala", desc: "Halaman yang kamu cari tidak ada.", robots: "noindex, follow",
     body: `<section class="st"><div class="wrap st-w"><p class="ls-k">404</p><h1>Halamannya nggak ketemu</h1><p class="st-l">Mungkin alamatnya berubah atau tulisannya sudah dipindah. Coba cari, atau mulai dari yang terbaru.</p>
@@ -667,7 +674,7 @@ q.value=new URLSearchParams(location.search).get('q')||'';let tm;q.addEventListe
   <image><url>${SITE}assets/img/icon-192.png</url><title>Antarala${isId ? "" : " (English)"}</title><link>${SITE}${P}</link></image>
 ${ALL.slice(0, 50).map(a => `  <item><title>${e(strip(a.judul))}</title><link>${SITE}${L.art}${a.slug}.html</link><guid isPermaLink="true">${SITE}${L.art}${a.slug}.html</guid>
     <description>${e(strip(a.ringkas))}</description><dc:creator>${e(a.penulis)}</dc:creator><category>${e(rub(a).nama)}</category>${tagsOfL(a).map(t => `<category>${e(t)}</category>`).join("")}<pubDate>${rfc(a)}</pubDate>
-    <media:content url="${SITE}assets/img/${e(a.cover)}" medium="image"/></item>`).join("\n")}
+    <media:content url="${e(coverAbs(a))}" medium="image"/></item>`).join("\n")}
 </channel>
 </rss>
 `;
@@ -700,7 +707,7 @@ ${ALL.slice(0, 50).map(a => `  <item><title>${e(strip(a.judul))}</title><link>${
     return `<xhtml:link rel="alternate" hreflang="id" href="${U(id)}"/><xhtml:link rel="alternate" hreflang="en" href="${U(en)}"/><xhtml:link rel="alternate" hreflang="x-default" href="${U(id)}"/>`; };
   out["sitemap.xml"] = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"${EN ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : ""}>
-${sitemapUrls.map(([u, d, a]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d || last}</lastmod>${EN ? altLinks(u) : ""}${a ? `<image:image><image:loc>${SITE}assets/img/${e(a.cover)}</image:loc></image:image>` : ""}</url>`).join("\n")}
+${sitemapUrls.map(([u, d, a]) => `  <url><loc>${SITE}${u}</loc><lastmod>${d || last}</lastmod>${EN ? altLinks(u) : ""}${a ? `<image:image><image:loc>${e(coverAbs(a))}</image:loc></image:image>` : ""}</url>`).join("\n")}
 </urlset>
 `;
   const newest = NEWS[0] ? new Date(iso(NEWS[0].tanggal, NEWS[0].jam)).getTime() : 0;

@@ -120,7 +120,7 @@ const validate=d=>{f.querySelectorAll('.bad').forEach(x=>x.classList.remove('bad
   return !bad.length};
 f.addEventListener('submit',async e=>{e.preventDefault();const d=read();if(!validate(d))return;
   const b=$('send');b.disabled=true;b.textContent='Mengirim…';$('fail').classList.remove('show');
-  const payload={...Object.fromEntries(KOLOM.map(k=>[k,''])),...d,campaign:'Inquiry website',createdAt:new Date().toISOString()};
+  const payload={...Object.fromEntries(KOLOM.map(k=>[k,''])),...d,rilisan:'Inquiry website',wa:d.wa.replace(/[^\d+]/g,'').replace(/^(0|62)/,'+62'),campaign:d.medium,createdAt:new Date().toISOString()};
   try{
     await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});
     f.reset();f.style.display='none';$('done').classList.add('show');$('done').focus();window.scrollTo(0,0);

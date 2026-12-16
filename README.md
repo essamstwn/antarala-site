@@ -46,3 +46,6 @@ Berita harian ditulis otomatis oleh Claude tiap pagi, di-build, lalu di-push ke 
 
 ## Kalender film (beranda, topik Film, artikel film)
 `content/film.json` berisi film yang tanggal tayangnya sudah resmi dan sudah dibahas di situs. Field: `mulai` (tanggal tayang, YYYY-MM-DD), `nama` (judul film), `info` (baris kecil: sutradara/rumah produksi/genre), `info_en` (opsional, kalau `info` perlu diterjemahkan), `slug` (artikel paling lengkap soal film itu, wajib ada). Beranda menampilkan 5 film terdekat yang belum tayang ("Film tayang terdekat" / "Upcoming films"), halaman topik Film menampilkan 8 ("Kalender film"), dan setiap artikel bertopik film atau yang slug-nya ada di kalender menampilkan 6 film terdekat di bawah isi (film dari artikel itu sendiri ditandai, tanpa tautan). Build memperingatkan `Film: slug tidak ada` kalau slug salah. Film yang tanggal tayangnya sudah lewat otomatis hilang dari kotak.
+
+## Tombol WhatsApp (semua halaman)
+`static/assets/wa.js` membuat tombol WhatsApp mengambang dan jendela perkenalan (layanan, klien, tautan Futurinc) sebelum lanjut ke chat. Nomor (`NO`), layanan (`svc`), dan klien (`KLIEN`) diubah di file itu, versi Indonesia dan English. Dipasang lewat `tools/gen.js` (tidak di pratinjau editor) dan `static/brief.html`.

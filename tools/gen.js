@@ -311,7 +311,7 @@ const o=v=>{d.hidden=!v;b.setAttribute('aria-expanded',v);document.body.classLis
 b.onclick=()=>o(true);d.querySelector('.hd-close').onclick=()=>o(false);d.onclick=x=>{if(x.target===d)o(false)};
 addEventListener('keydown',x=>{if(x.key==='Escape'&&!d.hidden)o(false)});
 const s=document.querySelector('.strip [aria-current]');if(s)s.scrollIntoView({inline:'center',block:'nearest'});}</script>
-</body>
+${opts.assets ? "" : `<script defer src="${A}wa.js?v=${VER}"></script>\n`}</body>
 </html>
 `;
   }

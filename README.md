@@ -49,3 +49,5 @@ Berita harian ditulis otomatis oleh Claude tiap pagi, di-build, lalu di-push ke 
 
 ## Tombol WhatsApp (semua halaman)
 `static/assets/wa.js` membuat tombol WhatsApp mengambang dan jendela perkenalan (layanan, klien, tautan Futurinc) sebelum lanjut ke chat. Nomor (`NO`), layanan (`svc`), dan klien (`KLIEN`) diubah di file itu, versi Indonesia dan English. Dipasang lewat `tools/gen.js` (tidak di pratinjau editor) dan `static/brief.html`.
+
+`static/brief.html` = formulir inquiry singkat (nama, artis/brand, WhatsApp, email, kebutuhan, cerita). Terkirim ke Google Sheet brief yang lama lewat Apps Script; kebutuhan masuk kolom `medium`, cerita masuk `catatan`, `campaign` diisi "Inquiry website".

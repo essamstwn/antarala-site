@@ -290,7 +290,7 @@ ${opts.adsense !== false && !opts.assets ? `<script async src="https://pagead2.g
     <form class="srch" action="${root}cari.html" role="search"><label class="sr" for="dq">${S.lblSearch}</label><input id="dq" name="q" type="search" placeholder="${S.ph}"><button class="ic" aria-label="${S.lblSearch}">${I.search}</button></form>
     <p class="drawer-l">${S.dR}</p><div class="drawer-g">${SECTIONS.slice(0, 3).map(([h, t]) => `<a href="${root}${h}">${t}</a>`).join("")}</div>
     <p class="drawer-l">${S.dT}</p><div class="drawer-g">${Object.entries(L.topik).map(([k, t]) => `<a href="${root}${L.tp(k)}.html">${t.nama}</a>`).join("")}</div>
-    <p class="drawer-l">Antarala</p><div class="drawer-g">${isId ? `<a href="${root}tentang.html">Tentang</a><a href="${root}pedoman.html">Pedoman redaksi</a><a href="${root}kontak.html">Kontak</a><a href="${root}privasi.html">Kebijakan privasi</a><a href="${root}rilis-pers.html">Kirim rilis pers</a><a href="${root}brief.html">Kirim brief rilisan</a><a href="${mailto("Sumbang Tulisan")}">Sumbang tulisan</a>` : `<a href="${root}en/about.html">About</a><a href="${root}pedoman.html" hreflang="id">Editorial guidelines (ID)</a><a href="${root}kontak.html" hreflang="id">Contact (ID)</a><a href="${root}privasi.html" hreflang="id">Privacy policy (ID)</a><a href="${root}index.html" hreflang="id" lang="id">Bahasa Indonesia</a>`}</div>
+    <p class="drawer-l">Antarala</p><div class="drawer-g">${isId ? `<a href="${root}tentang.html">Tentang</a><a href="${root}pedoman.html">Pedoman redaksi</a><a href="${root}kontak.html">Kontak</a><a href="${root}privasi.html">Kebijakan privasi</a><a href="${root}rilis-pers.html">Kirim rilis pers</a><a href="${root}brief.html">Kirim inquiry campaign</a><a href="${mailto("Sumbang Tulisan")}">Sumbang tulisan</a>` : `<a href="${root}en/about.html">About</a><a href="${root}pedoman.html" hreflang="id">Editorial guidelines (ID)</a><a href="${root}kontak.html" hreflang="id">Contact (ID)</a><a href="${root}privasi.html" hreflang="id">Privacy policy (ID)</a><a href="${root}index.html" hreflang="id" lang="id">Bahasa Indonesia</a>`}</div>
     ${follow()}
   </div>
 </div>
@@ -302,7 +302,7 @@ ${body}
     <div class="ft-b"><img src="${A}img/logo-light.png" alt="antarala" width="134" height="30" loading="lazy"><p>${ABOUTL}</p>${follow()}</div>
     <div><h2>${S.ftR}</h2><ul>${SECTIONS.slice(0, 3).map(([h, t]) => `<li><a href="${root}${h}">${t}</a></li>`).join("")}<li><a href="${root}cari.html">${S.lblSearch}</a></li></ul></div>
     <div><h2>${S.ftT}</h2><ul>${Object.entries(L.topik).map(([k, t]) => `<li><a href="${root}${L.tp(k)}.html">${t.nama}</a></li>`).join("")}</ul></div>
-    <div><h2>Antarala</h2><ul>${isId ? `<li><a href="${root}tentang.html">Tentang</a></li><li><a href="${root}pedoman.html">Pedoman redaksi</a></li><li><a href="${root}kontak.html">Kontak</a></li><li><a href="${root}privasi.html">Kebijakan privasi</a></li><li><a href="${root}rilis-pers.html">Kirim rilis pers</a></li><li><a href="${root}brief.html">Kirim brief rilisan</a></li>` : `<li><a href="${root}en/about.html">About</a></li><li><a href="${root}pedoman.html" hreflang="id">Editorial guidelines (ID)</a></li><li><a href="${root}kontak.html" hreflang="id">Contact (ID)</a></li><li><a href="${root}privasi.html" hreflang="id">Privacy policy (ID)</a></li><li><a href="${root}index.html" hreflang="id" lang="id">Bahasa Indonesia</a></li>`}<li><a href="${SITE}${P}feed.xml">${I.rss} RSS</a></li></ul></div>
+    <div><h2>Antarala</h2><ul>${isId ? `<li><a href="${root}tentang.html">Tentang</a></li><li><a href="${root}pedoman.html">Pedoman redaksi</a></li><li><a href="${root}kontak.html">Kontak</a></li><li><a href="${root}privasi.html">Kebijakan privasi</a></li><li><a href="${root}rilis-pers.html">Kirim rilis pers</a></li><li><a href="${root}brief.html">Kirim inquiry campaign</a></li>` : `<li><a href="${root}en/about.html">About</a></li><li><a href="${root}pedoman.html" hreflang="id">Editorial guidelines (ID)</a></li><li><a href="${root}kontak.html" hreflang="id">Contact (ID)</a></li><li><a href="${root}privasi.html" hreflang="id">Privacy policy (ID)</a></li><li><a href="${root}index.html" hreflang="id" lang="id">Bahasa Indonesia</a></li>`}<li><a href="${SITE}${P}feed.xml">${I.rss} RSS</a></li></ul></div>
   </div>
   <p class="ft-c">© ${YEAR} Antarala. ${S.part} <a href="https://futurinc.co.id/" rel="noopener">FUTURINC</a>. · <a href="mailto:${EMAIL}">${EMAIL}</a></p>
 </div></footer>
@@ -358,9 +358,9 @@ ${opts.assets ? "" : `<script defer src="${A}wa.js?v=${VER}"></script>\n`}</body
     const ft = ALL.filter(a => a.kategori === "Feature" && !used.has(a)).slice(0, 3);
     const hot = [...TAGS.values()].filter(t => t.items.length >= 2).sort((p, q) => q.items.length - p.items.length || p.nama.localeCompare(q.nama)).slice(0, 14);
     const topikCount = k => ALL.filter(a => topikOf(a) === k).length;
-    const R = rootOf(HOMEP), H = isId ? { h1: "Antarala — media musik dan kultur pop Indonesia", up: "Update terbaru", allUp: "Semua update", hot: "Topik hangat", mus: "Musisi atau label?", musP: "Kirim brief rilisan barumu. Tim Antarala bantu susun campaign: KOL, creator, ads, sampai clippers.", musB: "Kirim brief rilisan", op: "Opini", allOp: "Semua opini", ft: "Feature", allFt: "Semua feature", tp: "Jelajahi topik", n: "tulisan", ctaH: "Punya opini yang pengin dibaca banyak orang?", ctaP: "Kirim tulisanmu soal musik, kultur, atau hal-hal yang bikin kamu mikir. Tim Antarala membaca setiap kiriman.", ctaB: "Sumbang tulisan",
+    const R = rootOf(HOMEP), H = isId ? { h1: "Antarala — media musik dan kultur pop Indonesia", up: "Update terbaru", allUp: "Semua update", hot: "Topik hangat", mus: "Musisi atau label?", musP: "Ceritain kebutuhan rilisanmu. Tim Antarala bantu susun campaign: KOL, creator, ads, sampai clippers.", musB: "Kirim inquiry campaign", op: "Opini", allOp: "Semua opini", ft: "Feature", allFt: "Semua feature", tp: "Jelajahi topik", n: "tulisan", ctaH: "Punya opini yang pengin dibaca banyak orang?", ctaP: "Kirim tulisanmu soal musik, kultur, atau hal-hal yang bikin kamu mikir. Tim Antarala membaca setiap kiriman.", ctaB: "Sumbang tulisan",
       title: "Antarala — Berita Musik, Opini, dan Kultur Pop Indonesia", desc: "Antarala ngomongin musik, kultur, dan pikiran di antaranya: berita musik Indonesia terbaru, rilisan baru, konser, feature, dan opini.", list: "Sorotan Antarala" }
-      : { h1: "Antarala, Indonesian music and pop culture in English", up: "Latest updates", allUp: "All updates", hot: "Trending topics", mus: "Artist or label?", musP: "Send us a brief for your new release. The Antarala team can help plan the campaign: KOLs, creators, ads, and clippers.", musB: "Send a release brief", op: "Opinion", allOp: "All opinion", ft: "Features", allFt: "All features", tp: "Explore topics", n: "stories", ctaH: "Got an opinion you want people to read?", ctaP: "Send us your writing about music, culture, or anything that makes you think. Our team reads every submission (in Indonesian or English).", ctaB: "Send your writing",
+      : { h1: "Antarala, Indonesian music and pop culture in English", up: "Latest updates", allUp: "All updates", hot: "Trending topics", mus: "Artist or label?", musP: "Tell us what your new release needs. The Antarala team can help plan the campaign: KOLs, creators, ads, and clippers.", musB: "Send an inquiry", op: "Opinion", allOp: "All opinion", ft: "Features", allFt: "All features", tp: "Explore topics", n: "stories", ctaH: "Got an opinion you want people to read?", ctaP: "Send us your writing about music, culture, or anything that makes you think. Our team reads every submission (in Indonesian or English).", ctaB: "Send your writing",
       title: "Antarala: Indonesian Music News, Opinion, and Pop Culture", desc: "Indonesian music news in English: new releases, concerts, festivals, features, and opinion from Antarala, the Jakarta-based music and pop culture publication.", list: "Antarala highlights" };
     const AG = calUp(opts.agenda).slice(0, 5);
     const agBox = calBox(AG, R, { h: isId ? "Agenda terdekat" : "Upcoming events", all: isId ? "Semua kabar konser" : "All concert news", allHref: `${R}${L.tp("konser")}.html`, sub: g => g.venue });
@@ -544,7 +544,7 @@ document.querySelectorAll('.yt-f').forEach(f=>f.querySelector('button').onclick=
 <h2>How we work</h2>
 <p>Every news story is checked against at least two credible sources or one official source, and we list those sources under References at the end of each piece. Opinion pieces are clearly labeled as the writer's personal view. Our full <a href="../pedoman.html" hreflang="id">editorial guidelines</a> are in Indonesian.</p>
 <h2>Contact</h2>
-<p>Partnerships, press releases, or corrections: <a href="mailto:${EMAIL}">${EMAIL}</a>. Artists and labels can <a href="../brief.html">send a release brief</a>.</p>
+<p>Partnerships, press releases, or corrections: <a href="mailto:${EMAIL}">${EMAIL}</a>. Artists and labels can <a href="../brief.html">send a campaign inquiry</a>.</p>
 ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "en/about.html", url: SITE + "en/about.html", name: "About Antarala", about: { "@id": SITE + "#org" }, inLanguage: "en" }]);
     tw("en/about.html", "tentang.html");
   }
@@ -567,7 +567,7 @@ ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "en/about.html", url: S
 <h2>Cara kami bekerja</h2>
 <p>Setiap kabar dicek ke minimal dua sumber kredibel atau satu sumber resmi, dan sumbernya kami cantumkan di bagian Referensi. Selengkapnya ada di <a href="pedoman.html">pedoman redaksi</a>.</p>
 <h2>Hubungi kami</h2>
-<p>Kerja sama, rilis pers, atau koreksi: <a href="mailto:${EMAIL}">${EMAIL}</a>. Musisi dan label bisa <a href="brief.html">mengirim brief rilisan</a>.</p>
+<p>Kerja sama, rilis pers, atau koreksi: <a href="mailto:${EMAIL}">${EMAIL}</a>. Musisi dan label bisa <a href="brief.html">mengirim inquiry campaign</a>.</p>
 ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "tentang.html", url: SITE + "tentang.html", name: "Tentang Antarala", about: { "@id": SITE + "#org" }, inLanguage: "id-ID" }]);
 
   staticPage("pedoman.html", "Pedoman Redaksi Antarala", "Pedoman redaksi Antarala: cara kami memilih kabar, memverifikasi sumber, menulis opini, dan menangani koreksi.", "Pedoman redaksi", `
@@ -588,7 +588,7 @@ ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "tentang.html", url: SI
   staticPage("privasi.html", "Kebijakan Privasi Antarala", "Kebijakan privasi Antarala: data yang dikumpulkan saat kamu membaca situs ini, penggunaan cookie, Google AdSense, Google Analytics, dan cara menolaknya.", "Kebijakan privasi", `
 <p class="st-l">Halaman ini menjelaskan data apa yang dikumpulkan saat kamu membuka antarala.co.id dan bagaimana data itu dipakai. Terakhir diperbarui 28 November 2026.</p>
 <h2>Data yang kami kumpulkan</h2>
-<p>Kamu bisa membaca semua tulisan di Antarala tanpa membuat akun. Kami tidak meminta nama, email, atau data pribadi lain kecuali kamu sendiri yang mengirimkannya, misalnya lewat email ke <a href="mailto:${EMAIL}">${EMAIL}</a> atau formulir brief rilisan. Data yang kamu kirim itu hanya dipakai untuk membalas atau menindaklanjuti kirimanmu.</p>
+<p>Kamu bisa membaca semua tulisan di Antarala tanpa membuat akun. Kami tidak meminta nama, email, atau data pribadi lain kecuali kamu sendiri yang mengirimkannya, misalnya lewat email ke <a href="mailto:${EMAIL}">${EMAIL}</a> atau formulir inquiry. Data yang kamu kirim itu hanya dipakai untuk membalas atau menindaklanjuti kirimanmu.</p>
 <h2>Cookie dan statistik pengunjung</h2>
 <p>Kami memakai Google Analytics untuk mengetahui jumlah pengunjung, halaman yang dibaca, dan asal kunjungan secara umum. Google Analytics menyimpan cookie di browser kamu dan mengumpulkan data seperti jenis perangkat, browser, perkiraan lokasi, dan halaman yang dibuka. Kami tidak memakai data ini untuk mengenali kamu secara pribadi.</p>
 <h2>Iklan Google AdSense</h2>
@@ -610,7 +610,7 @@ ${follow()}`, "", [{ "@type": "AboutPage", "@id": SITE + "tentang.html", url: SI
     ["Koreksi & pertanyaan", "Menemukan kesalahan atau punya masukan? Kabari kami.", "Koreksi"]];
   staticPage("kontak.html", "Kontak Antarala — Kerja Sama, Rilis Pers, Sumbang Tulisan", "Hubungi Antarala untuk kerja sama, rilis pers, sumbang tulisan, atau koreksi.", "Kontak", `
 <p class="st-l">Semua pertanyaan dan kerja sama bisa dikirim ke <a href="mailto:${EMAIL}"><b>${EMAIL}</b></a>. Pilih topiknya supaya subjek email terisi otomatis.</p>
-<div class="kg">${opt.map(([t, d, s]) => `<a class="kc" href="${mailto(s)}"><h2>${t}</h2><p>${d}</p><span>Kirim email ${I.arrow}</span></a>`).join("")}<a class="kc kc-d" href="brief.html"><h2>Brief campaign rilisan</h2><p>Musisi dan label: isi brief sekali, tim kami kirim rekomendasi campaign.</p><span>Isi brief ${I.arrow}</span></a></div>
+<div class="kg">${opt.map(([t, d, s]) => `<a class="kc" href="${mailto(s)}"><h2>${t}</h2><p>${d}</p><span>Kirim email ${I.arrow}</span></a>`).join("")}<a class="kc kc-d" href="brief.html"><h2>Inquiry campaign</h2><p>Musisi, label, dan brand: isi singkat, nanti tim kami yang hubungi kamu.</p><span>Kirim inquiry ${I.arrow}</span></a></div>
 ${follow()}`, "", [{ "@type": "ContactPage", url: SITE + "kontak.html", name: "Kontak Antarala" }]);
 
   staticPage("rilis-pers.html", "Kirim Rilis Pers ke Antarala — Panduan untuk Musisi, Label, dan Promotor", "Cara mengirim rilis pers rilisan, konser, atau festival ke Redaksi Antarala: isi yang dibutuhkan, format foto, dan kontak.", "Kirim rilis pers", `
@@ -633,7 +633,7 @@ ${follow()}`, "", [{ "@type": "ContactPage", url: SITE + "kontak.html", name: "K
 <li>Kirim lewat lampiran atau link Google Drive/Dropbox yang bisa dibuka tanpa minta akses.</li>
 </ul>
 <h2>Yang perlu kamu tahu</h2>
-<p>Kami memilih kabar berdasarkan relevansinya buat pembaca, jadi tidak semua rilis pers bisa kami muat. Tulisan dibuat ulang dengan gaya Antarala dan sumbernya kami cantumkan di bagian Referensi. Liputan editorial tidak berbayar. Untuk promosi atau campaign berbayar, gunakan <a href="brief.html">brief campaign rilisan</a>, dan konten kerja sama akan kami tandai dengan jelas sesuai <a href="pedoman.html">pedoman redaksi</a>.</p>`);
+<p>Kami memilih kabar berdasarkan relevansinya buat pembaca, jadi tidak semua rilis pers bisa kami muat. Tulisan dibuat ulang dengan gaya Antarala dan sumbernya kami cantumkan di bagian Referensi. Liputan editorial tidak berbayar. Untuk promosi atau campaign berbayar, gunakan <a href="brief.html">formulir inquiry</a>, dan konten kerja sama akan kami tandai dengan jelas sesuai <a href="pedoman.html">pedoman redaksi</a>.</p>`);
 
   // pencarian (data dari search.json)
   out["cari.html"] = page("cari.html", { title: "Cari di Antarala", desc: "Cari berita musik, opini, dan feature di Antarala.", robots: "noindex, follow", active: "",

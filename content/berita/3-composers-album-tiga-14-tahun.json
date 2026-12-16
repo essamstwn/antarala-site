@@ -2,11 +2,11 @@
  "slug": "3-composers-album-tiga-14-tahun",
  "penulis": "Redaksi Antarala",
  "cover": "cover-3-composers-album-tiga-14-tahun.jpg",
- "autoCover": true,
- "foto": "Ilustrasi: Antarala",
- "fokus": "50% 50%",
+ "autoCover": false,
+ "foto": "Foto: Marc Fanelli-Isla / Unsplash",
+ "fokus": "50% 55%",
  "tanggal": "2026-12-06",
- "diperbarui": "2026-12-06",
+ "diperbarui": "2026-12-17",
  "jam": "05:15",
  "kategori": "Berita",
  "topik": "musik",
@@ -17,13 +17,14 @@
  "poin": [
   "3 Composers (Tengku Shafick, Mario Kacang, Bemby Noor) merilis album ketiga bertajuk TIGA pada 4 Desember 2026 di bawah Afe Records.",
   "Album berisi 10 lagu orisinal dan dirilis bertepatan dengan 14 tahun perjalanan grup.",
-  "Beda dari dua album sebelumnya, semua lagu di TIGA ditulis bersama dari nol di studio."
+  "Beda dari dua album sebelumnya, semua lagu di TIGA ditulis bersama dari nol di studio.",
+  "Trio ini berjalan sejak 2012 dengan single “Salah Benar”; nama 3 Composer berubah jadi 3 Composers pada Maret 2016 bersamaan dengan album All Star Hits."
  ],
- "alt": "Ilustrasi berita album TIGA dari trio 3 Composers",
+ "alt": "Meja mixing di studio rekaman dengan cahaya hangat",
  "isi": [
   [
    "p",
-   "Ada yang ngerayain ulang tahun pakai kue, 3 Composers ngerayainnya pakai album. Trio Tengku Shafick, Mario Kacang, dan Bemby Noor merilis album ketiga mereka, <i>TIGA</i>, Jumat kemarin (4/12), pas di hari jadi ke-14."
+   "Ada yang ngerayain ulang tahun pakai kue, 3 Composers ngerayainnya pakai album. Trio Tengku Shafick, Mario Kacang, dan Bemby Noor merilis album ketiga mereka, <i>TIGA</i>, Jumat (4/12), pas di hari jadi ke-14."
   ],
   [
    "p",
@@ -59,6 +60,22 @@
    "Peluncurannya dirayakan lewat acara kecil bertajuk Intimate Gathering 14Anniversary di Lithium Rooftop, Jakarta. Buat grup yang namanya lahir dari profesi penulis lagu, album yang ditulis bertiga dari nol kayaknya memang cara paling pas buat ngerayain angka 14."
   ],
   [
+   "h",
+   "Sebelum TIGA: dari “Salah Benar” sampai ganti nama"
+  ],
+  [
+   "p",
+   "3 Composers mulai jalan pada 2012, dan single pertamanya “Salah Benar”. Waktu itu ketiganya udah lebih dulu dikenal di balik layar. Menurut Fimela, lagu ciptaan mereka pernah dibawakan Afgan, Sammy Simorangkir, Marcell, Maudy Ayunda, Vidi Aldiano, sampai Cherrybelle. Setahun kemudian giliran “Pemberi Harapan Palsu” alias PHP, yang judulnya pas banget sama istilah anak muda zaman itu."
+  ],
+  [
+   "p",
+   "Namanya dulu tanpa huruf s, cuma 3 Composer. Huruf itu baru ditambahin pada Maret 2016, bareng album <i>All Star Hits</i>, karena dalam bahasa Inggris tiga orang ya harus jamak. Album itu berisi sepuluh lagu yang sebelumnya dinyanyiin penyanyi lain, termasuk “Jodoh Pasti Bertemu”."
+  ],
+  [
+   "p",
+   "Jalannya juga nggak selalu mulus. Mereka sempat vakum sekitar satu setengah tahun sebelum balik lewat “Bangun Cinta” pada 2018, di antara kesibukan pribadi dan pindah label. Makanya angka 14 di album ini kerasa lebih berarti daripada sekadar hiasan poster."
+  ],
+  [
    "p",
    "Dari sepuluh judul itu, mana yang paling bikin kamu penasaran buat diputer duluan?"
   ]
@@ -75,7 +92,34 @@
   [
    "Nyata Media, “3 Composers Rayakan 14 Tahun Berkarya Lewat Album Tiga”",
    "https://nyatamedia.com/04122026-3-composers-rayakan-14-tahun-berkarya-lewat-album-tiga"
+  ],
+  [
+   "Fimela, “3 Composer, Tiga Pencipta Lagu Berbakat Bergabung di Satu Panggung” (2012)",
+   "https://www.fimela.com/entertainment/read/3508493/3-composer-tiga-pencipta-lagu-berbakat-bergabung-di-satu-panggung"
+  ],
+  [
+   "Fimela, “Album Baru, 3 Composer Ubah Nama Jadi 3 Composers” (2016)",
+   "https://www.fimela.com/entertainment/read/2456093/album-baru-3-composer-ubah-nama-jadi-3-composers"
+  ],
+  [
+   "JPNN, “3 Komposer Rilis Lagu PHP” (2013)",
+   "https://www.jpnn.com/news/3-komposer-rilis-lagu-php"
+  ],
+  [
+   "iNews, “Akhiri Masa Vakum, 3 Composers Rilis Bangun Cinta” (2018)",
+   "https://www.inews.id/lifestyle/music/akhiri-masa-vakum-3-composers-rilis-bangun-cinta"
   ]
  ],
- "menit": 1
+ "menit": 2,
+ "coverUrl": "https://images.unsplash.com/photo-1574517947730-55cb23e608c2?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8M3x8cmVjb3JkaW5nJTIwc3R1ZGlvJTIwbWl4aW5nJTIwY29uc29sZXxlbnwxfDB8fHwxNzk3NDYxNjk5fDA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Marc Fanelli-Isla",
+   "https://unsplash.com/@marcfanelliisla?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
+  ]
+ ]
 }

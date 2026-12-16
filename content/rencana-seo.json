@@ -955,7 +955,7 @@
    "terbit": "2026-12-15"
   },
   {
-   "jadwal": "2026-12-17",
+   "jadwal": "2026-12-18",
    "judulKerja": "Spider-Man: Beyond the Spider-Verse tayang kapan? Tanggal rilis, pemain, dan isi trailer",
    "kataKunci": "spider-man beyond the spider-verse tayang",
    "kataKunciTambahan": [
@@ -970,7 +970,7 @@
    "tag": "Soundtrack Film",
    "id": 53,
    "status": "rencana",
-   "catatan": "16 Des 2026: Digeser sehari; slot reguler dipakai Java Jazz 2027 yang baru diumumkan 14–15 Des."
+   "catatan": "16 Des 2026: Digeser sehari; slot reguler dipakai Java Jazz 2027 yang baru diumumkan 14–15 Des. | 17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO."
   },
   {
    "jadwal": "2026-12-18",
@@ -991,7 +991,7 @@
    "catatan": "16 Des 2026: enjoy.jakarta.go.id baru menyebut Bundaran HI tanpa pengisi acara; titik panggung dan lineup resmi belum ada. Tunda +2 hari."
   },
   {
-   "jadwal": "2026-12-17",
+   "jadwal": "2026-12-18",
    "judulKerja": "Lagu bertema Desember dari musisi Indonesia, dari yang galau sampai yang hangat",
    "kataKunci": "lagu desember indonesia",
    "kataKunciTambahan": [
@@ -1005,10 +1005,11 @@
    "topik": "musik",
    "tag": "Playlist, Bimbim, Slank",
    "id": 55,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO. Catatan riset: asal cerita “Desember” ERK beda antarsumber (Tirto: tsunami Aceh; Medcom: banjir Jakarta); cari pernyataan langsung band."
   },
   {
-   "jadwal": "2026-12-17",
+   "jadwal": "2026-12-18",
    "judulKerja": "Makna lagu “Desember Lagi” Bimbim: cerita personal di album Generasi Rubah",
    "kataKunci": "makna lagu desember lagi bimbim",
    "kataKunciTambahan": [
@@ -1021,7 +1022,8 @@
    "topik": "musik",
    "tag": "Bimbim, Slank",
    "id": 56,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO."
   },
   {
    "jadwal": "2026-12-18",
@@ -1425,7 +1427,9 @@
    "tag": "Album Terbaik, Playlist",
    "pilar": "geo",
    "id": 79,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "album-indonesia-wajib-didengar-sepanjang-masa",
+   "terbit": "2026-12-17"
   },
   {
    "jadwal": "2026-12-29",
@@ -1442,7 +1446,9 @@
    "tag": "Musik Indie",
    "pilar": "geo",
    "id": 80,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "sejarah-musik-indie-indonesia-1990-an-sampai-sekarang",
+   "terbit": "2026-12-17"
   },
   {
    "jadwal": "2026-12-10",
@@ -1568,6 +1574,93 @@
    "tag": "Bernadya",
    "pilar": "geo",
    "id": 87,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-17",
+   "judulKerja": "Profil Adhitia Sofyan: dari rekaman kamar sampai album Observasi Transisi",
+   "kataKunci": "profil adhitia sofyan",
+   "kataKunciTambahan": [
+    "album adhitia sofyan",
+    "observasi transisi"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO, artikel tambahan 17 Des 2026.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Adhitia Sofyan, Musik Indie",
+   "pilar": "geo",
+   "id": 88,
+   "status": "terbit",
+   "slug": "profil-adhitia-sofyan-album-observasi-transisi",
+   "terbit": "2026-12-17"
+  },
+  {
+   "jadwal": "2027-01-02",
+   "judulKerja": "Profil Nadhif Basalamah: perjalanan karier dan lagu-lagunya",
+   "kataKunci": "profil nadhif basalamah",
+   "kataKunciTambahan": [
+    "lagu nadhif basalamah",
+    "album nadhif basalamah"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tautkan makna-lagu-kota-ini-tak-sama-tanpamu-nadhif & lagu-perjalanan-malam-indonesia. Verifikasi debut, label, album ke 2 sumber. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Nadhif Basalamah",
+   "pilar": "geo",
+   "id": 89,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-03",
+   "judulKerja": "Sejarah Slank: dari Potlot sampai album solo Bimbim",
+   "kataKunci": "sejarah slank",
+   "kataKunciTambahan": [
+    "album slank",
+    "personel slank",
+    "slank terbentuk tahun berapa"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (sejarah musik). Tautkan album-generasi-rubah-bimbim-daftar-lagu-cerita & album-indonesia-wajib-didengar-sepanjang-masa. Tanggal album antarsumber sering beda: sebutkan sumbernya.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Slank, Bimbim",
+   "pilar": "geo",
+   "id": 90,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-03",
+   "judulKerja": "Profil Efek Rumah Kaca: sejarah band, album, dan makna lagunya",
+   "kataKunci": "profil efek rumah kaca",
+   "kataKunciTambahan": [
+    "album efek rumah kaca",
+    "personel efek rumah kaca"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Tautkan makna-lagu-sampai-jadi-debu-gala-bunga-matahari (“Di Udara”) & sejarah-musik-indie-indonesia-1990-an-sampai-sekarang. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Efek Rumah Kaca, Musik Indie",
+   "pilar": "geo",
+   "id": 91,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-23",
+   "judulKerja": "Jadwal konser Tulus 2027: tanggal, kota, dan tiket",
+   "kataKunci": "jadwal konser tulus 2027",
+   "kataKunciTambahan": [
+    "konser tulus 2027",
+    "tiket konser tulus"
+   ],
+   "niat": "informasional",
+   "sudut": "Dari Search Console: query ini sekarang jatuh ke konser-tahun-baru-2027-jakarta (posisi 8-9, 17 Des 2026). Tulis hanya kalau minimal 2 jadwal 2027 sudah resmi; kalau belum, tunda.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Tulus, Konser, Jadwal Konser",
+   "id": 92,
    "status": "rencana"
   }
  ]

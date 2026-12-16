@@ -280,7 +280,7 @@ ${opts.adsense !== false && !opts.assets ? `<script async src="https://pagead2.g
     <button class="ic hd-menu" type="button" aria-label="${S.openMenu}" aria-expanded="false" aria-controls="drawer">${I.menu}</button>
     <a class="brand" href="${home(root)}" aria-label="${S.brand}"><img src="${A}img/logo-dark.png" alt="antarala" width="116" height="26"></a>
     <nav class="hd-nav" aria-label="${S.navR}">${secs}</nav>
-    <div class="hd-act"><!--LS--><a class="ic" href="${root}cari.html" aria-label="${S.search}">${I.search}</a><a class="bt bt-s hd-cta" href="${root}brief.html">${S.cta}</a></div>
+    <div class="hd-act"><!--LS--><a class="ic" href="${root}cari.html" aria-label="${S.search}">${I.search}</a><a class="bt bt-s hd-cta" href="${mailto("Rilis Pers")}">${S.cta}</a></div>
   </div>
   <nav class="strip" aria-label="${S.navR}"><div class="wrap">${secs}</div></nav>
 </header>

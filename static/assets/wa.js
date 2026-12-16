@@ -11,7 +11,7 @@
     p: "Antarala adalah bagian dari Futurinc, creative agency yang bantu brand dan musisi dari nyusun strategi sampai kampanyenya jalan.",
     q: "Lagi butuh bantuan apa?", hint: "Boleh pilih lebih dari satu.",
     svc: [["Strategic Planning", "Arah, target, dan rencana kampanye"], ["Creative Campaign", "Ide besar sampai kontennya"], ["Digital Advertising", "Iklan berbayar di media sosial"], ["KOL", "Aktivasi KOL buat lagu dan brand"], ["Creator Network", "Jaringan kreator, misalnya kreator lirik"], ["Fanbase Account Management", "Kelola akun fanbase musisi"], ["Clippers", "Akun clipper harian atau brief terbuka ke clipper"], ["Social Media Management", "Kelola akun dan konten harian"]],
-    cl: "Klien Futurinc", and: "dan lainnya",
+    cl: "Klien kami", and: "dan lainnya", kat: ["Brand fashion", "B2B", "Musik", "FnB"],
     cta: "Lanjut ke WhatsApp", web: COMPRO ? "Lihat company profile" : "Lihat futurinc.co.id",
     pr: "Mau kirim rilis musik buat diberitakan?", prl: "Kirim rilis pers", prh: "rilis-pers.html",
     msg: s => s.length ? `Halo Antarala, saya tertarik dengan layanan ${s.join(", ")}. Boleh minta info lebih lanjut?` : "Halo Antarala, saya mau tanya soal layanannya."
@@ -21,12 +21,17 @@
     p: "Antarala is part of Futurinc, a creative agency that helps brands and musicians from planning the strategy to running the campaign.",
     q: "What do you need help with?", hint: "Pick as many as you like.",
     svc: [["Strategic Planning", "Direction, targets and a campaign plan"], ["Creative Campaign", "From the big idea to the content"], ["Digital Advertising", "Paid social media advertising"], ["KOL", "KOL activations for songs and brands"], ["Creator Network", "Our creator network, such as lyric creators"], ["Fanbase Account Management", "Running fanbase accounts for artists"], ["Clippers", "Always-on clip accounts or an open clipper brief"], ["Social Media Management", "Day-to-day accounts and content"]],
-    cl: "Futurinc clients", and: "and more",
+    cl: "Our clients", and: "and more", kat: ["Fashion brands", "B2B", "Music", "F&B"],
     cta: "Continue to WhatsApp", web: COMPRO ? "See company profile" : "Visit futurinc.co.id",
     pr: "Want to send us a music release to cover?", prl: "Send a press release", prh: "rilis-pers.html",
     msg: s => s.length ? `Hi Antarala, I'm interested in ${s.join(", ")}. Could you tell me more?` : "Hi Antarala, I'd like to ask about your services."
   };
-  const KLIEN = ["Compass", "Oaken", "Believe", "Geoff Max", "W.Essentiéls", "Wormhole", "Graffity Labelindo", "Nabillasyal", "hijaberies", "atala scarves", "RAN", "Sal Priadi", "Yura", "Novo Amor", "Hindia", "Idgitaf", "Teddy Adhitya", "Gangga Kusuma", "Nuca", "Whisnu Santika", "Maulana Ardiansyah", "Ndarboy Genk"];
+  const KLIEN = [ // urutan sama dengan "kat"
+    ["Compass", "Oaken", "Geoff Max"],
+    ["isystem Asia", "Graffity Labelindo", "BSOH"],
+    ["Believe", "Hindia", "Whisnu Santika", "Idgitaf", "Yura Yunita", "Ndarboy Genk"],
+    ["Bakso Kirana", "Mustgo", "Northwood"]
+  ];
   const WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.1-1.4A9.9 9.9 0 1 0 12 2Zm0 18.1a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.100Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.300-.9.900-.9 2.100s.9 2.400 1 2.600c.1.2 1.800 2.700 4.300 3.800 1.600.7 2.200.7 3 .6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.4-.3Z"/></svg>';
   const css = `
 .wa-f,.wa-d{--bg:#f4f1ea;--paper:#fbf9f4;--ink:#1e1e1e;--mute:#6b6862;--line:#dcd6ca;--cream:#f1ede4;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light;box-sizing:border-box}
@@ -50,7 +55,9 @@ body.lock{overflow:hidden}
 .wa-s label{display:flex;align-items:center;gap:13px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .wa-s input{width:20px;height:20px;margin:0;accent-color:#0f7a43;flex:none}
 .wa-s b{display:block;font-weight:600;line-height:1.3}.wa-s small{display:block;color:var(--mute);font-size:14px;line-height:1.35}
-.wa-k{font:500 17px/1.5 var(--serif);margin-top:3px!important}
+.wa-k{margin:10px 0 0;border-top:1px solid var(--line)}
+.wa-k div{display:grid;grid-template-columns:clamp(84px,24%,118px) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.wa-k dt{color:var(--mute);font-size:14px}.wa-k dd{margin:0;font:500 17px/1.4 var(--serif)}
 .wa-k i{font-style:normal;white-space:nowrap}
 .wa-c{padding:14px 22px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
 .wa-d .wa-go{color:#fff}
@@ -76,7 +83,7 @@ body.lock{overflow:hidden}
 <div class="wa-b" tabindex="-1" autofocus><h2 id="wa-h">${T.h}</h2><p>${T.p}</p>
 <p class="wa-q">${T.q}</p><p class="wa-m">${T.hint}</p>
 <ul class="wa-s">${T.svc.map(([n, k]) => `<li><label><input type="checkbox" value="${n}"><span><b>${n}</b><small>${k}</small></span></label></li>`).join("")}</ul>
-<p class="wa-q">${T.cl}</p><p class="wa-k">${KLIEN.map(k => `<i>${k}</i>`).join(", ")}, ${T.and}.</p>
+<p class="wa-q">${T.cl}</p><dl class="wa-k">${KLIEN.map((g, i) => `<div><dt>${T.kat[i].replace("&", "&amp;")}</dt><dd>${g.map(k => `<i>${k}</i>`).join(", ")}, <i>${T.and}</i></dd></div>`).join("")}</dl>
 <p class="wa-m" style="margin-top:20px">${T.pr} <a href="${base}${T.prh}">${T.prl}</a></p></div>
 <div class="wa-c"><a class="wa-go" href="${link([])}" target="_blank" rel="noopener">${WA}${T.cta}</a><a class="wa-w" href="${COMPRO || WEB}" target="_blank" rel="noopener">${T.web}</a></div>`;
     document.body.appendChild(d);

@@ -881,7 +881,7 @@
    "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-18",
+   "jadwal": "2026-12-20",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -896,7 +896,7 @@
    "tag": "Konser, Jadwal Konser",
    "id": 49,
    "status": "rencana",
-   "catatan": "14 Des 2026: konser Februari 2027 yang terkonfirmasi 2 sumber baru Maroon 5 (5 Feb, JIS) dan KLBB (27–28 Feb); Ramadan Berdendang Vol. 3 dan In Between the Festival baru 1 sumber (HaiBunda). Terlalu tipis, tunda +2 hari. | 16 Des 2026: Maroon 5 pindah ke Indonesia Arena (tetap 5 Feb). Daftar acara belum disapu ulang; tunda +2 hari."
+   "catatan": "18 Des 2026: ditunda; per 14 Des konser Februari terkonfirmasi baru Maroon 5 dan KLBB."
   },
   {
    "jadwal": "2026-12-30",
@@ -955,7 +955,7 @@
    "terbit": "2026-12-15"
   },
   {
-   "jadwal": "2026-12-18",
+   "jadwal": "2026-12-20",
    "judulKerja": "Spider-Man: Beyond the Spider-Verse tayang kapan? Tanggal rilis, pemain, dan isi trailer",
    "kataKunci": "spider-man beyond the spider-verse tayang",
    "kataKunciTambahan": [
@@ -970,7 +970,7 @@
    "tag": "Soundtrack Film",
    "id": 53,
    "status": "rencana",
-   "catatan": "16 Des 2026: Digeser sehari; slot reguler dipakai Java Jazz 2027 yang baru diumumkan 14–15 Des. | 17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO."
+   "catatan": "18 Des 2026: digeser, slot dipakai film terlaris dan jadwal Tulus."
   },
   {
    "jadwal": "2026-12-18",
@@ -987,11 +987,12 @@
    "topik": "konser",
    "tag": "Tahun Baru, Denny Caknan, Konser",
    "id": 54,
-   "status": "rencana",
-   "catatan": "16 Des 2026: enjoy.jakarta.go.id baru menyebut Bundaran HI tanpa pengisi acara; titik panggung dan lineup resmi belum ada. Tunda +2 hari."
+   "status": "lewati",
+   "catatan": "16 Des 2026: enjoy.jakarta.go.id baru menyebut Bundaran HI tanpa pengisi acara; titik panggung dan lineup resmi belum ada. Tunda +2 hari.",
+   "alasan": "18 Des 2026: digabung ke pembaruan konser-tahun-baru-2027-jakarta (Big Bang Festival, car free night, panggung Pemprov) supaya tidak dobel."
   },
   {
-   "jadwal": "2026-12-18",
+   "jadwal": "2026-12-19",
    "judulKerja": "Lagu bertema Desember dari musisi Indonesia, dari yang galau sampai yang hangat",
    "kataKunci": "lagu desember indonesia",
    "kataKunciTambahan": [
@@ -1006,10 +1007,10 @@
    "tag": "Playlist, Bimbim, Slank",
    "id": 55,
    "status": "rencana",
-   "catatan": "17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO. Catatan riset: asal cerita “Desember” ERK beda antarsumber (Tirto: tsunami Aceh; Medcom: banjir Jakarta); cari pernyataan langsung band."
+   "catatan": "18 Des 2026: digeser sehari. Sumber awal: tirto, medcom \"7 lagu bertema bulan Desember\", detikPop \"Deretan lagu yang pakai judul Desember\"."
   },
   {
-   "jadwal": "2026-12-18",
+   "jadwal": "2026-12-19",
    "judulKerja": "Makna lagu “Desember Lagi” Bimbim: cerita personal di album Generasi Rubah",
    "kataKunci": "makna lagu desember lagi bimbim",
    "kataKunciTambahan": [
@@ -1023,10 +1024,10 @@
    "tag": "Bimbim, Slank",
    "id": 56,
    "status": "rencana",
-   "catatan": "17 Des 2026: digeser sehari, slot hari ini dipakai pilar GEO."
+   "catatan": "18 Des 2026: digeser sehari."
   },
   {
-   "jadwal": "2026-12-18",
+   "jadwal": "2026-12-19",
    "judulKerja": "Konser AKMU Jakarta 2027 di The Kasablanka Hall: tanggal dan harga tiket",
    "kataKunci": "konser akmu jakarta 2027",
    "kataKunciTambahan": [
@@ -1039,7 +1040,8 @@
    "topik": "konser",
    "tag": "AKMU, K-Pop, Konser, Tiket Konser",
    "id": 57,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "18 Des 2026: digeser sehari, riset lengkap. Sabtu 23 Jan 2027 19.00 WIB, The Kasablanka Hall, promotor Dream Factory Entertainment, tiket Loket: Diamond 2,9 jt / Platinum 2,4 jt / Wheelchair 2,4 jt / Gold 1,8 jt (belum pajak 10%), full standing; general sale sejak 10 Des; terakhir ke Indonesia 8 Okt 2016 Saranghaeyo Indonesia ICE BSD; keluar dari YG Nov 2025; album Flowering 7 Apr 2026 (11 lagu); konser Seoul KSPO Dome 9-11 Okt 2026, ±30 lagu. Sumber: IDN Times, Volix, Metro TV, Sports Kyunghyang, allkpop."
   },
   {
    "jadwal": "2026-12-18",
@@ -1055,7 +1057,9 @@
    "topik": "film",
    "tag": "Film Indonesia, 3726 MDPL, Kaleidoskop",
    "id": 58,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "film-indonesia-terlaris-2026",
+   "terbit": "2026-12-18"
   },
   {
    "jadwal": "2026-12-19",
@@ -1504,7 +1508,9 @@
    "tag": "Idgitaf",
    "pilar": "geo",
    "id": 83,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-idgitaf-tiktok-sampai-album-terbaik-ami",
+   "terbit": "2026-12-18"
   },
   {
    "jadwal": "2026-12-30",
@@ -1661,7 +1667,9 @@
    "topik": "konser",
    "tag": "Tulus, Konser, Jadwal Konser",
    "id": 92,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "jadwal-konser-tulus-2027",
+   "terbit": "2026-12-18"
   }
  ]
 }

@@ -56,6 +56,9 @@ RewriteRule ^(en/)?artikel/toto\-konser\-jakarta\-2027\-tiket\-dijual\-30\-novem
 RewriteRule ^(en/)?artikel/txt\-steal\-the\-wind\-jakarta\-2027\-harga\-tiket\.html$ /$1artikel/konser-txt-jakarta-2027-panduan-moa-bcis.html [L,R=301]
 RewriteRule ^(en/)?artikel/westlife\-tiket\-tambahan\-konser\-gbk\-2027\.html$ /$1artikel/konser-westlife-jakarta-2027-gbk.html [L,R=301]
 RewriteRule ^(en/)?artikel/bimbim\-slank\-album\-solo\-generasi\-rubah\.html$ /$1artikel/album-generasi-rubah-bimbim-daftar-lagu-cerita.html [L,R=301]
+# artikel yang digabung (17 Des 2026)
+RewriteRule ^(en/)?artikel/syahrini\-konser\-aku\-kembali\-tennis\-indoor\-senayan\.html$ /$1artikel/syahrini-konser-aku-kembali-juicy-luicy-cakra-khan.html [L,R=301]
+RewriteRule ^(en/)?artikel/dmasiv\-asia\-home\-run\-jakarta\-tennis\-indoor\-senayan\.html$ /$1artikel/dmasiv-konser-asia-home-run-jakarta-rossa-afgan-king-nassar.html [L,R=301]
 </IfModule>
 
 # Kompresi

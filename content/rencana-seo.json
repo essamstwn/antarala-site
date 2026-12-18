@@ -1006,8 +1006,10 @@
    "topik": "musik",
    "tag": "Playlist, Bimbim, Slank",
    "id": 55,
-   "status": "rencana",
-   "catatan": "18 Des 2026: digeser sehari. Sumber awal: tirto, medcom \"7 lagu bertema bulan Desember\", detikPop \"Deretan lagu yang pakai judul Desember\"."
+   "status": "terbit",
+   "catatan": "18 Des 2026: digeser sehari. Sumber awal: tirto, medcom \"7 lagu bertema bulan Desember\", detikPop \"Deretan lagu yang pakai judul Desember\".",
+   "slug": "lagu-desember-indonesia",
+   "terbit": "2026-12-19"
   },
   {
    "jadwal": "2026-12-19",
@@ -1023,8 +1025,9 @@
    "topik": "musik",
    "tag": "Bimbim, Slank",
    "id": 56,
-   "status": "rencana",
-   "catatan": "18 Des 2026: digeser sehari."
+   "status": "lewati",
+   "catatan": "18 Des 2026: digeser sehari.",
+   "alasan": "19 Des 2026: cerita “Desember Lagi” sudah tercakup di album-generasi-rubah-bimbim-daftar-lagu-cerita dan lagu-desember-indonesia; belum ada pernyataan resmi Bimbim khusus soal lagu ini untuk artikel tersendiri."
   },
   {
    "jadwal": "2026-12-19",
@@ -1040,8 +1043,10 @@
    "topik": "konser",
    "tag": "AKMU, K-Pop, Konser, Tiket Konser",
    "id": 57,
-   "status": "rencana",
-   "catatan": "18 Des 2026: digeser sehari, riset lengkap. Sabtu 23 Jan 2027 19.00 WIB, The Kasablanka Hall, promotor Dream Factory Entertainment, tiket Loket: Diamond 2,9 jt / Platinum 2,4 jt / Wheelchair 2,4 jt / Gold 1,8 jt (belum pajak 10%), full standing; general sale sejak 10 Des; terakhir ke Indonesia 8 Okt 2016 Saranghaeyo Indonesia ICE BSD; keluar dari YG Nov 2025; album Flowering 7 Apr 2026 (11 lagu); konser Seoul KSPO Dome 9-11 Okt 2026, ±30 lagu. Sumber: IDN Times, Volix, Metro TV, Sports Kyunghyang, allkpop."
+   "status": "terbit",
+   "catatan": "18 Des 2026: digeser sehari, riset lengkap. Sabtu 23 Jan 2027 19.00 WIB, The Kasablanka Hall, promotor Dream Factory Entertainment, tiket Loket: Diamond 2,9 jt / Platinum 2,4 jt / Wheelchair 2,4 jt / Gold 1,8 jt (belum pajak 10%), full standing; general sale sejak 10 Des; terakhir ke Indonesia 8 Okt 2016 Saranghaeyo Indonesia ICE BSD; keluar dari YG Nov 2025; album Flowering 7 Apr 2026 (11 lagu); konser Seoul KSPO Dome 9-11 Okt 2026, ±30 lagu. Sumber: IDN Times, Volix, Metro TV, Sports Kyunghyang, allkpop.",
+   "slug": "konser-akmu-jakarta-2027-kasablanka-tiket",
+   "terbit": "2026-12-19"
   },
   {
    "jadwal": "2026-12-18",
@@ -1528,7 +1533,9 @@
    "tag": "Sal Priadi",
    "pilar": "geo",
    "id": 84,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-sal-priadi-perjalanan-karier",
+   "terbit": "2026-12-19"
   },
   {
    "jadwal": "2026-12-31",
@@ -1670,6 +1677,24 @@
    "status": "terbit",
    "slug": "jadwal-konser-tulus-2027",
    "terbit": "2026-12-18"
+  },
+  {
+   "jadwal": "2027-01-04",
+   "judulKerja": "Profil Kunto Aji: perjalanan karier dari Indonesian Idol sampai album-albumnya",
+   "kataKunci": "profil kunto aji",
+   "kataKunciTambahan": [
+    "album kunto aji",
+    "lagu kunto aji",
+    "perjalanan karier kunto aji"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag Kunto Aji sudah ada; tautkan kunto-aji-apa-kabar (video lirik resmi “Apa Kabar?” sudah dikonfirmasi Essam: https://www.youtube.com/watch?v=ZFR3EWaC0Ok). Diskografi, penghargaan, dan tur bertanggal dari sumber resmi/2 media kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Kunto Aji",
+   "pilar": "geo",
+   "id": 93,
+   "status": "rencana"
   }
  ]
 }

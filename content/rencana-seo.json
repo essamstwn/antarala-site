@@ -881,7 +881,7 @@
    "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-20",
+   "jadwal": "2026-12-27",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -896,7 +896,7 @@
    "tag": "Konser, Jadwal Konser",
    "id": 49,
    "status": "rencana",
-   "catatan": "18 Des 2026: ditunda; per 14 Des konser Februari terkonfirmasi baru Maroon 5 dan KLBB."
+   "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser."
   },
   {
    "jadwal": "2026-12-30",
@@ -1096,7 +1096,9 @@
    "topik": "musik",
    "tag": "Tahun Baru, Playlist",
    "id": 60,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-tahun-baru-playlist-indonesia-internasional",
+   "terbit": "2026-12-20"
   },
   {
    "jadwal": "2026-12-20",
@@ -1112,7 +1114,9 @@
    "topik": "konser",
    "tag": "N.Flying, K-Pop, Konser",
    "id": 61,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "konser-n-flying-jakarta-surabaya-2027-tiket",
+   "terbit": "2026-12-20"
   },
   {
    "jadwal": "2026-12-20",
@@ -1553,7 +1557,8 @@
    "tag": "no na",
    "pilar": "geo",
    "id": 85,
-   "status": "rencana"
+   "status": "lewati",
+   "alasan": "Cek dobel 20 Des 2026: no-na-coachella-2027 sudah memuat profil grup (personel, latar, debut “Shoot”, AMI 2026) dan judulSeo-nya sudah 'Profil Grupnya'. Lebih baik artikel itu diperluas jadi profil lengkap daripada membuat artikel kedua yang bersaing."
   },
   {
    "jadwal": "2027-01-01",
@@ -1570,7 +1575,9 @@
    "tag": "Nadin Amizah",
    "pilar": "geo",
    "id": 86,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-nadin-amizah-perjalanan-karier-album",
+   "terbit": "2026-12-20"
   },
   {
    "jadwal": "2027-01-01",
@@ -1694,6 +1701,42 @@
    "tag": "Kunto Aji",
    "pilar": "geo",
    "id": 93,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-05",
+   "judulKerja": "Profil The Rain: band Yogyakarta yang 25 tahun tanpa ganti personel",
+   "kataKunci": "profil the rain band",
+   "kataKunciTambahan": [
+    "sejarah the rain",
+    "album the rain",
+    "personel the rain"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag The Rain sudah ada (the-rain-sampai-bertemu-lagi). Terbentuk 31 Des 2001 di Yogyakarta, tujuh album studio, formasi Indra Prasta, Iwan Tanda, Ipul Bahri, Aang Anggoro; verifikasi daftar album dan tahun dari sumber kredibel/label. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "The Rain",
+   "pilar": "geo",
+   "id": 94,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-06",
+   "judulKerja": "Profil Barasuara: sejarah band, album, dan personelnya",
+   "kataKunci": "profil barasuara",
+   "kataKunciTambahan": [
+    "album barasuara",
+    "personel barasuara",
+    "lagu barasuara"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tautkan makna-lagu-ambivalensi-iga-massardi dan iga-massardi-skin-baru (tag Iga Massardi). Verifikasi tahun terbentuk, album (Taifun, Pikiran dan Perjalanan, dst.) dan penghargaan dari sumber kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Barasuara, Iga Massardi",
+   "pilar": "geo",
+   "id": 95,
    "status": "rencana"
   }
  ]

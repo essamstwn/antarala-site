@@ -1067,7 +1067,7 @@
    "terbit": "2026-12-18"
   },
   {
-   "jadwal": "2026-12-19",
+   "jadwal": "2026-12-23",
    "judulKerja": "Jadwal konser Maret 2027 di Indonesia",
    "kataKunci": "jadwal konser maret 2027",
    "kataKunciTambahan": [
@@ -1080,7 +1080,8 @@
    "topik": "konser",
    "tag": "Konser, Jadwal Konser, TXT, L'Arc~en~Ciel",
    "id": 59,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "21 Des 2026: baru tiga acara Maret yang resmi (TXT 20/3 BCIS, Taeyong 20/3 Tennis Indoor, L'Arc~en~Ciel 27/3 Madya) dan semuanya sudah punya artikel; tunda +2 hari menunggu pengumuman lain."
   },
   {
    "jadwal": "2026-12-19",
@@ -1132,7 +1133,9 @@
    "topik": "musik",
    "tag": "Kaleidoskop, Spotify, Tulus, eńau",
    "id": 62,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-indonesia-terbaik-2026",
+   "terbit": "2026-12-21"
   },
   {
    "jadwal": "2026-12-21",
@@ -1594,7 +1597,9 @@
    "tag": "Bernadya",
    "pilar": "geo",
    "id": 87,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-bernadya-perjalanan-karier-album",
+   "terbit": "2026-12-21"
   },
   {
    "jadwal": "2026-12-17",
@@ -1737,6 +1742,40 @@
    "tag": "Barasuara, Iga Massardi",
    "pilar": "geo",
    "id": 95,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-07",
+   "judulKerja": "Profil Raim Laode: dari Wakatobi, stand-up, sampai album iqro'",
+   "kataKunci": "profil raim laode",
+   "kataKunciTambahan": [
+    "raim laode asal mana",
+    "lagu raim laode"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tautkan album-iqro-raim-laode dan spotify-wrapped-2026-indonesia. Verifikasi asal, awal karier, diskografi, dan rilisan resmi Halemia dari sumber resmi/2 media. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Raim Laode, Spotify, AMI Awards",
+   "pilar": "geo",
+   "id": 96,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-08",
+   "judulKerja": "Profil Perunggu: band Jakarta yang naik lewat panggung dan kolaborasi",
+   "kataKunci": "profil perunggu band",
+   "kataKunciTambahan": [
+    "album perunggu",
+    "personel perunggu"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Perunggu menang Duo/Grup Pop Terbaik AMI 2026 (“Pikiran Yang Matang”), grup lokal ketiga Spotify Wrapped 2026, kolaborasi dengan Bernadya. Verifikasi tahun berdiri, personel, album dari sumber resmi. Tautkan profil Bernadya dan album Semoga Hanya di Mimpi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Perunggu, AMI Awards, Bernadya",
+   "pilar": "geo",
+   "id": 97,
    "status": "rencana"
   }
  ]

@@ -637,7 +637,7 @@
    "terbit": "2026-12-07"
   },
   {
-   "jadwal": "2026-12-20",
+   "jadwal": "2026-12-24",
    "judulKerja": "Naruto: The Symphonic Experience Jakarta 2027: tanggal, venue, dan tiket",
    "kataKunci": "naruto symphonic experience jakarta",
    "kataKunciTambahan": [
@@ -651,7 +651,7 @@
    "tag": "Naruto, Konser",
    "id": 36,
    "status": "rencana",
-   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari. | 14 Des 2026: belum ada tanggal & venue resmi Jakarta; tunda +2 hari. | 16 Des 2026: MerahPutih dkk. masih menulis tanggal & venue Jakarta belum resmi; tunda."
+   "catatan": "7 Des 2026: CNN Indonesia, IDN Times, Medcom baru memastikan Jakarta masuk tur Asia 2027 dengan status \"Coming Soon\"; tanggal & venue belum diumumkan. Tunda, cek ulang. | 9 Des 2026: CNN Indonesia (5 Des) masih \"Coming Soon\" untuk Jakarta; tanggal & venue belum resmi. Tunda lagi. | 10 Des 2026: belum ada pengumuman tanggal & venue resmi Jakarta di sumber yang ditemukan; tunda +2 hari. | 12 Des 2026: pencarian belum menemukan tanggal & venue resmi Jakarta; tunda +2 hari. | 14 Des 2026: belum ada tanggal & venue resmi Jakarta; tunda +2 hari. | 16 Des 2026: MerahPutih dkk. masih menulis tanggal & venue Jakarta belum resmi; tunda. | 22 Des 2026: CNN Indonesia, IDN Times, MerahPutih (5–6 Des) masih \"Coming Soon\" untuk Jakarta; belum ada tanggal & venue resmi. Tunda +2 hari."
   },
   {
    "jadwal": "2026-12-16",
@@ -1167,7 +1167,9 @@
    "topik": "konser",
    "tag": "K-Pop, Konser",
    "id": 64,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "exo-kase-fancon-silent-city-jakarta-2027-tiket",
+   "terbit": "2026-12-22"
   },
   {
    "jadwal": "2026-12-22",
@@ -1199,7 +1201,9 @@
    "topik": "kultur",
    "tag": "Konser, Tips, TXT, TOTO",
    "id": 66,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "cara-ke-bcis-ancol-naik-krl-transjakarta",
+   "terbit": "2026-12-22"
   },
   {
    "jadwal": "2026-12-23",
@@ -1635,7 +1639,9 @@
    "tag": "Nadhif Basalamah",
    "pilar": "geo",
    "id": 89,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-nadhif-basalamah-perjalanan-karier-lagu",
+   "terbit": "2026-12-22"
   },
   {
    "jadwal": "2027-01-03",
@@ -1776,6 +1782,69 @@
    "tag": "Perunggu, AMI Awards, Bernadya",
    "pilar": "geo",
    "id": 97,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-24",
+   "judulKerja": "Makna lagu “penjaga hati” Nadhif Basalamah dan cerita di baliknya",
+   "kataKunci": "makna lagu penjaga hati nadhif basalamah",
+   "kataKunciTambahan": [
+    "penjaga hati nadhif basalamah",
+    "arti lagu penjaga hati"
+   ],
+   "niat": "informasional",
+   "sudut": "Melengkapi profil Nadhif (22 Des). Makna dari pernyataan resmi Nadhif/Petra Sihombing (kumparan 3 Agu 2024, Popmama); video resmi https://www.youtube.com/watch?v=jia3fhBQ8qI (kanal @nadhifbasalamah). Tanpa lirik; verifikasi tanggal rilis 2023.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Nadhif Basalamah, Petra Sihombing",
+   "id": 98,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-26",
+   "judulKerja": "Cara ke Indonesia Arena GBK naik transportasi umum",
+   "kataKunci": "cara ke indonesia arena gbk",
+   "kataKunciTambahan": [
+    "indonesia arena naik mrt",
+    "indonesia arena naik transjakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Seri panduan venue (GBK, JIS, ICE BSD, BCIS). Relevan untuk The Script (3 Apr 2027). Verifikasi rute MRT/TransJakarta & pintu masuk ke sumber resmi GBK/operator.",
+   "kategori": "Feature",
+   "topik": "kultur",
+   "tag": "Konser, Tips",
+   "id": 99,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-29",
+   "judulKerja": "Jadwal konser April 2027 di Indonesia",
+   "kataKunci": "jadwal konser april 2027",
+   "kataKunciTambahan": [
+    "konser april 2027 jakarta"
+   ],
+   "niat": "informasional",
+   "sudut": "Daftar acara yang tanggal & venue-nya resmi (TOTO 2 Apr BCIS, The Script 3 Apr Indonesia Arena, dll.); tiap acara 2 sumber atau sumber resmi promotor.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Jadwal Konser, Konser",
+   "id": 100,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-05",
+   "judulKerja": "Lagu Imlek populer: dari klasik Mandarin sampai versi Indonesia",
+   "kataKunci": "lagu imlek",
+   "kataKunciTambahan": [
+    "lagu imlek populer",
+    "playlist imlek 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Imlek 2027 jatuh 6 Februari (verifikasi kalender resmi). Cerita asal-usul lagu (tahun, pencipta) dari sumber kredibel; tautkan video/halaman resmi; tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Playlist",
+   "id": 101,
    "status": "rencana"
   }
  ]

@@ -1224,7 +1224,7 @@
    "terbit": "2026-12-16"
   },
   {
-   "jadwal": "2026-12-23",
+   "jadwal": "2026-12-25",
    "judulKerja": "Hammersonic 2027: lineup dan tiket yang sudah diumumkan",
    "kataKunci": "hammersonic 2027",
    "kataKunciTambahan": [
@@ -1237,7 +1237,8 @@
    "topik": "konser",
    "tag": "Festival, Konser",
    "id": 68,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "23 Des 2026: tanggal 22–23 Mei 2027 sudah ada, tapi lineup dan venue resmi belum diumumkan Ravel Entertainment; tunda +2 hari."
   },
   {
    "jadwal": "2026-12-24",
@@ -1659,7 +1660,9 @@
    "tag": "Slank, Bimbim",
    "pilar": "geo",
    "id": 90,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "sejarah-slank-gang-potlot-album-personel",
+   "terbit": "2026-12-23"
   },
   {
    "jadwal": "2027-01-03",
@@ -1845,6 +1848,43 @@
    "topik": "musik",
    "tag": "Playlist",
    "id": 101,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-23",
+   "judulKerja": "Film bioskop Januari 2027: jadwal tayang lengkap",
+   "kataKunci": "film bioskop januari 2027",
+   "kataKunciTambahan": [
+    "jadwal film januari 2027",
+    "film indonesia januari 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Lanjutan seri bulanan film bioskop. Hanya film dengan tanggal yang dikonfirmasi 2 sumber; sorot Timo Tjahjanto (The Beekeeper 2).",
+   "kategori": "Feature",
+   "topik": "film",
+   "tag": "Film Indonesia",
+   "id": 102,
+   "status": "terbit",
+   "slug": "film-bioskop-januari-2027-jadwal-tayang",
+   "terbit": "2026-12-23",
+   "catatan": "Peluang baru 23 Des 2026 (artikel tambahan dari momen jadwal Januari)."
+  },
+  {
+   "jadwal": "2027-01-09",
+   "judulKerja": "Profil Reality Club: sejarah band, album, dan proyek solo personelnya",
+   "kataKunci": "profil reality club",
+   "kataKunciTambahan": [
+    "reality club band",
+    "album reality club",
+    "personel reality club"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (profil musisi). Tautkan reality-club-opening-act-5sos-jakarta-encore & chi-fathia-izzati-insane-lately. Verifikasi tahun terbentuk, personel, dan album ke sumber resmi/2 media.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Reality Club",
+   "pilar": "geo",
+   "id": 103,
    "status": "rencana"
   }
  ]

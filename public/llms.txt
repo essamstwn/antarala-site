@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (166 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (168 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -73,6 +73,8 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [The Script Jakarta 2027: Harga Tiket, Seat Plan, Setlist](https://antarala.co.id/artikel/konser-the-script-jakarta-2027-indonesia-arena.html): The Script main di Jakarta 3 April 2027, di Indonesia Arena GBK. Ini harga tiket, posisi tiap kategori di seat plan, perkiraan setlist, dan cara ke venue. (diperbarui 2026-12-17)
 
 ## Tulisan terbaru
+- [Seribu Hari Menulis Rap Jadi Album: TKdaKurobuchi dan DJ Mitsu the Beats Rilis “Daily”](https://antarala.co.id/artikel/tkdakurobuchi-dj-mitsu-the-beats-album-daily.html): Rapper Tokyo TKdaKurobuchi dan produser DJ Mitsu the Beats rilis album jazz rap Daily, lahir dari kebiasaan menulis rap setiap hari selama seribu hari lebih. (Update, Redaksi Antarala, 2026-12-22)
+- [2BiC Rilis Lagu Natal Baru “Wish Come True”, Plus Versi Baru Lagu Drama “Pinocchio”](https://antarala.co.id/artikel/2bic-wish-come-true-lagu-natal-pinocchio-remake.html): Duo Korea 2BiC (투빅) rilis lagu Natal baru “Wish Come True” dan versi baru OST drama “Pinocchio”. Ini cerita lagunya dan profil singkat duonya. (Update, Redaksi Antarala, 2026-12-22)
 - [Tepat di Hari Ibu, Bimbim Rilis Video “Mama Hidup Kembali” untuk Mendiang Bunda Iffet](https://antarala.co.id/artikel/bimbim-video-musik-mama-hidup-kembali-hari-ibu.html): Bimbim merilis video musik “Mama Hidup Kembali” di Hari Ibu. Lagu dari album Generasi Rubah ini untuk mendiang Bunda Iffet, videonya garapan Fajar Bustomi. (Update, Redaksi Antarala, 2026-12-22)
 - [Profil Nadhif Basalamah: Dari Lagu Berbahasa Inggris sampai “penjaga hati” dan Laman Berikutnya](https://antarala.co.id/artikel/profil-nadhif-basalamah-perjalanan-karier-lagu.html): Profil Nadhif Basalamah, penyanyi asal Jakarta kelahiran 2000: dari single 2018, “penjaga hati”, album Nadhif, laman berikutnya, sampai kolaborasinya. (Feature, Redaksi Antarala, 2026-12-22)
 - [Fancon EXO-KASE Jakarta 2027: Kai dan Sehun Mampir ke BCIS, Ini Harga Tiket dan Benefitnya](https://antarala.co.id/artikel/exo-kase-fancon-silent-city-jakarta-2027-tiket.html): EXO-KASE Jakarta 2027: fancon Kai dan Sehun SILENT CITY digelar 30 Januari di BCIS Ancol. Cek harga tiket Rp1,2–3,2 juta, benefit, dan cara ke venue. (Feature, Redaksi Antarala, 2026-12-22)
@@ -131,8 +133,6 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Lima Tembakan, Lima Gol, Satu Mimpi Tukar Jersey: Malam Gila Slavia Praha di Kandang Bayern](https://antarala.co.id/artikel/slavia-praha-kalahkan-bayern-5-3-liga-champions.html): Slavia Praha menang 5-3 di kandang Bayern München. David Jurásek dan Oskar Kubiak cetak dua gol, Bayern melorot ke posisi 16 klasemen Liga Champions. (Update, Redaksi Antarala, 2026-12-10)
 - [Tidal Mulai Tolak Lagu yang Sepenuhnya Dibuat AI, Sekitar 29 Juta Lagu Bakal Dihapus](https://antarala.co.id/artikel/tidal-larang-musik-ai-hapus-29-juta-lagu.html): Tidal menjadwalkan larangan lagu yang sepenuhnya dibuat AI mulai 9 Desember 2026 dan menargetkan sekitar 29 juta lagu AI hilang dari katalog awal 2027. (Update, Redaksi Antarala, 2026-12-10)
 - [Si Doel Pindah ke Panggung Musikal: 29 Pertunjukan di TIM, 8–31 Januari 2027](https://antarala.co.id/artikel/si-doel-the-musical-tim-januari-2027.html): Si Doel: The Musical dipentaskan 29 kali di Graha Bhakti Budaya, TIM, 8–31 Januari 2027. Bukie B. Mansyur jadi Doel, Astry Ovie jadi Atun. (Update, Redaksi Antarala, 2026-12-10)
-- [Lagu Soal Kangen Rumah dan Nenek, The Lantis Tutup Tahun Lewat “Pertunjukan Akhir Musim Fiore”](https://antarala.co.id/artikel/the-lantis-padu-lara-pertunjukan-akhir-musim-fiore.html): The Lantis rayakan single “Padu Lara” lewat Pertunjukan Akhir Musim Fiore di Peers, M Bloc Space, 15 Desember 2026, bareng Magnolia Celebration dan Pallee. (Feature, Marsya Miranda, 2026-12-10)
-- [Konser Maroon 5 Jakarta 2027 Pindah dari JIS ke Indonesia Arena: Tiket Lama, Refund, dan Harganya](https://antarala.co.id/artikel/konser-maroon-5-jakarta-2027-jis-tiket.html): Konser Maroon 5 Jakarta 2027 pindah dari JIS ke Indonesia Arena, GBK. Tanggalnya tetap 5 Februari, tiket lama berlaku, refund dibuka sampai 20 Desember. (Feature, Redaksi Antarala, 2026-12-09)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

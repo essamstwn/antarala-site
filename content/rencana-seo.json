@@ -969,8 +969,10 @@
    "topik": "film",
    "tag": "Soundtrack Film",
    "id": 53,
-   "status": "rencana",
-   "catatan": "18 Des 2026: digeser, slot dipakai film terlaris dan jadwal Tulus."
+   "status": "terbit",
+   "catatan": "18 Des 2026: digeser, slot dipakai film terlaris dan jadwal Tulus.",
+   "slug": "spider-man-beyond-the-spider-verse-tayang-kapan",
+   "terbit": "2026-12-24"
   },
   {
    "jadwal": "2026-12-18",
@@ -1679,7 +1681,9 @@
    "tag": "Efek Rumah Kaca, Musik Indie",
    "pilar": "geo",
    "id": 91,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-efek-rumah-kaca-sejarah-album-personel",
+   "terbit": "2026-12-24"
   },
   {
    "jadwal": "2026-12-23",
@@ -1885,6 +1889,24 @@
    "tag": "Reality Club",
    "pilar": "geo",
    "id": 103,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-07",
+   "judulKerja": "Profil Perunggu: band Jakarta yang menang AMI Awards 2026, album, dan personelnya",
+   "kataKunci": "profil perunggu band",
+   "kataKunciTambahan": [
+    "album perunggu",
+    "personel perunggu",
+    "lagu perunggu"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Perunggu sudah disebut di pemenang-ami-awards-2026 (Duo/Grup Pop Terbaik lewat “Pikiran Yang Matang”), spotify-wrapped-2026-indonesia, konser-tahun-baru-2027-jakarta, remember-fest-2027-jakarta-lineup-tanggal-tiket. Verifikasi tahun terbentuk, personel, dan diskografi dari sumber resmi/2 media kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Perunggu",
+   "pilar": "geo",
+   "id": 104,
    "status": "rencana"
   }
  ]

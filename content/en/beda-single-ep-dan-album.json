@@ -1,9 +1,9 @@
 {
  "slug": "beda-single-ep-dan-album",
- "dari": "2026-12-10",
+ "dari": "2026-12-25",
  "judul": "Single vs EP vs Mini Album vs Album: Turns Out There's a Song Count and a Time Limit",
- "judulSeo": "Single vs EP vs Album: Track Count and Length Rules",
- "ringkas": "The difference between a single, EP and album comes down to track count and length. Apple Music: single 1–3 songs, EP 4–6 songs up to 30 minutes.",
+ "judulSeo": "How Many Songs in a Mini Album? Single vs EP vs Album",
+ "ringkas": "Single: 1–3 songs. EP or mini album: 4–6 songs (30 minutes max). Album: 7 or more songs. Here are the Apple Music and Spotify rules, with examples.",
  "alt": "Illustration of the difference between a single, an EP, a mini album and a full album",
  "poin": [
   "According to Apple Music's style guide, a single has one to three songs, each under 10 minutes long.",
@@ -22,6 +22,10 @@
   [
    "What is a mini album?",
    "Mini album is a term popular in K-pop and also used by Indonesian musicians for an EP-sized release. In digital music stores, such releases are usually labeled as an EP if their track count and running time meet the EP rules."
+  ],
+  [
+   "How many songs are in a mini album?",
+   "There's no fixed number, but in digital music stores a mini album follows the EP rules: four to six songs with a total running time of 30 minutes or less. Releases with seven or more songs generally show up as albums."
   ],
   [
    "How many songs are on an album?",
@@ -71,11 +75,11 @@
   ],
   [
    "h",
-   "Is a mini album the same as an EP?"
+   "How many songs in a mini album? Is it the same as an EP?"
   ],
   [
    "p",
-   "Size-wise, yes. Mini album is a term popular in K-pop and also used by Indonesian musicians for a release shorter than a full album. Digital music stores have no special “mini album” category, so these releases still follow the track count and running time rules above: if they meet the EP criteria, they show up as an EP."
+   "Size-wise, yes. So if you're wondering how many songs are in a mini album, the answer follows the EP rules: four to six songs with a total running time of 30 minutes or less. Mini album is a term popular in K-pop and also used by Indonesian musicians for a release shorter than a full album. Digital music stores have no special “mini album” category, so these releases still follow the track count and running time rules above: if they meet the EP criteria, they show up as an EP. If a release has seven or more songs, or runs past 30 minutes, apps usually show it as an album even if the musician calls it a mini album."
   ],
   [
    "p",

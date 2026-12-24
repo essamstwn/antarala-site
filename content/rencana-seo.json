@@ -1153,7 +1153,9 @@
    "topik": "konser",
    "tag": "Westlife, Konser",
    "id": 63,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "setlist-westlife-jakarta-2027-gbk",
+   "terbit": "2026-12-25"
   },
   {
    "jadwal": "2026-12-21",
@@ -1719,7 +1721,9 @@
    "tag": "Kunto Aji",
    "pilar": "geo",
    "id": 93,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-kunto-aji-perjalanan-karier-album",
+   "terbit": "2026-12-25"
   },
   {
    "jadwal": "2027-01-05",
@@ -1737,7 +1741,9 @@
    "tag": "The Rain",
    "pilar": "geo",
    "id": 94,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-the-rain-band-sejarah-album-personel",
+   "terbit": "2026-12-25"
   },
   {
    "jadwal": "2027-01-06",
@@ -1789,7 +1795,8 @@
    "tag": "Perunggu, AMI Awards, Bernadya",
    "pilar": "geo",
    "id": 97,
-   "status": "rencana"
+   "status": "lewati",
+   "alasan": "Duplikat item 104 (Profil Perunggu); cukup satu artikel."
   },
   {
    "jadwal": "2026-12-24",
@@ -1907,6 +1914,77 @@
    "tag": "Perunggu",
    "pilar": "geo",
    "id": 104,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-10",
+   "judulKerja": "Profil Iga Massardi: dari Barasuara sampai album solo",
+   "kataKunci": "profil iga massardi",
+   "kataKunciTambahan": [
+    "iga massardi barasuara",
+    "album iga massardi",
+    "lagu iga massardi"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag Iga Massardi sudah ada (makna-lagu-ambivalensi-iga-massardi, impresi Search Console tinggi). Verifikasi riwayat band, album solo, dan tanggal rilis dari sumber resmi/2 media kredibel. Tautkan makna lagu Ambivalensi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Iga Massardi, Barasuara",
+   "pilar": "geo",
+   "id": 105,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-11",
+   "judulKerja": "Profil Padi Reborn: sejarah Padi, album, dan personelnya",
+   "kataKunci": "profil padi reborn",
+   "kataKunciTambahan": [
+    "sejarah padi band",
+    "album padi",
+    "personel padi reborn"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Sudah ada padi-reborn-vinyl-lain-dunia-abbey-road. Verifikasi tahun terbentuk di Surabaya, perubahan nama jadi Padi Reborn, diskografi dari sumber kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Padi Reborn, Sejarah Musik",
+   "pilar": "geo",
+   "id": 106,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-12",
+   "judulKerja": "Profil Raisa: perjalanan karier, album, dan penghargaan",
+   "kataKunci": "profil raisa",
+   "kataKunciTambahan": [
+    "album raisa",
+    "lagu raisa",
+    "perjalanan karier raisa"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Query 'konser raisa 2027' muncul di Search Console (konser-tahun-baru-2027-jakarta). Verifikasi diskografi, Juni Records, penghargaan AMI dari sumber resmi/2 media kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Raisa, Juni Records",
+   "pilar": "geo",
+   "id": 107,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-13",
+   "judulKerja": "Profil Denny Caknan: dari Ngawi sampai panggung tahun baru",
+   "kataKunci": "profil denny caknan",
+   "kataKunciTambahan": [
+    "lagu denny caknan",
+    "perjalanan karier denny caknan"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Query 'konser denny caknan 2027' muncul di Search Console (denny-caknan-malam-tahun-baru-2027-jakarta). Verifikasi asal, lagu populer, dan tahun dari sumber kredibel. Tanpa lirik dan tanpa gosip pribadi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Denny Caknan, Dangdut",
+   "pilar": "geo",
+   "id": 108,
    "status": "rencana"
   }
  ]

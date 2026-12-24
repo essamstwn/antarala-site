@@ -4,14 +4,14 @@
  "foto": "Ilustrasi: Antarala",
  "fokus": "50% 50%",
  "tanggal": "2026-12-10",
- "diperbarui": "2026-12-10",
+ "diperbarui": "2026-12-25",
  "slug": "beda-single-ep-dan-album",
  "jam": "06:40",
  "kategori": "Feature",
  "topik": "musik",
  "judul": "Beda Single, EP, Mini Album, dan Album: Ternyata Ada Hitungan Lagu dan Durasinya",
- "judulSeo": "Beda Single, EP, dan Album: Aturan Jumlah Lagu dan Durasi",
- "ringkas": "Beda single, EP, dan album ditentukan jumlah lagu dan durasi. Versi Apple Music: single 1–3 lagu, EP 4–6 lagu maksimal 30 menit, di atas itu album.",
+ "judulSeo": "Beda Single, EP, Mini Album, dan Album: Berapa Lagu?",
+ "ringkas": "Single 1–3 lagu, EP atau mini album 4–6 lagu (maksimal 30 menit), album 7 lagu ke atas. Ini aturan Apple Music dan Spotify, plus contohnya.",
  "tag": "Industri Musik, Musik Indie",
  "poin": [
   "Menurut panduan gaya Apple Music, single berisi satu sampai tiga lagu yang masing-masing kurang dari 10 menit.",
@@ -30,6 +30,10 @@
   [
    "Apa itu mini album?",
    "Mini album adalah sebutan yang populer di K-pop dan juga dipakai musisi Indonesia untuk rilisan seukuran EP. Di toko musik digital, rilisan seperti ini biasanya ditandai sebagai EP kalau jumlah lagu dan durasinya masuk aturan EP."
+  ],
+  [
+   "Mini album berapa lagu?",
+   "Tidak ada angka baku, tapi di toko musik digital mini album mengikuti aturan EP: empat sampai enam lagu dengan total durasi 30 menit atau kurang. Rilisan tujuh lagu atau lebih umumnya tampil sebagai album."
   ],
   [
    "Berapa lagu dalam satu album?",
@@ -80,11 +84,11 @@
   ],
   [
    "h",
-   "Mini album itu sama dengan EP?"
+   "Mini album berapa lagu? Sama dengan EP?"
   ],
   [
    "p",
-   "Secara ukuran, iya. Mini album adalah istilah yang populer di K-pop dan juga dipakai musisi Indonesia untuk rilisan yang lebih pendek dari album penuh. Di toko musik digital, nggak ada kategori khusus “mini album”, jadi rilisan seperti ini tetap mengikuti aturan jumlah lagu dan durasi tadi: kalau masuk syarat EP, tampilnya sebagai EP."
+   "Secara ukuran, iya. Jadi kalau kamu nanya mini album berapa lagu, jawabannya mengikuti aturan EP: empat sampai enam lagu dengan total durasi 30 menit atau kurang. Mini album adalah istilah yang populer di K-pop dan juga dipakai musisi Indonesia untuk rilisan yang lebih pendek dari album penuh. Di toko musik digital, nggak ada kategori khusus “mini album”, jadi rilisan seperti ini tetap mengikuti aturan jumlah lagu dan durasi tadi: kalau masuk syarat EP, tampilnya sebagai EP. Kalau isinya tujuh lagu atau lebih, atau durasinya lewat 30 menit, aplikasi biasanya menampilkannya sebagai album walau musisinya menyebut mini album."
   ],
   [
    "p",

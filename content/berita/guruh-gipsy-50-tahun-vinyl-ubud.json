@@ -2,11 +2,11 @@
  "slug": "guruh-gipsy-50-tahun-vinyl-ubud",
  "penulis": "Redaksi Antarala",
  "cover": "cover-guruh-gipsy-50-tahun-vinyl-ubud.jpg",
- "autoCover": true,
- "foto": "Ilustrasi: Antarala",
- "fokus": "50% 50%",
+ "autoCover": false,
+ "foto": "Foto: Mufid Majnun / Unsplash",
+ "fokus": "45% 50%",
  "tanggal": "2026-12-05",
- "diperbarui": "2026-12-05",
+ "diperbarui": "2026-12-25",
  "judul": "Album Guruh Gipsy Genap 50 Tahun, Dirayakan Lewat Vinyl Picture Disc dan Pameran di Ubud",
  "judulSeo": "Guruh Gipsy 50 Tahun: Vinyl Deluxe dan Acara di Ubud",
  "ringkas": "Album Guruh Gipsy genap 50 tahun. La Munai Records merayakannya di Titik Dua Ubud lewat vinyl picture disc, sesi dengar, dan pameran tujuh seniman.",
@@ -16,9 +16,11 @@
  "poin": [
   "La Munai Records dan Titik Dua Ubud menggelar Guruh Gipsy Resonansi 50 di Ubud, Bali, 4–5 Desember 2026, untuk merayakan 50 tahun album Guruh Gipsy.",
   "Acara publik Sabtu 5 Desember berisi peluncuran Guruh Gipsy Deluxe Vinyl format picture disc, sesi dengar, pameran karya tujuh seniman, dan penampilan Udasjam, Gumatat Gimitit Gospell, serta Prontaxan.",
-  "Album kolaborasi Guruh Soekarnoputra dan Gipsy ini pertama kali dirilis pada 1976."
+  "Album kolaborasi Guruh Soekarnoputra dan Gipsy ini pertama kali dirilis pada 1976.",
+  "Gipsy terbentuk pada 1966 dengan nama Sabda Nada; di album ini Guruh menulis semua lagu, didukung Chrisye, Keenan Nasution, Oding Nasution, Roni Harahap, dan Abadi Soesman.",
+  "Rolling Stone Indonesia (2007) menempatkan Guruh Gipsy di peringkat kedua 150 album Indonesia terbaik sepanjang masa."
  ],
- "alt": "Ilustrasi berita perayaan 50 tahun album Guruh Gipsy dan peluncuran vinyl di Ubud, Bali",
+ "alt": "Pemukul kayu di atas bilah-bilah bambu alat musik tradisional berbingkai merah",
  "jam": "07:05",
  "isi": [
   [
@@ -44,6 +46,30 @@
   [
    "p",
    "Sehari sebelumnya, Jumat (4/12), ada sesi tertutup: obrolan bareng Keenan Nasution dan Abadi Soesman yang dipandu David Tarigan, lanjut makan malam bareng musisi dan tamu undangan."
+  ],
+  [
+   "h",
+   "Siapa saja di balik Guruh Gipsy"
+  ],
+  [
+   "p",
+   "Gipsy sendiri bukan band baru waktu itu. Menurut Wikipedia dan Tirto, band asal Jakarta ini terbentuk pada 1966 dengan nama Sabda Nada, lalu berganti nama jadi Gipsy pada 1969. Tirto menulis Guruh kenal Keenan dan Gauri Nasution sejak sekolah di Perguruan Cikini, dan dari situ proyek bareng ini lahir."
+  ],
+  [
+   "p",
+   "Di album ini, Guruh menulis semua lagu sekaligus main piano dan gendér Bali. Chrisye mengisi vokal dan bass, Keenan Nasution vokal dan drum, Oding Nasution gitar, Roni Harahap piano, dan Abadi Soesman synthesizer. Bagian gamelannya melibatkan I Gusti Kompyang Raka, dan paduan suara diisi Hutauruk bersaudara. Rekamannya dikerjakan di studio Tri Angkasa, Jakarta, mulai Juli 1975."
+  ],
+  [
+   "h",
+   "Kenapa album ini dianggap penting"
+  ],
+  [
+   "p",
+   "Ide awalnya, menurut Tirto, adalah perlawanan terhadap band Indonesia yang waktu itu banyak meniru band Barat. Guruh mau musik rock yang berpijak di budaya sendiri, terutama Bali. Beberapa lagunya bahkan membawa kritik sosial, misalnya soal Bali yang makin dijadikan komoditas wisata."
+  ],
+  [
+   "p",
+   "Pengakuannya datang belakangan. Pada Desember 2007, majalah Rolling Stone Indonesia menempatkan <i>Guruh Gipsy</i> di peringkat kedua daftar 150 album Indonesia terbaik sepanjang masa, tepat di bawah <i>Badai Pasti Berlalu</i>. Soal tahun rilisnya, sumber memang beda: Medcom, JPNN, dan Tirto menulis 1976, sementara Wikipedia mengutip majalah Aktuil yang mencatat rilisnya Maret 1977. Daftar album klasik lain yang layak kamu kejar ada di <a href=\"/artikel/album-indonesia-wajib-didengar-sepanjang-masa.html\">album Indonesia yang wajib didengar</a>."
   ],
   [
    "h",
@@ -78,7 +104,34 @@
   [
    "La Munai Records (Bandcamp), “Guruh Gipsy”",
    "https://lamunairecords.bandcamp.com/album/guruh-gipsy"
+  ],
+  [
+   "Wikipedia, “Guruh Gipsy”",
+   "https://en.wikipedia.org/wiki/Guruh_Gipsy"
+  ],
+  [
+   "Wikipedia, “Gipsy (Indonesian band)”",
+   "https://en.wikipedia.org/wiki/Gipsy_(Indonesian_band)"
+  ],
+  [
+   "Tirto, “Guruh Gipsy: Cukup Satu Album, Setelah Itu Abadi”",
+   "https://tirto.id/guruh-gipsy-cukup-satu-album-setelah-itu-abadi-dctQ"
+  ],
+  [
+   "ProgArchives, “Guruh Gipsy” (kredit musisi)",
+   "https://www.progarchives.com/album.asp?id=13848"
   ]
  ],
- "menit": 1
+ "menit": 3,
+ "coverUrl": "https://images.unsplash.com/photo-1626445829571-3c5d2131bb99?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8MXx8Z2FtZWxhbnxlbnwxfDB8fHwxNzk4MTUzMDA4fDA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Mufid Majnun",
+   "https://unsplash.com/@mufidpwt?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
+  ]
+ ]
 }

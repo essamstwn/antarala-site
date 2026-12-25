@@ -1,10 +1,10 @@
 {
  "penulis": "Redaksi Antarala",
- "autoCover": true,
- "foto": "Ilustrasi: Antarala",
- "fokus": "50% 50%",
+ "autoCover": false,
+ "foto": "Foto: Pavol Svantner / Unsplash",
+ "fokus": "50% 60%",
  "tanggal": "2026-12-08",
- "diperbarui": "2026-12-08",
+ "diperbarui": "2026-12-26",
  "slug": "5sos-tumpeng-anniversary-15-tahun-jakarta",
  "jam": "06:00",
  "kategori": "Berita",
@@ -16,9 +16,10 @@
  "poin": [
   "5 Seconds of Summer (5SOS) mendapat tumpeng nasi kuning bertuliskan “5SOS” dan “HAPPY 15TH ANNIVERSARY” saat konser kedua di Indonesia Arena, Jakarta, Minggu (6/12/2026).",
   "Momen ini dibagikan promotor Chakra Live Asia lewat media sosial.",
-  "Konser itu bagian dari Everyone's A Star! World Tour 2026; konser pertama mereka di Jakarta digelar 14 November."
+  "Konser itu bagian dari Everyone's A Star! World Tour 2026; konser pertama mereka di Jakarta digelar 14 November.",
+  "5SOS dibentuk di Sydney pada 2011, berawal dari video cover di YouTube; album keenam mereka, Everyone's a Star!, rilis 14 November 2025."
  ],
- "alt": "Ilustrasi berita 5 Seconds of Summer merayakan 15 tahun band dengan tumpeng di Jakarta",
+ "alt": "Penonton konser mengangkat tangan di tengah hujan konfeti dan lampu panggung ungu",
  "cover": "cover-5sos-tumpeng-anniversary-15-tahun-jakarta.jpg",
  "isi": [
   [
@@ -60,6 +61,22 @@
   ],
   [
    "h",
+   "Dari cover YouTube ke panggung dunia"
+  ],
+  [
+   "p",
+   "Lima belas tahun itu dimulai dari kamar. Empat remaja dari pinggiran barat Sydney membentuk 5SOS pada 2011 dan mulai dikenal lewat video cover di YouTube. Menurut The Music Network, Niall Horan dari One Direction menemukan mereka di sana, kemungkinan besar lewat cover “Next to You”."
+  ],
+  [
+   "p",
+   "Dari situ jalannya cepat. 5SOS diajak jadi pembuka Take Me Home Tour milik One Direction, lalu merilis album debut <i>5 Seconds of Summer</i> pada Juni 2014. Menurut Dork, album itu sempat nomor satu di 11 negara, disusul <i>Sounds Good Feels Good</i> (2015), <i>Youngblood</i> (2018), <i>CALM</i> (2020), dan <i>5SOS5</i> (2022)."
+  ],
+  [
+   "p",
+   "Nama tur yang mampir ke Jakarta tahun ini diambil dari album keenam mereka, <i>Everyone's a Star!</i>, yang rilis 14 November 2025. Jadi dua konser di Indonesia Arena itu sekaligus perayaan album baru dan ulang tahun ke-15. Pantes aja tumpengnya terasa pas."
+  ],
+  [
+   "h",
    "Tradisi lokal buat tamu jauh"
   ],
   [
@@ -83,7 +100,30 @@
   [
    "JawaPos Solo Balapan, “5SOS Gelar Konser Kedua di Jakarta 6 Desember, Jadi Penutup Tur Asia 2026”",
    "https://solobalapan.jawapos.com/entertainment/2612050003/5sos-gelar-konser-kedua-di-jakarta-6-desember-jadi-penutup-tur-asia-2026"
+  ],
+  [
+   "Dork, “5 Seconds of Summer” (profil dan diskografi)",
+   "https://readdork.com/artists/5-seconds-of-summer"
+  ],
+  [
+   "The Music Network, “Sydney's 5 Seconds of Summer support 1D on world tour”",
+   "https://themusicnetwork.com/news/sydneys-5-seconds-of-summer-support-1d-on-world-tour"
+  ],
+  [
+   "Apple Music, “5 Seconds of Summer” (halaman artis resmi)",
+   "https://music.apple.com/artist/538811449"
   ]
  ],
- "menit": 1
+ "menit": 2,
+ "coverUrl": "https://images.unsplash.com/photo-1618901882475-4a8ce888ffda?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8MXx8a3BvcCUyMGNvbmNlcnQlMjBsaWdodHN0aWNrcyUyMGNyb3dkfGVufDF8MHx8fDE3OTgyMzg5MDh8MA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Pavol Svantner",
+   "https://unsplash.com/@palsoft?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
+  ]
+ ]
 }

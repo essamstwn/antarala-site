@@ -1189,7 +1189,9 @@
    "topik": "musik",
    "tag": "K-Pop, Kaleidoskop, BTS",
    "id": 65,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "kaleidoskop-kpop-2026",
+   "terbit": "2026-12-26"
   },
   {
    "jadwal": "2026-12-22",
@@ -1761,7 +1763,9 @@
    "tag": "Barasuara, Iga Massardi",
    "pilar": "geo",
    "id": 95,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-barasuara-sejarah-album-personel",
+   "terbit": "2026-12-26"
   },
   {
    "jadwal": "2027-01-07",
@@ -1799,7 +1803,7 @@
    "alasan": "Duplikat item 104 (Profil Perunggu); cukup satu artikel."
   },
   {
-   "jadwal": "2026-12-24",
+   "jadwal": "2026-12-28",
    "judulKerja": "Makna lagu “penjaga hati” Nadhif Basalamah dan cerita di baliknya",
    "kataKunci": "makna lagu penjaga hati nadhif basalamah",
    "kataKunciTambahan": [
@@ -1812,7 +1816,8 @@
    "topik": "musik",
    "tag": "Nadhif Basalamah, Petra Sihombing",
    "id": 98,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "26 Des 2026: pernyataan resmi Nadhif soal makna/inspirasi lagu (kumparan 13 Okt 2023, ANTARA 22 Jun 2023) belum bisa dibuka dari sesi ini; sumber lain hanya tafsir redaksi. Tunda +2 hari."
   },
   {
    "jadwal": "2026-12-26",
@@ -1828,7 +1833,8 @@
    "topik": "kultur",
    "tag": "Konser, Tips",
    "id": 99,
-   "status": "rencana"
+   "status": "lewati",
+   "alasan": "26 Des 2026: Indonesia Arena ada di kompleks GBK; rutenya (MRT Istora Mandiri, TransJakarta Senayan/GBK) sudah dibahas di cara-ke-gbk-naik-transportasi-umum, jadi artikel baru akan tumpang tindih. Lebih baik tambah bagian Indonesia Arena di artikel GBK."
   },
   {
    "jadwal": "2026-12-29",
@@ -1985,6 +1991,71 @@
    "tag": "Denny Caknan, Dangdut",
    "pilar": "geo",
    "id": 108,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-02",
+   "judulKerja": "Jadwal konser Mei 2027 di Indonesia",
+   "kataKunci": "jadwal konser mei 2027",
+   "kataKunciTambahan": [
+    "konser mei 2027 jakarta",
+    "konser bulan mei 2027"
+   ],
+   "niat": "informasional",
+   "sudut": "Lanjutan seri bulanan. Yang sudah resmi: IU 8–9 Mei JIS (iME Indonesia), Hammersonic 22–23 Mei (cek venue). Masukkan hanya yang tanggal+venue resmi; cek ulang ke promotor.",
+   "kategori": "Feature",
+   "topik": "konser",
+   "tag": "Konser, Jadwal Konser, IU",
+   "id": 109,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2026-12-31",
+   "judulKerja": "Makna lagu “Terbuang Dalam Waktu” Barasuara dan kisahnya di film Sore",
+   "kataKunci": "makna lagu terbuang dalam waktu barasuara",
+   "kataKunciTambahan": [
+    "terbuang dalam waktu barasuara",
+    "lagu barasuara film sore"
+   ],
+   "niat": "informasional",
+   "sudut": "Melengkapi profil-barasuara-sejarah-album-personel. Rilis 8 Agu 2023, album Jalaran Sadrah (21 Jun 2024), dipakai di film Sore. Makna hanya dari pernyataan resmi band/Iga; cari video resmi di kanal Barasuara. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Barasuara, Iga Massardi, Makna Lagu",
+   "id": 110,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-11",
+   "judulKerja": "Pemenang Golden Disc Awards ke-41 (2027): daftar lengkap",
+   "kataKunci": "pemenang golden disc awards 2027",
+   "kataKunciTambahan": [
+    "golden disc awards ke-41",
+    "gda 2027 pemenang"
+   ],
+   "niat": "informasional",
+   "sudut": "Acara 9–10 Jan 2027 di Hanoi (sudah ada artikel voting). Tulis setelah acara dari sumber resmi/kredibel; soroti grup yang punya basis fans besar di Indonesia.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Golden Disc Awards, K-Pop",
+   "id": 111,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-14",
+   "judulKerja": "Profil Maliq & D'Essentials: sejarah band, album, dan personelnya",
+   "kataKunci": "profil maliq & d'essentials",
+   "kataKunciTambahan": [
+    "album maliq & d'essentials",
+    "personel maliq"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Tautkan maliq-dessentials-musikal-senja-teduh-pelita-tim dan konser-tahun-baru-2027-jakarta. Verifikasi tahun terbentuk, personel, album dari sumber kredibel/resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Maliq & D'Essentials",
+   "pilar": "geo",
+   "id": 112,
    "status": "rencana"
   }
  ]

@@ -881,7 +881,7 @@
    "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-27",
+   "jadwal": "2026-12-29",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -896,7 +896,7 @@
    "tag": "Konser, Jadwal Konser",
    "id": 49,
    "status": "rencana",
-   "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser."
+   "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser. | 27 Des 2026: Februari 2027 yang resmi baru Maroon 5 (5 Feb, pindah ke Indonesia Arena per Popbela 10 Des & Planbe 24 Des), Remember Fest (20–21 Feb), KLBB (27–28 Feb); Jeff Bernat Jakarta belum terkonfirmasi. Masih tipis, tunda +2 hari."
   },
   {
    "jadwal": "2026-12-30",
@@ -1782,7 +1782,9 @@
    "tag": "Raim Laode, Spotify, AMI Awards",
    "pilar": "geo",
    "id": 96,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-raim-laode-perjalanan-karier-lagu",
+   "terbit": "2026-12-27"
   },
   {
    "jadwal": "2027-01-08",
@@ -1803,7 +1805,7 @@
    "alasan": "Duplikat item 104 (Profil Perunggu); cukup satu artikel."
   },
   {
-   "jadwal": "2026-12-28",
+   "jadwal": "2026-12-30",
    "judulKerja": "Makna lagu “penjaga hati” Nadhif Basalamah dan cerita di baliknya",
    "kataKunci": "makna lagu penjaga hati nadhif basalamah",
    "kataKunciTambahan": [
@@ -1817,7 +1819,7 @@
    "tag": "Nadhif Basalamah, Petra Sihombing",
    "id": 98,
    "status": "rencana",
-   "catatan": "26 Des 2026: pernyataan resmi Nadhif soal makna/inspirasi lagu (kumparan 13 Okt 2023, ANTARA 22 Jun 2023) belum bisa dibuka dari sesi ini; sumber lain hanya tafsir redaksi. Tunda +2 hari."
+   "catatan": "26 Des 2026: pernyataan resmi Nadhif soal makna/inspirasi lagu (kumparan 13 Okt 2023, ANTARA 22 Jun 2023) belum bisa dibuka dari sesi ini; sumber lain hanya tafsir redaksi. Tunda +2 hari. | 27 Des 2026: kumparan 13 Okt 2023, ANTARA 22 Jun 2023, dan Tempo 14 Des 2023 masih tidak bisa dibuka dari sesi ini; pernyataan Nadhif yang terbaca (kumparan 3 Agu 2024, Popmama 8 Agu 2024) hanya soal rasa viral dan bosan, bukan makna lagu. Tunda +3 hari."
   },
   {
    "jadwal": "2026-12-26",
@@ -1902,7 +1904,9 @@
    "tag": "Reality Club",
    "pilar": "geo",
    "id": 103,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-reality-club-sejarah-album-personel",
+   "terbit": "2026-12-27"
   },
   {
    "jadwal": "2027-01-07",
@@ -1920,7 +1924,9 @@
    "tag": "Perunggu",
    "pilar": "geo",
    "id": 104,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-perunggu-band-sejarah-album-personel",
+   "terbit": "2026-12-27"
   },
   {
    "jadwal": "2027-01-10",
@@ -2056,6 +2062,58 @@
    "tag": "Maliq & D'Essentials",
    "pilar": "geo",
    "id": 112,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-15",
+   "judulKerja": "Profil Tulus: perjalanan karier, album, dan penghargaan",
+   "kataKunci": "profil tulus",
+   "kataKunciTambahan": [
+    "album tulus",
+    "tulus penyanyi asal mana",
+    "lagu tulus terpopuler"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Tag Tulus sudah punya 10 tulisan (makna-lagu-teh-hijau-tulus, jadwal-konser-tulus-2027, konser-tahun-baru-2027-jakarta). Verifikasi asal, tahun debut, album (Tulus, Gajah, Monokrom, Manusia) dan penghargaan dari sumber resmi/2 media. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Tulus",
+   "pilar": "geo",
+   "id": 113,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-16",
+   "judulKerja": "Profil Sheila On 7: sejarah band Jogja, album, dan personelnya",
+   "kataKunci": "profil sheila on 7",
+   "kataKunciTambahan": [
+    "personel sheila on 7",
+    "album sheila on 7"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Sheila On 7 grup lokal teratas Spotify Wrapped 2026 (spotify-wrapped-2026-indonesia). Verifikasi tahun terbentuk, personel (termasuk yang keluar), album, dan tur reuni dari sumber resmi/2 media kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Sheila On 7",
+   "pilar": "geo",
+   "id": 114,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-17",
+   "judulKerja": "Profil For Revenge: band emo Jakarta, album, dan Perayaan Patah Hati",
+   "kataKunci": "profil for revenge",
+   "kataKunciTambahan": [
+    "for revenge band",
+    "album for revenge"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. For Revenge di Top Local Album & grup Spotify Wrapped 2026 (Perayaan Patah Hati - Babak 1). Verifikasi tahun terbentuk, personel, diskografi dari sumber resmi/2 media. Tautkan spotify-wrapped-2026-indonesia. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "For Revenge",
+   "pilar": "geo",
+   "id": 115,
    "status": "rencana"
   }
  ]

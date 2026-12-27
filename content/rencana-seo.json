@@ -1944,7 +1944,9 @@
    "tag": "Iga Massardi, Barasuara",
    "pilar": "geo",
    "id": 105,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-iga-massardi-barasuara-karier-solo",
+   "terbit": "2026-12-28"
   },
   {
    "jadwal": "2027-01-11",
@@ -1962,7 +1964,9 @@
    "tag": "Padi Reborn, Sejarah Musik",
    "pilar": "geo",
    "id": 106,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-padi-reborn-sejarah-album-personel",
+   "terbit": "2026-12-28"
   },
   {
    "jadwal": "2027-01-12",
@@ -2016,7 +2020,7 @@
    "status": "rencana"
   },
   {
-   "jadwal": "2026-12-31",
+   "jadwal": "2027-01-02",
    "judulKerja": "Makna lagu “Terbuang Dalam Waktu” Barasuara dan kisahnya di film Sore",
    "kataKunci": "makna lagu terbuang dalam waktu barasuara",
    "kataKunciTambahan": [
@@ -2029,7 +2033,8 @@
    "topik": "musik",
    "tag": "Barasuara, Iga Massardi, Makna Lagu",
    "id": 110,
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "28 Des 2026: belum ketemu pernyataan resmi Barasuara/Iga soal makna lagu (Medcom, Kontan, MerahPutih hanya tafsir wartawan) dan kanal YouTube resmi video X-EK60rmcQs belum terkonfirmasi. Petunjuk: Medcom 8 Agu 2025 “Barasuara: Kami Band Viral dari Masa Depan” dan Kumparan 13 Jul 2025 “Alasan Yandy Laurens Pakai Lagu Barasuara”. Tunda."
   },
   {
    "jadwal": "2027-01-11",
@@ -2114,6 +2119,41 @@
    "tag": "For Revenge",
    "pilar": "geo",
    "id": 115,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-18",
+   "judulKerja": "Profil Naif: sejarah band IKJ, album, personel, dan kenapa bubar",
+   "kataKunci": "profil naif band",
+   "kataKunciTambahan": [
+    "sejarah naif",
+    "personel naif",
+    "naif bubar"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Tag Naif sudah ada (pepeng-naif-jangan-paksa-kuberhenti-khawatirkanmu, diperkaya 28 Des 2026). Fakta awal: dibentuk 1995 oleh mahasiswa IKJ; David Bayu, Jarwo, Pepeng, Emil; bubar Mei 2021 (CNN Indonesia, NME, Jakarta Post). Album count beda antara Wikipedia (8) dan NME/CNN (11): verifikasi. Tautkan Pepeng & makna Ambivalensi (referensi Naif). Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Naif, Sejarah Musik",
+   "pilar": "geo",
+   "id": 116,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-19",
+   "judulKerja": "Profil Musikimia: band Fadly, Rindra, dan Yoyo saat Padi vakum",
+   "kataKunci": "musikimia band",
+   "kataKunciTambahan": [
+    "musikimia fadly",
+    "album intersisi"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO turunan profil-padi-reborn-sejarah-album-personel. Fakta awal: Musikimia dibentuk saat Padi vakum, album Intersisi 2016 (Medcom 2017 & 2022). Verifikasi personel (Stephan Santoso), rilisan lain, status sekarang. Kalau sumber tipis, gabungkan ke profil Padi saja (lewati).",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Padi Reborn, Sejarah Musik",
+   "pilar": "geo",
+   "id": 117,
    "status": "rencana"
   }
  ]

@@ -10,17 +10,18 @@
  "poin": [
   "Franki “Pepeng” Indrasmoro, mantan drummer Naif, merilis lagu “Jangan Paksa Kuberhenti Khawatirkanmu”, yang diberitakan Selasa, 1 Desember 2026.",
   "Lagu ini jadi single pertama album debutnya, Revisi Diri, yang direncanakan rilis awal 2027.",
-  "Vokal utama diisi Allan Sinapati, gitar oleh Monty Louloulia (Martian), dengan produser Caturadi Septembrianto."
+  "Vokal utama diisi Allan Sinapati, gitar oleh Monty Louloulia (Martian), dengan produser Caturadi Septembrianto.",
+  "Pepeng adalah drummer orisinal Naif, band bentukan mahasiswa IKJ pada 1995 yang dinyatakan bubar pada Mei 2021 setelah 25 tahun."
  ],
- "menit": 1,
+ "menit": 2,
  "cover": "cover-pepeng-naif-jangan-paksa-kuberhenti-khawatirkanmu.jpg",
- "autoCover": true,
- "alt": "Ilustrasi artikel lagu baru Pepeng eks Naif, Jangan Paksa Kuberhenti Khawatirkanmu",
- "foto": "Ilustrasi: Antarala",
- "fokus": "50% 50%",
+ "autoCover": false,
+ "alt": "Satu set drum di atas panggung gelap dengan sorot lampu dari belakang dan asap tipis",
+ "foto": "Foto: Vitalii Khodzinskyi / Unsplash",
+ "fokus": "50% 60%",
  "tanggal": "2026-12-02",
  "jam": "06:05",
- "diperbarui": "2026-12-02",
+ "diperbarui": "2026-12-28",
  "isi": [
   [
    "p",
@@ -60,6 +61,22 @@
   ],
   [
    "h",
+   "Dari belakang drum Naif sejak 1995"
+  ],
+  [
+   "p",
+   "Buat yang lupa, Pepeng bukan nama baru. Dia drummer orisinal Naif, band yang dibentuk mahasiswa Institut Kesenian Jakarta pada 1995 bersama vokalis David Bayu dan gitaris Jarwo. Bassis Emil bergabung belakangan. Dari album debut <i>Naif</i> (1998) sampai <i>7 Bidadari</i> (2017), mereka meninggalkan lagu-lagu kayak “Mobil Balap”, yang masuk daftar 150 lagu Indonesia terbaik versi Rolling Stone Indonesia. Pepeng bahkan sempat bikin komik lima seri soal awal terbentuknya band ini pada 2010."
+  ],
+  [
+   "p",
+   "Ceritanya berakhir pada 2021. Emil sudah keluar sejak September 2020 dan Pepeng menyusul tak lama kemudian. Keduanya mengonfirmasi kabar itu ke CNN Indonesia pada Mei 2021, dan beberapa hari kemudian David menyatakan Naif resmi bubar setelah 25 tahun. Jarwo sempat menolak dan mengajak keempatnya duduk bareng lagi, menurut The Jakarta Post."
+  ],
+  [
+   "p",
+   "Jadi <i>Revisi Diri</i> bisa dibilang babak pertama Pepeng setelah Naif. Pengaruh band lamanya juga masih kerasa di musisi lain: Iga Massardi, misalnya, menyebut Naif sebagai salah satu referensi waktu bikin <a href=\"/artikel/makna-lagu-ambivalensi-iga-massardi.html\">“Ambivalensi”</a>."
+  ],
+  [
+   "h",
    "Minggu yang ramai buat lagu-lagu Naif"
   ],
   [
@@ -91,6 +108,33 @@
   [
    "Pophariini, “Rio Febrian Bawakan Ulang Lagu Benci untuk Mencinta Milik Naif”",
    "https://pophariini.com/sehidup-semusik/rio-febrian-bawakan-ulang-lagu-benci-untuk-mencinta-milik-naif/"
+  ],
+  [
+   "CNN Indonesia, “Band Naif Dikabarkan Bubar”",
+   "https://www.cnnindonesia.com/hiburan/20210510153849-227-640983/band-naif-dikabarkan-bubar"
+  ],
+  [
+   "NME, “Indonesian rock band Naif disband after departure of bassist and drummer”",
+   "https://www.nme.com/news/music/indonesian-rock-band-naif-disband-after-departure-of-bassist-and-drummer-2936939"
+  ],
+  [
+   "The Jakarta Post, “End of an era: Naif's dramatic breakup”",
+   "https://www.thejakartapost.com/life/2021/06/02/end-of-an-era-naifs-dramatic-breakup"
+  ],
+  [
+   "Wikipedia, “Naif (band)”",
+   "https://en.wikipedia.org/wiki/Naif_(band)"
+  ]
+ ],
+ "coverUrl": "https://images.unsplash.com/photo-1690460814053-5906ac3e90cd?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8NHx8ZHJ1bSUyMGtpdCUyMGRhcmslMjBzdGFnZXxlbnwxfDB8fHwxNzk4NDEyMjkwfDA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Vitalii Khodzinskyi",
+   "https://unsplash.com/@khodzinskyi?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
   ]
  ]
 }

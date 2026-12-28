@@ -6,13 +6,13 @@
  "kategori": "Berita",
  "menit": 2,
  "cover": "cover-padi-reborn-vinyl-lain-dunia-abbey-road.jpg",
- "autoCover": true,
- "alt": "Padi Reborn merilis piringan hitam album Lain Dunia di Analog Records Jakarta",
- "foto": "Ilustrasi: Antarala",
+ "autoCover": false,
+ "alt": "Deretan piringan hitam tersusun rapat di rak kayu hitam",
+ "foto": "Foto: Samuel Regan-Asante / Unsplash",
  "fokus": "50% 50%",
  "tanggal": "2026-11-26",
  "jam": "21:25",
- "diperbarui": "2026-11-26",
+ "diperbarui": "2026-12-29",
  "isi": [
   [
    "p",
@@ -53,6 +53,30 @@
   ],
   [
    "h",
+   "Kenapa Lain Dunia jadi titik awal"
+  ],
+  [
+   "p",
+   "Buat yang lahir setelah 2000, sedikit konteks. Padi terbentuk pada 8 April 1997 di Surabaya, waktu semua personelnya masih kuliah di Universitas Airlangga. <i>Lain Dunia</i> adalah album pertama mereka, dirilis Agustus 1999 lewat Sony Music, dengan formasi yang sampai sekarang nggak pernah berubah: Fadly, Piyu, Ari, Rindra, dan Yoyo."
+  ],
+  [
+   "p",
+   "Dua lagu dari album ini, “Mahadewi” dan “Sobat”, kemudian masuk daftar 150 lagu Indonesia terbaik versi Rolling Stone Indonesia. Jadi wajar kalau album ini yang dipilih buat format vinyl pertama mereka."
+  ],
+  [
+   "h",
+   "Konteksnya: Padi lagi di tahun yang sibuk"
+  ],
+  [
+   "p",
+   "Rilisan vinyl ini datang di tahun yang padat buat Padi Reborn. Album studio terbaru mereka, <i>28</i>, keluar Januari 2026, lalu dirayakan lewat konser Dua Delapan di Tennis Indoor Senayan pada 31 Januari 2026 dengan panggung 360 derajat. Cerita lengkap dari kampus Airlangga, vakum tujuh tahun, sampai lahirnya nama Reborn ada di <a href=\"/artikel/profil-padi-reborn-sejarah-album-personel.html\">profil Padi Reborn</a>."
+  ],
+  [
+   "p",
+   "Padi juga bukan satu-satunya nama lokal yang album klasiknya dicetak ulang ke piringan hitam akhir tahun ini. Awal Desember, album <i>Guruh Gipsy</i> (1976) dirilis ulang sebagai deluxe vinyl picture disc di Ubud, ceritanya ada di <a href=\"/artikel/guruh-gipsy-50-tahun-vinyl-ubud.html\">perayaan 50 tahun Guruh Gipsy</a>."
+  ],
+  [
+   "h",
    "Buat Sobat Padi yang belum lahir di 1999"
   ],
   [
@@ -72,6 +96,18 @@
   [
    "Medcom, “Padi Reborn Rilis Vinyl Lain Dunia Edisi Terbatas, Hanya 700 Keping”",
    "https://www.medcom.id/hiburan/musik/1bVzRVWb-padi-reborn-rilis-vinyl-lain-dunia-edisi-terbatas-hanya-700-keping"
+  ],
+  [
+   "Medcom, “Kami Memutuskan di Padi sampai Mati”",
+   "https://www.medcom.id/hiburan/indis/9K5aYjyK-kami-memutuskan-di-padi-sampai-mati"
+  ],
+  [
+   "Wikipedia, “Padi (band)”",
+   "https://en.wikipedia.org/wiki/Padi_(band)"
+  ],
+  [
+   "Medcom, “Padi Reborn Gaet Fanny Soegi dan Sal Priadi di Konser Dua Delapan”",
+   "https://www.medcom.id/hiburan/indis/0kpqr50K-padi-reborn-gaet-fanny-soegi-dan-sal-priadi-di-konser-dua-delapan"
   ]
  ],
  "topik": "musik",
@@ -79,7 +115,19 @@
  "poin": [
   "Padi Reborn merilis album debut Lain Dunia (1999) dalam format vinyl lewat konferensi pers di Analog Records, Senayan, Jakarta, pada 25 November 2026.",
   "Remastering dikerjakan di Abbey Road Studios, London, dan piringan hitamnya dicetak di Republik Ceko setelah dua sampel cetakan pertama ditolak.",
-  "Vinyl dijual terbatas, disebut hanya 700 keping, dan dijual di Analog Records."
+  "Vinyl dijual terbatas, disebut hanya 700 keping, dan dijual di Analog Records.",
+  "Lain Dunia adalah album debut Padi, dirilis Agustus 1999 lewat Sony Music; “Mahadewi” dan “Sobat” masuk daftar 150 lagu Indonesia terbaik versi Rolling Stone Indonesia."
  ],
- "judulSeo": "Padi Reborn Rilis Vinyl Lain Dunia, Remaster Abbey Road"
+ "judulSeo": "Padi Reborn Rilis Vinyl Lain Dunia, Remaster Abbey Road",
+ "coverUrl": "https://images.unsplash.com/photo-1596633313465-1256feb1c6d9?ixid=M3wxMTY0MDE4fDB8MXxzZWFyY2h8MXx8dmlueWwlMjByZWNvcmQlMjBzaGVsZiUyMHN0b3JlfGVufDF8MHx8fDE3OTg0OTgwNjR8MA&ixlib=rb-4.1.0",
+ "kredit": [
+  [
+   "Samuel Regan-Asante",
+   "https://unsplash.com/@reganography?utm_source=antarala&utm_medium=referral"
+  ],
+  [
+   "Unsplash",
+   "https://unsplash.com/?utm_source=antarala&utm_medium=referral"
+  ]
+ ]
 }

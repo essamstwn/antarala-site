@@ -1851,7 +1851,9 @@
    "topik": "konser",
    "tag": "Jadwal Konser, Konser",
    "id": 100,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "jadwal-konser-april-2027-indonesia",
+   "terbit": "2026-12-29"
   },
   {
    "jadwal": "2027-01-05",
@@ -1984,7 +1986,9 @@
    "tag": "Raisa, Juni Records",
    "pilar": "geo",
    "id": 107,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-raisa-perjalanan-karier-album",
+   "terbit": "2026-12-29"
   },
   {
    "jadwal": "2027-01-13",
@@ -2001,7 +2005,9 @@
    "tag": "Denny Caknan, Dangdut",
    "pilar": "geo",
    "id": 108,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-denny-caknan-perjalanan-karier-lagu",
+   "terbit": "2026-12-29"
   },
   {
    "jadwal": "2027-01-02",
@@ -2154,6 +2160,24 @@
    "tag": "Padi Reborn, Sejarah Musik",
    "pilar": "geo",
    "id": 117,
+   "status": "rencana"
+  },
+  {
+   "jadwal": "2027-01-20",
+   "judulKerja": "Profil Afgan: perjalanan karier, album, dan lagu duetnya",
+   "kataKunci": "profil afgan",
+   "kataKunciTambahan": [
+    "album afgan",
+    "lagu afgan",
+    "afgan syahreza"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO (Artist Knowledge). Afgan muncul di beberapa artikel situs (d'Masiv Asia Home Run, AMI Awards 2026) dan duet “Percayalah” bareng Raisa (profil Raisa 29 Des). Verifikasi diskografi & label dari sumber resmi/2 media kredibel. Tanpa lirik, tanpa gosip pribadi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Afgan",
+   "pilar": "geo",
+   "id": 118,
    "status": "rencana"
   }
  ]

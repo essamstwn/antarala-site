@@ -1,32 +1,207 @@
 [
- {"mulai": "2026-12-25", "selesai": "2027-01-05", "nama": "Big Bang Festival 2026", "venue": "JIExpo Kemayoran, Jakarta", "slug": "konser-tahun-baru-2027-jakarta"},
- {"mulai": "2026-12-26", "selesai": "2026-12-29", "label": "26, 27 & 29 Des", "label_en": "Dec 26, 27 & 29", "nama": "BTS World Tour ‘Arirang’", "venue": "Stadion Utama GBK, Jakarta", "slug": "konser-bts-jakarta-2026-gbk-tiket"},
- {"mulai": "2026-12-26", "nama": "Hey Slank 43 Tahun “Utopia Pulau Biru”", "venue": "Ecopark Ancol, Jakarta", "slug": "slank-43-tahun-utopia-pulau-biru-ecopark-ancol"},
- {"mulai": "2026-12-31", "nama": "ODYSSEY: Tulus & Raisa", "venue": "La Piazza, Kelapa Gading, Jakarta", "slug": "konser-tahun-baru-2027-jakarta"},
- {"mulai": "2027-01-08", "selesai": "2027-01-31", "nama": "Si Doel: The Musical", "venue": "Graha Bhakti Budaya TIM, Jakarta", "slug": "si-doel-the-musical-tim-januari-2027"},
- {"mulai": "2027-01-08", "nama": "N.Flying LIVE '&CON5: into REM'", "venue": "Jawa Pos Arena, Surabaya", "slug": "konser-n-flying-jakarta-surabaya-2027-tiket"},
- {"mulai": "2027-01-10", "nama": "N.Flying LIVE '&CON5: into REM'", "venue": "GBK Basket Hall, Jakarta", "slug": "konser-n-flying-jakarta-surabaya-2027-tiket"},
- {"mulai": "2027-01-16", "selesai": "2027-01-17", "nama": "BIGBANG World Tour XX : COSMOS", "venue": "Jakarta International Stadium", "slug": "konser-bigbang-jakarta-2027-jis-tiket"},
- {"mulai": "2027-01-16", "nama": "Sound Groove Festival Vol. 5", "venue": "Uptown Park, Summarecon Mall Serpong", "slug": "jadwal-konser-tulus-2027"},
- {"mulai": "2027-01-17", "nama": "LaLaLa Fest 2027", "venue": "ICE BSD City, Tangerang", "slug": "lalala-fest-2027-lineup-tanggal-tiket"},
- {"mulai": "2027-01-17", "nama": "Hajatan di Pontianak", "venue": "Stadion Sultan Syarif Abdurrahman, Pontianak", "slug": "jadwal-konser-tulus-2027"},
- {"mulai": "2027-01-23", "nama": "Westlife", "venue": "Stadion Utama GBK, Jakarta", "slug": "konser-westlife-jakarta-2027-gbk"},
- {"mulai": "2027-01-23", "nama": "ENHYPEN World Tour ‘Blood Saga’", "venue": "Jakarta International Stadium", "slug": "konser-enhypen-jakarta-2027-jis-tiket"},
- {"mulai": "2027-01-23", "nama": "Meraya Festival 2027", "venue": "Lapangan Parkir Lotte Grosir, Medan", "slug": "jadwal-konser-tulus-2027"},
- {"mulai": "2027-01-23", "nama": "AKMU Asia Tour 2027 [AKDONGDEUL]", "venue": "The Kasablanka Hall, Jakarta", "slug": "konser-akmu-jakarta-2027-kasablanka-tiket"},
- {"mulai": "2027-01-30", "nama": "EXO-KASE Fan Concert ‘SILENT CITY’", "venue": "Beach City International Stadium, Ancol", "slug": "exo-kase-fancon-silent-city-jakarta-2027-tiket"},
- {"mulai": "2027-02-05", "nama": "Maroon 5 Asia 2027", "venue": "Indonesia Arena, Jakarta", "slug": "konser-maroon-5-jakarta-2027-jis-tiket"},
- {"mulai": "2027-02-20", "selesai": "2027-02-21", "nama": "Remember Fest 2027: Remember Menyapa Jakarta", "venue": "Gambir Expo, JIExpo Kemayoran, Jakarta", "slug": "remember-fest-2027-jakarta-lineup-tanggal-tiket"},
- {"mulai": "2027-02-27", "selesai": "2027-02-28", "nama": "KLBB Festival 2027", "venue": "Stadion Madya GBK, Jakarta", "slug": "festival-musik-2027-indonesia"},
- {"mulai": "2027-03-20", "nama": "TXT: STEAL THE WIND", "venue": "Beach City International Stadium, Ancol", "slug": "konser-txt-jakarta-2027-panduan-moa-bcis"},
- {"mulai": "2027-03-20", "nama": "Taeyong: TY TRACK II – PA:JANG", "venue": "Tennis Indoor Senayan, Jakarta", "slug": "konser-taeyong-jakarta-2027-tennis-indoor-senayan"},
- {"mulai": "2027-03-27", "nama": "L'Arc~en~Ciel", "venue": "Stadion Madya GBK, Jakarta", "slug": "konser-larc-en-ciel-jakarta-2027-harga-tiket-seat-plan"},
- {"mulai": "2027-04-02", "nama": "TOTO 50th Anniversary Tour", "venue": "Beach City International Stadium, Ancol", "slug": "konser-toto-jakarta-2027-setlist-tiket"},
- {"mulai": "2027-04-03", "nama": "The Script", "venue": "Indonesia Arena, Jakarta", "slug": "konser-the-script-jakarta-2027-indonesia-arena"},
- {"mulai": "2027-04-10", "nama": "M2M TWO Tour 2027", "venue": "Tennis Indoor Senayan, Jakarta", "slug": "konser-m2m-jakarta-2027-tennis-indoor-tiket"},
- {"mulai": "2027-04-17", "selesai": "2027-04-18", "nama": "Euphoria Life Festival 2027", "venue": "Bandung", "slug": "festival-musik-2027-indonesia"},
- {"mulai": "2027-05-08", "selesai": "2027-05-09", "nama": "IU World Tour", "venue": "Jakarta International Stadium", "slug": "konser-iu-jakarta-2027-jis-tiket"},
- {"mulai": "2027-05-22", "selesai": "2027-05-23", "nama": "Hammersonic 2027", "venue": "Jakarta", "slug": "festival-musik-2027-indonesia"},
- {"mulai": "2027-05-28", "selesai": "2027-05-30", "nama": "Java Jazz Festival 2027", "venue": "NICE PIK 2, Tangerang", "slug": "java-jazz-festival-2027-tanggal-lineup-tiket"},
- {"mulai": "2027-07-02", "selesai": "2027-07-04", "nama": "Prambanan Jazz Festival 2027", "venue": "Candi Prambanan, Sleman", "slug": "festival-musik-2027-indonesia"}
+ {
+  "mulai": "2026-12-25",
+  "selesai": "2027-01-05",
+  "nama": "Big Bang Festival 2026",
+  "venue": "JIExpo Kemayoran, Jakarta",
+  "slug": "konser-tahun-baru-2027-jakarta"
+ },
+ {
+  "mulai": "2026-12-26",
+  "selesai": "2026-12-29",
+  "label": "26, 27 & 29 Des",
+  "label_en": "Dec 26, 27 & 29",
+  "nama": "BTS World Tour ‘Arirang’",
+  "venue": "Stadion Utama GBK, Jakarta",
+  "slug": "konser-bts-jakarta-2026-gbk-tiket"
+ },
+ {
+  "mulai": "2026-12-26",
+  "nama": "Hey Slank 43 Tahun “Utopia Pulau Biru”",
+  "venue": "Ecopark Ancol, Jakarta",
+  "slug": "slank-43-tahun-utopia-pulau-biru-ecopark-ancol"
+ },
+ {
+  "mulai": "2026-12-31",
+  "nama": "ODYSSEY: Tulus & Raisa",
+  "venue": "La Piazza, Kelapa Gading, Jakarta",
+  "slug": "konser-tahun-baru-2027-jakarta"
+ },
+ {
+  "mulai": "2027-01-08",
+  "selesai": "2027-01-31",
+  "nama": "Si Doel: The Musical",
+  "venue": "Graha Bhakti Budaya TIM, Jakarta",
+  "slug": "si-doel-the-musical-tim-januari-2027"
+ },
+ {
+  "mulai": "2027-01-08",
+  "nama": "N.Flying LIVE '&CON5: into REM'",
+  "venue": "Jawa Pos Arena, Surabaya",
+  "slug": "konser-n-flying-jakarta-surabaya-2027-tiket"
+ },
+ {
+  "mulai": "2027-01-10",
+  "nama": "N.Flying LIVE '&CON5: into REM'",
+  "venue": "GBK Basket Hall, Jakarta",
+  "slug": "konser-n-flying-jakarta-surabaya-2027-tiket"
+ },
+ {
+  "mulai": "2027-01-16",
+  "selesai": "2027-01-17",
+  "nama": "BIGBANG World Tour XX : COSMOS",
+  "venue": "Jakarta International Stadium",
+  "slug": "konser-bigbang-jakarta-2027-jis-tiket"
+ },
+ {
+  "mulai": "2027-01-16",
+  "nama": "Sound Groove Festival Vol. 5",
+  "venue": "Uptown Park, Summarecon Mall Serpong",
+  "slug": "jadwal-konser-tulus-2027"
+ },
+ {
+  "mulai": "2027-01-17",
+  "nama": "LaLaLa Fest 2027",
+  "venue": "ICE BSD City, Tangerang",
+  "slug": "lalala-fest-2027-lineup-tanggal-tiket"
+ },
+ {
+  "mulai": "2027-01-17",
+  "nama": "Hajatan di Pontianak",
+  "venue": "Stadion Sultan Syarif Abdurrahman, Pontianak",
+  "slug": "jadwal-konser-tulus-2027"
+ },
+ {
+  "mulai": "2027-01-23",
+  "nama": "Westlife",
+  "venue": "Stadion Utama GBK, Jakarta",
+  "slug": "konser-westlife-jakarta-2027-gbk"
+ },
+ {
+  "mulai": "2027-01-23",
+  "nama": "ENHYPEN World Tour ‘Blood Saga’",
+  "venue": "Jakarta International Stadium",
+  "slug": "konser-enhypen-jakarta-2027-jis-tiket"
+ },
+ {
+  "mulai": "2027-01-23",
+  "nama": "Meraya Festival 2027",
+  "venue": "Lapangan Parkir Lotte Grosir, Medan",
+  "slug": "jadwal-konser-tulus-2027"
+ },
+ {
+  "mulai": "2027-01-23",
+  "nama": "AKMU Asia Tour 2027 [AKDONGDEUL]",
+  "venue": "The Kasablanka Hall, Jakarta",
+  "slug": "konser-akmu-jakarta-2027-kasablanka-tiket"
+ },
+ {
+  "mulai": "2027-01-30",
+  "nama": "EXO-KASE Fan Concert ‘SILENT CITY’",
+  "venue": "Beach City International Stadium, Ancol",
+  "slug": "exo-kase-fancon-silent-city-jakarta-2027-tiket"
+ },
+ {
+  "mulai": "2027-02-05",
+  "nama": "Maroon 5 Asia 2027",
+  "venue": "Indonesia Arena, Jakarta",
+  "slug": "konser-maroon-5-jakarta-2027-jis-tiket"
+ },
+ {
+  "mulai": "2027-02-20",
+  "selesai": "2027-02-21",
+  "nama": "Remember Fest 2027: Remember Menyapa Jakarta",
+  "venue": "Gambir Expo, JIExpo Kemayoran, Jakarta",
+  "slug": "remember-fest-2027-jakarta-lineup-tanggal-tiket"
+ },
+ {
+  "mulai": "2027-02-27",
+  "selesai": "2027-02-28",
+  "nama": "KLBB Festival 2027",
+  "venue": "Stadion Madya GBK, Jakarta",
+  "slug": "festival-musik-2027-indonesia"
+ },
+ {
+  "mulai": "2027-03-20",
+  "nama": "TXT: STEAL THE WIND",
+  "venue": "Beach City International Stadium, Ancol",
+  "slug": "konser-txt-jakarta-2027-panduan-moa-bcis"
+ },
+ {
+  "mulai": "2027-03-20",
+  "nama": "Taeyong: TY TRACK II – PA:JANG",
+  "venue": "Tennis Indoor Senayan, Jakarta",
+  "slug": "konser-taeyong-jakarta-2027-tennis-indoor-senayan"
+ },
+ {
+  "mulai": "2027-03-27",
+  "nama": "L'Arc~en~Ciel",
+  "venue": "Stadion Madya GBK, Jakarta",
+  "slug": "konser-larc-en-ciel-jakarta-2027-harga-tiket-seat-plan"
+ },
+ {
+  "mulai": "2027-04-02",
+  "nama": "TOTO 50th Anniversary Tour",
+  "venue": "Beach City International Stadium, Ancol",
+  "slug": "konser-toto-jakarta-2027-setlist-tiket"
+ },
+ {
+  "mulai": "2027-04-03",
+  "nama": "The Script",
+  "venue": "Indonesia Arena, Jakarta",
+  "slug": "konser-the-script-jakarta-2027-indonesia-arena"
+ },
+ {
+  "mulai": "2027-04-10",
+  "nama": "M2M TWO Tour 2027",
+  "venue": "Tennis Indoor Senayan, Jakarta",
+  "slug": "konser-m2m-jakarta-2027-tennis-indoor-tiket"
+ },
+ {
+  "mulai": "2027-04-10",
+  "nama": "NCT WISH: INTO THE WISH: Face Our WISH",
+  "venue": "ICE BSD Hall 5, Tangerang",
+  "slug": "jadwal-konser-april-2027-indonesia"
+ },
+ {
+  "mulai": "2027-04-17",
+  "selesai": "2027-04-18",
+  "nama": "Euphoria Life Festival 2027",
+  "venue": "Bandung",
+  "slug": "festival-musik-2027-indonesia"
+ },
+ {
+  "mulai": "2027-04-28",
+  "nama": "We The Kings Asia Tour 2027",
+  "venue": "Bengkel Space, SCBD, Jakarta",
+  "slug": "jadwal-konser-april-2027-indonesia"
+ },
+ {
+  "mulai": "2027-05-08",
+  "selesai": "2027-05-09",
+  "nama": "IU World Tour",
+  "venue": "Jakarta International Stadium",
+  "slug": "konser-iu-jakarta-2027-jis-tiket"
+ },
+ {
+  "mulai": "2027-05-22",
+  "selesai": "2027-05-23",
+  "nama": "Hammersonic 2027",
+  "venue": "Jakarta",
+  "slug": "festival-musik-2027-indonesia"
+ },
+ {
+  "mulai": "2027-05-28",
+  "selesai": "2027-05-30",
+  "nama": "Java Jazz Festival 2027",
+  "venue": "NICE PIK 2, Tangerang",
+  "slug": "java-jazz-festival-2027-tanggal-lineup-tiket"
+ },
+ {
+  "mulai": "2027-07-02",
+  "selesai": "2027-07-04",
+  "nama": "Prambanan Jazz Festival 2027",
+  "venue": "Candi Prambanan, Sleman",
+  "slug": "festival-musik-2027-indonesia"
+ }
 ]

@@ -11,7 +11,7 @@ Antarala terbit setiap hari. Rubrik: Update (berita musik dan kultur pop, dicek 
 - [Feature](https://antarala.co.id/feature.html): Feature soal rilisan, musisi, dan cerita di balik lagu Indonesia dari Antarala.
 - [Tentang](https://antarala.co.id/tentang.html): siapa di balik Antarala
 - [Pedoman redaksi](https://antarala.co.id/pedoman.html): verifikasi, opini, dan koreksi
-- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (187 tulisan), dengan tautan ke versi aslinya
+- [English edition](https://antarala.co.id/en/): terjemahan bahasa Inggris dari tulisan Antarala (189 tulisan), dengan tautan ke versi aslinya
 
 ## Topik
 - [Musik](https://antarala.co.id/topik/musik.html): Semua tulisan Antarala soal musik: rilisan baru, makna lagu, kabar musisi Indonesia dan dunia.
@@ -73,6 +73,8 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Makna Lagu Ambivalensi Iga Massardi: Menceritakan Apa?](https://antarala.co.id/artikel/makna-lagu-ambivalensi-iga-massardi.html): Lagu “Ambivalensi” Iga Massardi menceritakan cinta yang dipendam: ragu pada perasaan sendiri sampai memilih diam. Ini makna dan cerita di baliknya. (diperbarui 2026-12-20)
 
 ## Tulisan terbaru
+- [Pee Wee Gaskins Rilis “Tunjuk Bintang Utara”, Surat Seorang Ayah untuk Anak yang Orang Tuanya Berpisah](https://antarala.co.id/artikel/pee-wee-gaskins-tunjuk-bintang-utara.html): Pee Wee Gaskins merilis “Tunjuk Bintang Utara”, lagu paling sunyi dari AMOR FATI soal ayah yang menjelaskan perpisahan orang tua kepada anaknya. (Update, Redaksi Antarala, 2026-12-28)
+- [Alkateri Rilis “Berputar di Pukul Lima”, Karya Terakhir Bersama Mendiang Hadiyan](https://antarala.co.id/artikel/alkateri-berputar-di-pukul-lima-maxi-single.html): Alkateri merilis maxi-single “Berputar di Pukul Lima” berisi dua lagu soal kehilangan dan pulang ke diri sendiri, karya terakhir bersama mendiang Hadiyan. (Update, Redaksi Antarala, 2026-12-28)
 - [Profil Padi Reborn: Dari Kampus Airlangga, Vakum Tujuh Tahun, sampai Album 28](https://antarala.co.id/artikel/profil-padi-reborn-sejarah-album-personel.html): Profil Padi Reborn: band Surabaya sejak 1997, personel Fadly, Piyu, Ari, Rindra, Yoyo, album dari Lain Dunia sampai 28, dan cerita vakum lalu kembali. (Feature, Redaksi Antarala, 2026-12-28)
 - [Profil Iga Massardi: Gitaris Berbatik di Balik Barasuara, dari Soulvibe sampai “Ambivalensi”](https://antarala.co.id/artikel/profil-iga-massardi-barasuara-karier-solo.html): Profil Iga Massardi, pendiri dan vokalis-gitaris Barasuara: dari Soulvibe dan The Trees and The Wild, Sagas Midair, Portura, sampai single solo “Ambivalensi”. (Feature, Redaksi Antarala, 2026-12-28)
 - [Natal di Dasar Klasemen, Lalu Rashford Pulang: Man United Keluar dari Zona Degradasi](https://antarala.co.id/artikel/man-united-keluar-zona-degradasi-rashford-natal.html): Man United menang 2-0 atas Nottingham Forest lewat gol Tielemans dan Rashford, naik ke posisi 17 setelah melewati Natal di dasar klasemen Liga Inggris. (Update, Redaksi Antarala, 2026-12-28)
@@ -131,8 +133,6 @@ Tulisan rujukan yang diperbarui berkala (jadwal, tiket, panduan, makna lagu, daf
 - [Laser Pertama di DWP, Dua Hari Kemudian Tomorrowland Thailand: Cara Whisnu Santika Menutup 2026](https://antarala.co.id/artikel/whisnu-santika-dwp-2026-tomorrowland-thailand.html): Whisnu Santika main di DWP 2026 dengan laser show pertamanya, lalu dua hari kemudian tampil di edisi perdana Tomorrowland Thailand. Ini cerita penutup tahunnya. (Feature, Marsya Miranda, 2026-12-14)
 - [Capek Melawan Arus? Arash Buana dan Keshya Valerie Ngajak Belajar Berserah Lewat “Kite”](https://antarala.co.id/artikel/arash-buana-keshya-valerie-kite.html): Arash Buana menggandeng Keshya Valerie di “Kite”, lagu soal kehilangan arah dan belajar berserah. Rilis 14 Desember 2026, jalan menuju album The Messenger. (Feature, Marsya Miranda, 2026-12-14)
 - [Tiga Band Psychedelic, Dua Wajah Lama Blok M: Sounds About Right Vol. 4 Tutup Tahun di Peers](https://antarala.co.id/artikel/sounds-about-right-vol-4-black-horses-sajama-cut.html): Sounds About Right Vol. 4 di Peers, M Bloc Space, Kamis (17/12): Black Horses, Sajama Cut, Seagrass and The Waves, The Nerverackers, Kendrock. Tiket Rp80 ribu. (Feature, Marsya Miranda, 2026-12-14)
-- [Musik Indie Adalah Apa, Sih? Bukan Genre, dan Ini Kenapa Indie Indonesia Lagi Juara](https://antarala.co.id/artikel/musik-indie-adalah.html): Musik indie adalah cara bermusik yang mandiri, bukan genre. Ini arti indie, sejarahnya di Indonesia, dan data kenapa musisi indie makin populer. (Feature, Redaksi Antarala, 2026-12-13)
-- [Tips Nonton Konser di Stadion: Barang yang Dilarang, Isi Tas, Outfit, sampai Cara Pulang](https://antarala.co.id/artikel/tips-nonton-konser-di-stadion.html): Tips nonton konser di stadion dari aturan resmi promotor: barang yang dilarang, isi tas yang aman, outfit, sampai cara pulang dari GBK atau JIS. (Feature, Redaksi Antarala, 2026-12-13)
 
 ## Lainnya
 - [RSS](https://antarala.co.id/feed.xml)

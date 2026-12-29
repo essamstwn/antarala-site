@@ -899,7 +899,7 @@
    "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser. | 27 Des 2026: Februari 2027 yang resmi baru Maroon 5 (5 Feb, pindah ke Indonesia Arena per Popbela 10 Des & Planbe 24 Des), Remember Fest (20–21 Feb), KLBB (27–28 Feb); Jeff Bernat Jakarta belum terkonfirmasi. Masih tipis, tunda +2 hari."
   },
   {
-   "jadwal": "2026-12-30",
+   "jadwal": "2027-01-01",
    "judulKerja": "Konser terbaik 2026 di Indonesia versi Antarala",
    "kataKunci": "konser terbaik 2026",
    "kataKunciTambahan": [
@@ -914,7 +914,7 @@
    "tag": "Konser, Kaleidoskop, My Chemical Romance, Joyland Sessions",
    "id": 50,
    "status": "rencana",
-   "catatan": "16 Des 2026: Ditunda sampai konser BTS di GBK (26–29 Des) selesai supaya rekap setahun lengkap dan tidak perlu ditulis ulang."
+   "catatan": "16 Des 2026: Ditunda sampai konser BTS di GBK (26–29 Des) selesai supaya rekap setahun lengkap dan tidak perlu ditulis ulang. | 30 Des 2026: BTS sudah selesai (26, 27, 29 Des), tapi liputan situs baru mulai akhir Nov 2026; perlu riset konser besar Jan–Okt 2026 dari sumber kredibel supaya rekapnya benar-benar setahun. Tunda +2 hari."
   },
   {
    "jadwal": "2026-12-14",
@@ -2073,7 +2073,9 @@
    "tag": "Maliq & D'Essentials",
    "pilar": "geo",
    "id": 112,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-maliq-dessentials-sejarah-album-personel",
+   "terbit": "2026-12-30"
   },
   {
    "jadwal": "2027-01-15",
@@ -2091,7 +2093,8 @@
    "tag": "Tulus",
    "pilar": "geo",
    "id": 113,
-   "status": "rencana"
+   "status": "lewati",
+   "alasan": "30 Des 2026: profil Tulus sudah ada (perjalanan-karier-tulus-album-sampai-teh-hijau); perbarui artikel itu bila perlu, jangan buat baru."
   },
   {
    "jadwal": "2027-01-16",
@@ -2108,7 +2111,9 @@
    "tag": "Sheila On 7",
    "pilar": "geo",
    "id": 114,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-sheila-on-7-sejarah-album-personel",
+   "terbit": "2026-12-30"
   },
   {
    "jadwal": "2027-01-17",
@@ -2178,6 +2183,57 @@
    "tag": "Afgan",
    "pilar": "geo",
    "id": 118,
+   "status": "rencana"
+  },
+  {
+   "id": 119,
+   "jadwal": "2027-01-21",
+   "judulKerja": "Profil Kahitna: sejarah band Bandung, album, dan lagu-lagunya",
+   "kataKunci": "profil kahitna",
+   "kataKunciTambahan": [
+    "personel kahitna",
+    "album kahitna"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Kahitna masuk lima besar grup lokal Spotify Wrapped 2026; tautkan spotify-wrapped-2026-indonesia dan the-groove-setahun-kemarin-kahitna. Verifikasi tahun terbentuk, personel, album dari sumber kredibel/resmi. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Kahitna",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 120,
+   "jadwal": "2027-01-22",
+   "judulKerja": "Profil .Feast: sejarah band, album, dan personelnya",
+   "kataKunci": "profil feast band",
+   "kataKunciTambahan": [
+    "personel .feast",
+    "album .feast"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. .Feast tampil di Cowboy Festival 2026 dan masuk lima besar grup Spotify Wrapped 2026; tautkan cowboy-festival-2026-gbk-tulus-hindia-feast dan profil-hindia-baskara-putra (Baskara vokalis .Feast). Verifikasi personel & album.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": ".Feast, Hindia",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 121,
+   "jadwal": "2027-01-23",
+   "judulKerja": "Profil Dongker: band punk Bandung dan album Melankolia Radikal",
+   "kataKunci": "profil dongker",
+   "kataKunciTambahan": [
+    "dongker band",
+    "album melankolia radikal"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. MerahPutih (28 Des 2026): album Melankolia Radikal rilis 28 Agu 2026, 11 lagu ±40 menit. Verifikasi asal, personel, rilisan sebelumnya dari sumber kredibel. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Dongker",
+   "pilar": "geo",
    "status": "rencana"
   }
  ]

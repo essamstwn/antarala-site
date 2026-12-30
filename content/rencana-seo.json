@@ -1083,7 +1083,7 @@
    "tag": "Konser, Jadwal Konser, TXT, L'Arc~en~Ciel",
    "id": 59,
    "status": "rencana",
-   "catatan": "21 Des 2026: baru tiga acara Maret yang resmi (TXT 20/3 BCIS, Taeyong 20/3 Tennis Indoor, L'Arc~en~Ciel 27/3 Madya) dan semuanya sudah punya artikel; tunda +2 hari menunggu pengumuman lain."
+   "catatan": "21 Des 2026: baru tiga acara Maret yang resmi (TXT 20/3 BCIS, Taeyong 20/3 Tennis Indoor, L'Arc~en~Ciel 27/3 Madya) dan semuanya sudah punya artikel; tunda +2 hari menunggu pengumuman lain. | 31 Des 2026: belum dicek ulang hari ini (slot dipakai pilar GEO); tetap rencana."
   },
   {
    "jadwal": "2026-12-19",
@@ -2130,7 +2130,9 @@
    "tag": "For Revenge",
    "pilar": "geo",
    "id": 115,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-for-revenge-sejarah-album-personel",
+   "terbit": "2026-12-31"
   },
   {
    "jadwal": "2027-01-18",
@@ -2148,7 +2150,9 @@
    "tag": "Naif, Sejarah Musik",
    "pilar": "geo",
    "id": 116,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-naif-band-sejarah-album-personel",
+   "terbit": "2026-12-31"
   },
   {
    "jadwal": "2027-01-19",
@@ -2200,7 +2204,9 @@
    "topik": "musik",
    "tag": "Kahitna",
    "pilar": "geo",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-kahitna-sejarah-album-personel",
+   "terbit": "2026-12-31"
   },
   {
    "id": 120,
@@ -2233,6 +2239,60 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Dongker",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 122,
+   "jadwal": "2027-01-24",
+   "judulKerja": "Profil Juicy Luicy: band Bandung, album, personel, dan lagu galaunya",
+   "kataKunci": "profil juicy luicy",
+   "kataKunciTambahan": [
+    "juicy luicy band",
+    "personel juicy luicy",
+    "album juicy luicy"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Tag Juicy Luicy sudah ada (syahrini-konser-aku-kembali-juicy-luicy-cakra-khan). Verifikasi tahun terbentuk, asal kota, personel, album dan lagu populer dari sumber resmi/2 media; tautkan artikel konser Syahrini. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Juicy Luicy",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 123,
+   "jadwal": "2027-01-25",
+   "judulKerja": "Profil Lyodra: dari Indonesian Idol sampai lagu-lagu hitnya",
+   "kataKunci": "profil lyodra",
+   "kataKunciTambahan": [
+    "lyodra ginting",
+    "perjalanan karier lyodra",
+    "lagu lyodra"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Tag Lyodra sudah ada (mario-g-klau-lyodra-gemini). Verifikasi kemenangan Indonesian Idol, label, single/album, penghargaan dari sumber resmi/2 media; tautkan artikel Gemini. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Lyodra",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 124,
+   "jadwal": "2027-01-26",
+   "judulKerja": "Profil Pamungkas: perjalanan karier, album, dan lagu “To the Bone”",
+   "kataKunci": "profil pamungkas",
+   "kataKunciTambahan": [
+    "pamungkas penyanyi",
+    "album pamungkas",
+    "to the bone pamungkas"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Verifikasi debut, album (Walk the Talk, Flying Solo, Solipsism, dst.), rekor streaming “To the Bone”, konser besar dari sumber resmi/2 media. Tautkan artikel musik indie/Spotify yang relevan. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Pamungkas",
    "pilar": "geo",
    "status": "rencana"
   }

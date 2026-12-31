@@ -914,7 +914,7 @@
    "tag": "Konser, Kaleidoskop, My Chemical Romance, Joyland Sessions",
    "id": 50,
    "status": "rencana",
-   "catatan": "16 Des 2026: Ditunda sampai konser BTS di GBK (26–29 Des) selesai supaya rekap setahun lengkap dan tidak perlu ditulis ulang. | 30 Des 2026: BTS sudah selesai (26, 27, 29 Des), tapi liputan situs baru mulai akhir Nov 2026; perlu riset konser besar Jan–Okt 2026 dari sumber kredibel supaya rekapnya benar-benar setahun. Tunda +2 hari."
+   "catatan": "16 Des 2026: Ditunda sampai konser BTS di GBK (26–29 Des) selesai supaya rekap setahun lengkap dan tidak perlu ditulis ulang. | 30 Des 2026: BTS sudah selesai (26, 27, 29 Des), tapi liputan situs baru mulai akhir Nov 2026; perlu riset konser besar Jan–Okt 2026 dari sumber kredibel supaya rekapnya benar-benar setahun. Tunda +2 hari. | 1 Jan 2027: belum dikerjakan (slot dipakai tiga pilar GEO); tetap rencana."
   },
   {
    "jadwal": "2026-12-14",
@@ -2169,7 +2169,9 @@
    "tag": "Padi Reborn, Sejarah Musik",
    "pilar": "geo",
    "id": 117,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-musikimia-band-fadly-rindra-yoyo",
+   "terbit": "2027-01-01"
   },
   {
    "jadwal": "2027-01-20",
@@ -2187,7 +2189,9 @@
    "tag": "Afgan",
    "pilar": "geo",
    "id": 118,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-afgan-perjalanan-karier-album-lagu",
+   "terbit": "2027-01-01"
   },
   {
    "id": 119,
@@ -2223,7 +2227,9 @@
    "topik": "musik",
    "tag": ".Feast, Hindia",
    "pilar": "geo",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-feast-band-sejarah-album-personel",
+   "terbit": "2027-01-01"
   },
   {
    "id": 121,
@@ -2293,6 +2299,57 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Pamungkas",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 125,
+   "jadwal": "2027-01-27",
+   "judulKerja": "Profil Lomba Sihir: band pop yang diisi Baskara Putra dan kawan-kawan",
+   "kataKunci": "profil lomba sihir",
+   "kataKunciTambahan": [
+    "personel lomba sihir",
+    "album lomba sihir"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Lomba Sihir sudah punya tag di situs (profil Hindia, Cowboy Festival 2026). Tautkan profil-hindia-baskara-putra dan profil-feast-band-sejarah-album-personel. Verifikasi personel, tahun bentuk, dan album dari sumber resmi/2 media kredibel.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Lomba Sihir, Hindia",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 126,
+   "jadwal": "2027-01-28",
+   "judulKerja": "Profil Isyana Sarasvati: dari musik klasik sampai pop, album dan duetnya",
+   "kataKunci": "profil isyana sarasvati",
+   "kataKunciTambahan": [
+    "album isyana sarasvati",
+    "lagu isyana sarasvati"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Isyana muncul di profil Raisa (“Anganku Anganmu”) dan profil Afgan (“Heaven”, AIR). Verifikasi diskografi dan pendidikan musik dari sumber kredibel; tanpa gosip pribadi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Isyana Sarasvati, Afgan, Raisa",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 127,
+   "jadwal": "2027-01-29",
+   "judulKerja": "Profil Dewa 19: sejarah band, formasi, dan album-albumnya",
+   "kataKunci": "profil dewa 19",
+   "kataKunciTambahan": [
+    "personel dewa 19",
+    "album dewa 19"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO, sejarah musik. Dewa 19 tampil di Big Bang Festival 2 Jan 2027 (konser-tahun-baru-2027-jakarta). Fokus diskografi dan pergantian vokalis dari sumber kredibel; hindari politik praktis dan gosip.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Dewa 19, Sejarah Musik",
    "pilar": "geo",
    "status": "rencana"
   }

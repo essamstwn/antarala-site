@@ -881,7 +881,7 @@
    "terbit": "2026-12-14"
   },
   {
-   "jadwal": "2026-12-29",
+   "jadwal": "2027-01-05",
    "judulKerja": "Jadwal konser Februari 2027 di Indonesia",
    "kataKunci": "jadwal konser februari 2027",
    "kataKunciTambahan": [
@@ -896,7 +896,7 @@
    "tag": "Konser, Jadwal Konser",
    "id": 49,
    "status": "rencana",
-   "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser. | 27 Des 2026: Februari 2027 yang resmi baru Maroon 5 (5 Feb, pindah ke Indonesia Arena per Popbela 10 Des & Planbe 24 Des), Remember Fest (20–21 Feb), KLBB (27–28 Feb); Jeff Bernat Jakarta belum terkonfirmasi. Masih tipis, tunda +2 hari."
+   "catatan": "20 Des 2026: per CNBC (19 Des) baru sedikit konser Februari 2027 yang resmi (Jeff Bernat 2 Feb TIM, Maroon 5 5 Feb, beberapa festival lokal satu sumber). Tunggu lebih banyak pengumuman; jadwal digeser. | 27 Des 2026: Februari 2027 yang resmi baru Maroon 5 (5 Feb, pindah ke Indonesia Arena per Popbela 10 Des & Planbe 24 Des), Remember Fest (20–21 Feb), KLBB (27–28 Feb); Jeff Bernat Jakarta belum terkonfirmasi. Masih tipis, tunda +2 hari. | 2 Jan 2027: periskop (29 Des), planbe (24 Des) masih hanya Maroon 5 (5 Feb, Indonesia Arena) yang resmi, plus Remember Fest & KLBB. Tunda +3 hari."
   },
   {
    "jadwal": "2027-01-01",
@@ -1869,7 +1869,10 @@
    "topik": "musik",
    "tag": "Playlist",
    "id": 101,
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "lagu-imlek-populer-gong-xi-gong-xi-sejarah",
+   "terbit": "2027-01-02",
+   "catatan": "2 Jan 2027: diambil lebih awal (jadwal 5 Jan) karena item reguler lain masih menunggu pengumuman resmi; sudut \"versi Indonesia\" dibuang karena tidak ada sumber terverifikasi."
   },
   {
    "jadwal": "2026-12-23",
@@ -2246,7 +2249,8 @@
    "topik": "musik",
    "tag": "Dongker",
    "pilar": "geo",
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "2 Jan 2027: dilewati dulu. Profil Dongker tidak bisa lengkap tanpa membahas cover album bergambar Jokowi, pembatalan panggung beruntun, dan tanggapan Menteri Kebudayaan (sisi politik, perlu sangat hati-hati); Jakarta Post, MerahPutih, RRI, GNFI tidak bisa dibuka dari sesi ini. Perlu keputusan Essam."
   },
   {
    "id": 122,
@@ -2264,7 +2268,8 @@
    "topik": "musik",
    "tag": "Juicy Luicy",
    "pilar": "geo",
-   "status": "rencana"
+   "status": "rencana",
+   "catatan": "2 Jan 2027: ditunda. Vokalis Uan Kaisar sedang disorot polemik (batal tampil di Batam, tuduhan DM tidak pantas ke penggemar, akun IG hilang; Liputan6, Tirto, Medcom); profil evergreen sebaiknya menunggu kejelasan status band."
   },
   {
    "id": 123,
@@ -2282,7 +2287,9 @@
    "topik": "musik",
    "tag": "Lyodra",
    "pilar": "geo",
-   "status": "rencana"
+   "status": "terbit",
+   "slug": "profil-lyodra-perjalanan-karier-album-lagu",
+   "terbit": "2027-01-02"
   },
   {
    "id": 124,
@@ -2350,6 +2357,56 @@
    "kategori": "Feature",
    "topik": "musik",
    "tag": "Dewa 19, Sejarah Musik",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 128,
+   "jadwal": "2027-01-12",
+   "judulKerja": "Lagu Valentine Indonesia: lagu cinta yang pas buat 14 Februari",
+   "kataKunci": "lagu valentine indonesia",
+   "kataKunciTambahan": [
+    "lagu romantis indonesia",
+    "playlist valentine"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen musiman. Pilih lagu cinta dari musisi yang sudah punya artikel (Tulus, Raisa, Afgan, Kahitna, Lyodra); tahun rilis & cerita dari pernyataan resmi/2 media. Tanpa lirik; tautkan profil musisi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Playlist, Lagu Valentine",
+   "status": "rencana"
+  },
+  {
+   "id": 129,
+   "jadwal": "2027-01-30",
+   "judulKerja": "Profil Tiara Andini: dari runner-up Indonesian Idol sampai lagu-lagu hitnya",
+   "kataKunci": "profil tiara andini",
+   "kataKunciTambahan": [
+    "tiara andini",
+    "lagu tiara andini"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Pasangan artikel profil Lyodra (runner-up Idol musim 10, 2 Mar 2020; “Menyesal”, “Glorious”). Verifikasi label, album, penghargaan dari sumber resmi/2 media. Tanpa lirik.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Tiara Andini, Lyodra",
+   "pilar": "geo",
+   "status": "rencana"
+  },
+  {
+   "id": 130,
+   "jadwal": "2027-01-31",
+   "judulKerja": "Profil Mahalini: perjalanan karier, album, dan lagu-lagu galaunya",
+   "kataKunci": "profil mahalini",
+   "kataKunciTambahan": [
+    "mahalini raharja",
+    "album mahalini"
+   ],
+   "niat": "informasional",
+   "sudut": "Evergreen GEO. Mahalini masuk lima besar artis perempuan Spotify Wrapped 2026 (artikel spotify-wrapped-2026-indonesia). Verifikasi Idol, album, rekor streaming dari sumber resmi/2 media. Tanpa lirik; hindari gosip pribadi.",
+   "kategori": "Feature",
+   "topik": "musik",
+   "tag": "Mahalini, Spotify",
    "pilar": "geo",
    "status": "rencana"
   }
